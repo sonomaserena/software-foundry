@@ -1,0 +1,57 @@
+{
+  "id": "skyfielders/python-skyfield",
+  "upstream": "skyfielders/python-skyfield",
+  "url": "https://github.com/skyfielders/python-skyfield",
+  "department": "astrology-astronomy",
+  "role": "dependency",
+  "description": "Python astronomy library for precision planetary and satellite positions using ephemeris data.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, data and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "31a6ed7584cd09b6e48e07546a4b5921e1cd5bb4",
+    "last_observed_commit_date": "2026-09-29T01:14:06Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful independent numerical reference for chart validation; check current Python requirements, ephemeris data licenses and coverage, time scales and coordinate conventions. Not a complete astrology chart engine."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/skyfielders/python-skyfield/blob/master/README.rst",
+      "sha": "f37145d471ec8918d42552a9d5f516b6ad25bae9",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/skyfielders/python-skyfield/blob/master/LICENSE",
+      "sha": "84da7a9d984f79d564664c0d1ff9cea9746d58f8",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/skyfielders/python-skyfield/commit/31a6ed7584cd09b6e48e07546a4b5921e1cd5bb4",
+      "sha": "31a6ed7584cd09b6e48e07546a4b5921e1cd5bb4",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-09-29T01:14:06Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/skyfielders/python-skyfield",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
