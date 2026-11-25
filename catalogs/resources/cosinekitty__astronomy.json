@@ -1,0 +1,57 @@
+{
+  "id": "cosinekitty/astronomy",
+  "upstream": "cosinekitty/astronomy",
+  "url": "https://github.com/cosinekitty/astronomy",
+  "department": "astrology-astronomy",
+  "role": "dependency",
+  "description": "Astronomical calculation library with JavaScript browser and Node examples plus other language implementations.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; third-party assets, dependencies and notices not reviewed",
+    "commercial_reuse": "not cleared for this project",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "865d3da7d8112bbc7911238052c6af4aaf877181",
+    "last_observed_commit_date": "2025-01-27T19:41:18Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for celestial computation; last observed commit is older, check numerical accuracy, current releases and astrology-specific requirements."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/cosinekitty/astronomy/blob/master/README.md",
+      "sha": "7e9b8410f9a287140938bc035900c57fb63f2b2b",
+      "observation": "README capability and documentation/examples inspected."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/cosinekitty/astronomy/blob/master/LICENSE",
+      "sha": "27f33b2e1ed56f16bacdb0ae75c29d1c94a02cf6",
+      "observation": "Root license text inspected; no subcomponent audit."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/cosinekitty/astronomy/commit/865d3da7d8112bbc7911238052c6af4aaf877181",
+      "sha": "865d3da7d8112bbc7911238052c6af4aaf877181",
+      "observation": "Latest commit returned by connector: 2025-01-27T19:41:18Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/cosinekitty/astronomy",
+      "observation": "Canonical public repository metadata; archived=false."
+    }
+  ]
+}
