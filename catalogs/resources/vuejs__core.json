@@ -1,0 +1,57 @@
+{
+  "id": "vuejs/core",
+  "upstream": "vuejs/core",
+  "url": "https://github.com/vuejs/core",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Core Vue web UI framework repository and official documentation entrypoint.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "50aaa3c75d4caed0a73b85e870ed907a76f9ec44",
+    "last_observed_commit_date": "2026-11-25T06:55:40Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Alternative framework for new apps; verify version, build tooling, ecosystem compatibility and concrete performance. No existing app migration approved."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/vuejs/core/blob/main/README.md",
+      "sha": "7fa7ccea105f40c3823e3c89de0a07f8fb15ef73",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/vuejs/core/blob/main/LICENSE",
+      "sha": "8fd17290c81906dc34d5a12c41609fcb9f810e62",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/vuejs/core/commit/50aaa3c75d4caed0a73b85e870ed907a76f9ec44",
+      "sha": "50aaa3c75d4caed0a73b85e870ed907a76f9ec44",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T06:55:40Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/vuejs/core",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
