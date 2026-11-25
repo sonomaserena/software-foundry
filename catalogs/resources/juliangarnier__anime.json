@@ -1,0 +1,57 @@
+{
+  "id": "juliangarnier/anime",
+  "upstream": "juliangarnier/anime",
+  "url": "https://github.com/juliangarnier/anime",
+  "department": "animation-effects",
+  "role": "dependency",
+  "description": "JavaScript animation library for CSS, SVG, DOM attributes and JavaScript objects.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "01b81be1df6843ccfe0a71c0699a746bf740dd77",
+    "last_observed_commit_date": "2026-08-09T16:40:07Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential UI and decorative motion for future apps; compare existing animation stack and reduced-motion support."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/juliangarnier/anime/blob/master/README.md",
+      "sha": "14403f081e2ba79daaaa68b09fc4bcf04e0ee5f0",
+      "observation": "README reviewed for capability, architecture and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/juliangarnier/anime/blob/master/LICENSE.md",
+      "sha": "f999fa58ebdda6d8d0f3ae581ebdfe821f09603a",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/juliangarnier/anime/commit/01b81be1df6843ccfe0a71c0699a746bf740dd77",
+      "sha": "01b81be1df6843ccfe0a71c0699a746bf740dd77",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-08-09T16:40:07Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/juliangarnier/anime",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
