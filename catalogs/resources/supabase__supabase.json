@@ -1,0 +1,57 @@
+{
+  "id": "supabase/supabase",
+  "upstream": "supabase/supabase",
+  "url": "https://github.com/supabase/supabase",
+  "department": "infrastructure-deployment",
+  "role": "tool",
+  "description": "Postgres-based backend platform with authentication, APIs, realtime, functions and file storage.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "79da6ab86f5d2524525bd8795a2a6943c4e2658f",
+    "last_observed_commit_date": "2026-11-25T19:53:55Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential future accounts and cloud saves; verify pricing, access controls, row-level security, privacy, regional availability and individual component licensing."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/supabase/supabase/blob/master/README.md",
+      "sha": "6d2ba2e026cd0fcc2c517d72330076039b02d091",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/supabase/supabase/blob/master/LICENSE",
+      "sha": "49ea124025275674563eeff03af0f653ca49fdc0",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/supabase/supabase/commit/79da6ab86f5d2524525bd8795a2a6943c4e2658f",
+      "sha": "79da6ab86f5d2524525bd8795a2a6943c4e2658f",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:53:55Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/supabase/supabase",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
