@@ -1,9 +1,9 @@
-# Mallow Skies — access-blocked client placeholder
+# Mallow Skies — deferred future client
 
-**Status:** Unverified; Phase 05 integration pending, 2026-11-25.
+**Status:** Deferred, 2026-11-25. The owner confirmed that the original Mallow Skies repository was deleted and may be recreated in the future.
 
-Expected repository: `sonomaserena/mallow-skies` (from the approved client context). GitHub repository metadata, recent commits and README requests returned 404. An owner-filtered accessible repository listing returned 12 repositories and omitted Mallow Skies; owner/name search for mallow returned no results. These observations cannot distinguish removal, rename or missing connector access.
+The former expected repository was `sonomaserena/mallow-skies`. Previous metadata, commit and README requests returned 404, consistent with the owner's clarification. No active repository, current stack, deployment or verified client profile is asserted.
 
-Do not infer current architecture, live deployment, dependencies, or ownership from older plans. The approved Foundry blueprint identifies weather, lightweight PWA, motion, responsiveness and accessibility as proposed discovery priorities only. No client pointer, code, profile verification or live task assessment is claimed.
+The approved Foundry blueprint identifies weather, lightweight PWA, motion, responsiveness and accessibility as proposed discovery priorities. Preserve these as optional future context only. No client pointer, code, or actual-task assessment was completed.
 
-Resume when the owner confirms the repository or restores access: inspect current revision, README, implementation, manifests and tests; create verified profile; add approved documentation-only consultation pointer and run a real task assessment. Do not change permissions, recreate the repository or publish anything to resolve this blocker.
+If the owner revives the project, inspect its new repository and current source of truth, create a fresh verified profile, add an authorized documentation-only consultation pointer and conduct a representative real-task assessment. Do not recreate the repository or undertake Mallow Skies development without an explicit request.
