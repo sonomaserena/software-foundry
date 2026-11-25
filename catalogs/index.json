@@ -1,6 +1,35 @@
 {
   "version": 1,
-  "curated": [],
+  "curated": [
+    {
+      "id": "mrdoob/three.js",
+      "path": "catalogs/resources/mrdoob__three.js.json",
+      "department": "graphics-rendering",
+      "description": "Cross-browser JavaScript 3D library with WebGL/WebGPU rendering, documentation and examples.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "vasturiano/globe.gl",
+      "path": "catalogs/resources/vasturiano__globe.gl.json",
+      "department": "graphics-rendering",
+      "description": "Interactive globe visualization with geographic data examples and Three.js rendering.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "cosinekitty/astronomy",
+      "path": "catalogs/resources/cosinekitty__astronomy.json",
+      "department": "astrology-astronomy",
+      "description": "Astronomical calculation library with JavaScript browser and Node examples plus other language implementations.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "microsoft/playwright",
+      "path": "catalogs/resources/microsoft__playwright.json",
+      "department": "testing-debugging-performance",
+      "description": "Browser automation and regression testing across Chromium, Firefox and WebKit.",
+      "allowed_use": "reference-only"
+    }
+  ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
   "target": {
     "minimum": 100,
