@@ -1,0 +1,57 @@
+{
+  "id": "recastnavigation/recastnavigation",
+  "upstream": "recastnavigation/recastnavigation",
+  "url": "https://github.com/recastnavigation/recastnavigation",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "C++ modular navigation mesh generation, runtime pathfinding and crowd simulation.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Zlib",
+    "scope": "Root license inspected; subcomponents, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve notices, mark altered versions, do not misrepresent origin."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+    "last_observed_commit_date": "2026-02-27T07:16:52Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful NPC navigation reference; conventional up-axis and voxel walkability assumptions need evaluation on spherical worlds, plus browser binding costs."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/recastnavigation/recastnavigation/blob/main/README.md",
+      "sha": "db009aa985fbc7b9ef7a6d09bb3abc2eb8593662",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/recastnavigation/recastnavigation/blob/main/License.txt",
+      "sha": "c259ddf6cd36f4745ca71bff1092d3c9d2af900d",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/recastnavigation/recastnavigation/commit/9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+      "sha": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-02-27T07:16:52Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/recastnavigation/recastnavigation",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
