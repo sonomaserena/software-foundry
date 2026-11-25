@@ -1,0 +1,63 @@
+{
+  "id": "nickelm/mote",
+  "upstream": "nickelm/mote",
+  "url": "https://github.com/nickelm/mote",
+  "department": "procedural-generation",
+  "role": "reference",
+  "description": "Three.js miniature spherical world exploration prototype with procedural terrain and spherical gravity.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; linked resources, third-party dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "324ef30ec43870a4762de84b60efd9ba311e209c",
+    "last_observed_commit_date": "2026-01-31T22:59:49Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation/source for research only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Controller maintains radial up and transports forward orientation. Desktop first-person mouse/keyboard controls are not a mobile touch solution; inspect coordinate conventions and source before adapting."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/nickelm/mote/blob/main/README.md",
+      "sha": "23bc3c078cbf3349d49e4411e97f594ccd3c12f1",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/nickelm/mote/blob/main/LICENSE",
+      "sha": "f81f7edbc2036a05bbd9913e9703083544ec6b63",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/nickelm/mote/commit/324ef30ec43870a4762de84b60efd9ba311e209c",
+      "sha": "324ef30ec43870a4762de84b60efd9ba311e209c",
+      "observation": "Latest commit returned: 2026-01-31T22:59:49Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/nickelm/mote",
+      "observation": "Canonical public repository metadata; not archived."
+    },
+    {
+      "kind": "source",
+      "url": "https://github.com/nickelm/mote/blob/main/js/SphericalFPSController.js",
+      "sha": "1830278cac8bf246f70973e628c1468502f48516",
+      "observation": "Inspected controller opening: radial up and forward vector maintained via parallel transport per comments; first-person controls."
+    }
+  ]
+}
