@@ -1,0 +1,57 @@
+{
+  "id": "dequelabs/axe-core",
+  "upstream": "dequelabs/axe-core",
+  "url": "https://github.com/dequelabs/axe-core",
+  "department": "ui-accessibility",
+  "role": "tool",
+  "description": "Automated HTML accessibility testing engine with WCAG rules and manual-review flags.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MPL-2.0",
+    "scope": "Root license text inspected; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review file-level source disclosure and notices when distributing covered modifications."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "develop",
+    "last_observed_commit": "32d9bd503128d4b52d818ca89140c1debe5d70d5",
+    "last_observed_commit_date": "2026-11-23T18:13:33Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no installation, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for interface regression checks; manual keyboard, screen reader and device checks remain necessary. Review MPL-covered modifications and paid tool distinctions."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/dequelabs/axe-core/blob/develop/README.md",
+      "sha": "7c78430cf23b4ee355891150dadab4ff4b7e4279",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/dequelabs/axe-core/blob/develop/LICENSE",
+      "sha": "be2cc4dfb609fb6c38f6365ec345bded3350dd63",
+      "observation": "Root license text inspected; lengthy license excerpt reviewed, no full legal analysis."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/dequelabs/axe-core/commit/32d9bd503128d4b52d818ca89140c1debe5d70d5",
+      "sha": "32d9bd503128d4b52d818ca89140c1debe5d70d5",
+      "observation": "Latest commit from evidence snapshot: 2026-11-23T18:13:33Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/dequelabs/axe-core",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
