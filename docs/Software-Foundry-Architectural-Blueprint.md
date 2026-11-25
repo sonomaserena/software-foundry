@@ -91,7 +91,7 @@ tests/
 .github/workflows/
 ```
 
-The blueprint is approved; the remaining paths are implementation deliverables. Remaining paths are proposed deliverables. Avoid storing third-party code, binaries or assets by default; link to upstream source and identify exact revisions when needed.
+The blueprint is approved; the remaining paths are implementation deliverables. Avoid storing third-party code, binaries or assets by default; link to upstream source and identify exact revisions when needed.
 
 ## 6. Resource record contract
 
@@ -184,6 +184,6 @@ Phases may have prerequisites: establish a minimal schema and admission rubric b
 
 Previously agreed direction: a private standalone Foundry, two inventories, four cooperating engines, five operating modes, staged rollout, and a target of 100–150 evaluated resources.
 
-New proposed implementation details: repository-first Markdown/JSON architecture, canonical record schema, role-aware admissions and hard safety/licensing gates, 90-day freshness flag, explicit evidence and test requirements, and staged project integrations. These were approved by the owner on 2026-11-25.
+Approved implementation details: repository-first Markdown/JSON architecture, canonical record schema, role-aware admissions and hard safety/licensing gates, 90-day freshness flag, explicit evidence and test requirements, and staged project integrations. These were approved by the owner on 2026-11-25.
 
 Future options, deliberately deferred: custom search UI, embedding/vector retrieval, automatic GitHub discovery jobs, MCP/plugin interface, and public catalog publication. Evaluate these only after the repository-first workflow proves valuable.
