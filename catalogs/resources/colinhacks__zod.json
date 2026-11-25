@@ -1,0 +1,57 @@
+{
+  "id": "colinhacks/zod",
+  "upstream": "colinhacks/zod",
+  "url": "https://github.com/colinhacks/zod",
+  "department": "data-apis",
+  "role": "dependency",
+  "description": "Runtime validation with TypeScript inference, browser/Node support and JSON Schema conversion.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "d40c329910436e528d3c26cb1b9179e05abebf05",
+    "last_observed_commit_date": "2026-11-22T20:47:41Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for natal chart input, save data and API boundaries; validate runtime/version compatibility and avoid logging sensitive birth data."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/colinhacks/zod/blob/main/README.md",
+      "sha": "37891adae9de890dcfcd5d1d6bb7eee6375f3b1e",
+      "observation": "README read and capability/limitations assessed. Live README blob differs from snapshot; recorded actual reviewed blob."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/colinhacks/zod/blob/main/LICENSE",
+      "sha": "c06579627b432d09779094cd0166b7f37fe51db8",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/colinhacks/zod/commit/d40c329910436e528d3c26cb1b9179e05abebf05",
+      "sha": "d40c329910436e528d3c26cb1b9179e05abebf05",
+      "observation": "Latest commit in collected snapshot: 2026-11-22T20:47:41Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/colinhacks/zod",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
