@@ -266,6 +266,48 @@
       "department": "audio-music",
       "description": "Chrome Web Audio Team sample-site source and examples.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "cloudflare/workers-sdk",
+      "path": "catalogs/resources/cloudflare__workers-sdk.json",
+      "department": "infrastructure-deployment",
+      "description": "Official Cloudflare Workers development tooling repository, including Wrangler CLI and project setup.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "honojs/hono",
+      "path": "catalogs/resources/honojs__hono.json",
+      "department": "infrastructure-deployment",
+      "description": "Web-standards JavaScript and TypeScript HTTP framework supporting Workers and other runtimes.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "shadcn-ui/ui",
+      "path": "catalogs/resources/shadcn-ui__ui.json",
+      "department": "ui-accessibility",
+      "description": "Customizable interface component source and documentation for building a component library.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "moment/luxon",
+      "path": "catalogs/resources/moment__luxon.json",
+      "department": "data-apis",
+      "description": "JavaScript date/time, interval and duration library with native Intl and timezone support.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "googlechrome/workbox",
+      "path": "catalogs/resources/googlechrome__workbox.json",
+      "department": "mobile-web",
+      "description": "Progressive Web App libraries for service workers, caching strategies and offline behavior.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "g-battaglia/kerykeion",
+      "path": "catalogs/resources/g-battaglia__kerykeion.json",
+      "department": "astrology-astronomy",
+      "description": "Python astrology library for planets, houses, aspects and SVG natal, synastry, transit and composite charts.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
