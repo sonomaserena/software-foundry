@@ -644,6 +644,62 @@
       "department": "security-privacy",
       "description": "Artifact and OCI container signing and verification tool supporting keyless and key-based signing.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "seblague/procedural-landmass-generation",
+      "path": "catalogs/resources/seblague__procedural-landmass-generation.json",
+      "department": "procedural-generation",
+      "description": "Companion source repository for a procedural landmass generation tutorial series.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "mourner/simplify-js",
+      "path": "catalogs/resources/mourner__simplify-js.json",
+      "department": "procedural-generation",
+      "description": "JavaScript polyline simplification library extracted from Leaflet.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "pmndrs/drei",
+      "path": "catalogs/resources/pmndrs__drei.json",
+      "department": "graphics-rendering",
+      "description": "Reusable React Three Fiber helpers and abstractions with web and native variants.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "tailwindlabs/headlessui",
+      "path": "catalogs/resources/tailwindlabs__headlessui.json",
+      "department": "ui-accessibility",
+      "description": "Unstyled accessibility-oriented UI components for React and Vue.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "adobe/react-spectrum",
+      "path": "catalogs/resources/adobe__react-spectrum.json",
+      "department": "ui-accessibility",
+      "description": "React Spectrum, React Aria, React Stately and internationalization packages for adaptive interfaces.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "saadeghi/daisyui",
+      "path": "catalogs/resources/saadeghi__daisyui.json",
+      "department": "ui-accessibility",
+      "description": "Tailwind CSS component and theme library.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "cloudflare/workerd",
+      "path": "catalogs/resources/cloudflare__workerd.json",
+      "department": "infrastructure-deployment",
+      "description": "JavaScript/Wasm server runtime underlying Cloudflare Workers, supporting local development and self-hosting.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "sitespeedio/sitespeed.io",
+      "path": "catalogs/resources/sitespeedio__sitespeed.io.json",
+      "department": "testing-debugging-performance",
+      "description": "Browser-driven web performance measurement with Core Web Vitals, loading videos, HAR and reports.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
