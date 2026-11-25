@@ -1,0 +1,57 @@
+{
+  "id": "goldfire/howler.js",
+  "upstream": "goldfire/howler.js",
+  "url": "https://github.com/goldfire/howler.js",
+  "department": "audio-music",
+  "role": "dependency",
+  "description": "Browser audio library using Web Audio with HTML5 fallback; supports fades, sound sprites and spatial sound.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; linked resources, third-party dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "1d3053576a860e9854645493ad6c4a72c6cc6e45",
+    "last_observed_commit_date": "2025-11-23T23:49:01Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation/source for research only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential ambient and interaction audio reference; verify maintenance, mobile autoplay and interruption behavior."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/goldfire/howler.js/blob/master/README.md",
+      "sha": "303aba44f98b7dc0353fe801d711dbb30b0deaa1",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/goldfire/howler.js/blob/master/LICENSE.md",
+      "sha": "29686f511f6fbe01c49365d7cea7469180fe89b3",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/goldfire/howler.js/commit/1d3053576a860e9854645493ad6c4a72c6cc6e45",
+      "sha": "1d3053576a860e9854645493ad6c4a72c6cc6e45",
+      "observation": "Latest commit returned: 2025-11-23T23:49:01Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/goldfire/howler.js",
+      "observation": "Canonical public repository metadata; not archived."
+    }
+  ]
+}
