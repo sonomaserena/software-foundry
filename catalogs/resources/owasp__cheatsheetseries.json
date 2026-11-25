@@ -1,0 +1,57 @@
+{
+  "id": "owasp/cheatsheetseries",
+  "upstream": "OWASP/CheatSheetSeries",
+  "url": "https://github.com/OWASP/CheatSheetSeries",
+  "department": "security-privacy",
+  "role": "reference",
+  "description": "OWASP application security implementation guidance and cheat sheets.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "CC-BY-SA-4.0",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Attribute and review share-alike obligations when redistributing adapted material."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "05861f28ed88269db390afeb67486abc0adfc076",
+    "last_observed_commit_date": "2026-11-25T08:08:15Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Use official published site https://cheatsheetseries.owasp.org/ as reference; apply relevant authentication, input handling and other guidance with project-specific verification. Attribute and assess share-alike requirements for adapted content."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/OWASP/CheatSheetSeries/blob/master/README.md",
+      "sha": "8c7cb6698d1ad20af9176c0a36caefa6907c21a0",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/OWASP/CheatSheetSeries/blob/master/LICENSE.md",
+      "sha": "31f26300fe110a9d9df6d1f0e8a53dc41383b7a4",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/OWASP/CheatSheetSeries/commit/05861f28ed88269db390afeb67486abc0adfc076",
+      "sha": "05861f28ed88269db390afeb67486abc0adfc076",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T08:08:15Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/OWASP/CheatSheetSeries",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
