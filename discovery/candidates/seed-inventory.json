@@ -286,22 +286,6 @@
     "evidence": []
   },
   {
-    "id": "visgl/deck.gl",
-    "upstream": "visgl/deck.gl",
-    "url": "https://github.com/visgl/deck.gl",
-    "department": "graphics-rendering",
-    "role": "dependency",
-    "description": "Geospatial visualization layers",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "regl-project/regl",
     "upstream": "regl-project/regl",
     "url": "https://github.com/regl-project/regl",
@@ -392,74 +376,28 @@
     "allowed_use": "discovery-only",
     "reviewed_at": null,
     "license": null,
-    "maintenance": null,
+    "maintenance": {
+      "archived": true,
+      "branch": "master",
+      "last_observed_commit": "d983057def1271f4f20a7e20b73611182460734c",
+      "last_observed_commit_date": "2026-10-09T08:29:17Z"
+    },
     "security": null,
     "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "skyfielders/python-skyfield",
-    "upstream": "skyfielders/python-skyfield",
-    "url": "https://github.com/skyfielders/python-skyfield",
-    "department": "astrology-astronomy",
-    "role": "dependency",
-    "description": "Astronomical position calculations",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "astropy/astropy",
-    "upstream": "astropy/astropy",
-    "url": "https://github.com/astropy/astropy",
-    "department": "astrology-astronomy",
-    "role": "dependency",
-    "description": "Scientific astronomy utilities",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "commenthol/astronomia",
-    "upstream": "commenthol/astronomia",
-    "url": "https://github.com/commenthol/astronomia",
-    "department": "astrology-astronomy",
-    "role": "dependency",
-    "description": "JavaScript astronomical algorithms",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "stellarium/stellarium",
-    "upstream": "Stellarium/stellarium",
-    "url": "https://github.com/Stellarium/stellarium",
-    "department": "astrology-astronomy",
-    "role": "reference",
-    "description": "Planetarium implementation reference",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
+    "evidence": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/flatangle/flatlib",
+        "observation": "Snapshot reports archived=true; verify current status."
+      },
+      {
+        "kind": "maintenance",
+        "url": "https://github.com/flatangle/flatlib/commit/d983057def1271f4f20a7e20b73611182460734c",
+        "sha": "d983057def1271f4f20a7e20b73611182460734c",
+        "observation": "Latest snapshot commit: 2026-10-09T08:29:17Z"
+      }
+    ],
+    "review_notes": "Bulk evidence snapshot reports archived=true; defer active-library admission pending independent confirmation and maintenance assessment. No reuse authorized."
   },
   {
     "id": "tailwindlabs/headlessui",
@@ -918,22 +856,6 @@
     "department": "security-privacy",
     "role": "tool",
     "description": "Artifact signing and verification",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "phosphor-icons/core",
-    "upstream": "phosphor-icons/core",
-    "url": "https://github.com/phosphor-icons/core",
-    "department": "design-assets",
-    "role": "asset",
-    "description": "Icon assets",
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
