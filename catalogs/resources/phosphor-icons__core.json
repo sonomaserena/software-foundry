@@ -1,0 +1,57 @@
+{
+  "id": "phosphor-icons/core",
+  "upstream": "phosphor-icons/core",
+  "url": "https://github.com/phosphor-icons/core",
+  "department": "design-assets",
+  "role": "asset",
+  "description": "Raw SVG icon collection and searchable catalog metadata with multiple icon weights.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, data and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+    "last_observed_commit_date": "2026-01-06T21:28:48Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential coherent interface icon system; verify individual assets, accessible labels, bundle size and stylistic fit. Use selected assets only after rights and provenance review."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/phosphor-icons/core/blob/main/README.md",
+      "sha": "0666c3dd2fd7948c847ad77199b13505882d8968",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/phosphor-icons/core/blob/main/LICENSE",
+      "sha": "78c9810819776e135d314adc0ff26eda7bec8b38",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/phosphor-icons/core/commit/2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+      "sha": "2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-01-06T21:28:48Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/phosphor-icons/core",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
