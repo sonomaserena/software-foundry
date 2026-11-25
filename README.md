@@ -12,9 +12,21 @@ Agentic software resource discovery, evaluation, procurement, and implementation
 
 ## Phase 02 — complete
 
-The minimum target is met: 100 reference-only reviewed resources across all 15 departments, with 26 pending candidates. The [integrity audit](evaluations/inventory-integrity.json) passed all structural checks. See the [Phase 02 closeout](evaluations/phase-02-closeout.md) and [department browsing guide](catalogs/departments/README.md). Candidate classifications and upstream identities remain provisional until verified. Phase 03 (Intelligence) is pending.
+The minimum target is met: 100 reference-only reviewed resources across all 15 departments, with 26 pending candidates. The [integrity audit](evaluations/inventory-integrity.json) passed all structural checks. See the [Phase 02 closeout](evaluations/phase-02-closeout.md) and [department browsing guide](catalogs/departments/README.md). Candidate classifications and upstream identities remain provisional until verified. Phase 03 (Intelligence) is complete.
 
 Consult a resource record for evidence. Reference-only access permits consulting documentation for research; it is not permission to install, execute, copy code/assets, or deploy. Before reuse, check client architecture, commercial rights, dependencies, security, cost and tests. No client-project modifications are part of this milestone.
+
+## Phase 03 — complete
+
+- [Role-aware evaluation standard](docs/evaluation-standard.md)
+- [Licensing and security rules](docs/licensing-and-security.md)
+- [Project assessment template](templates/project-assessment.json)
+- [Recommendation template](templates/recommendation.md)
+- [Illustrative assessments](evaluations/project-assessments/)
+- [Published validation results](evaluations/intelligence-validation.json)
+- [Phase 03 closeout](evaluations/phase-03-closeout.md)
+
+The offline evaluation checks passed three illustrative cases (seven candidate decisions). Existing resources remain reference-only; no integration or project testing is implied. Phase 04 — Agentic Operations is next.
 
 ## Bulk evidence collection
 
