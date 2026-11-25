@@ -476,6 +476,48 @@
       "department": "game-development",
       "description": "React renderer for Three.js with declarative scenes, reusable components and render-loop hooks.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "skyfielders/python-skyfield",
+      "path": "catalogs/resources/skyfielders__python-skyfield.json",
+      "department": "astrology-astronomy",
+      "description": "Python astronomy library for precision planetary and satellite positions using ephemeris data.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "astropy/astropy",
+      "path": "catalogs/resources/astropy__astropy.json",
+      "department": "astrology-astronomy",
+      "description": "Core scientific Python astronomy library and interoperability framework.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "commenthol/astronomia",
+      "path": "catalogs/resources/commenthol__astronomia.json",
+      "department": "astrology-astronomy",
+      "description": "JavaScript astronomical algorithms including coordinate transformations, lunar phases, conjunctions and Julian dates.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "stellarium/stellarium",
+      "path": "catalogs/resources/stellarium__stellarium.json",
+      "department": "astrology-astronomy",
+      "description": "Desktop open-source planetarium simulating a realistic 3D sky.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "visgl/deck.gl",
+      "path": "catalogs/resources/visgl__deck.gl.json",
+      "department": "graphics-rendering",
+      "description": "WebGL2/WebGPU data visualization framework with layered rendering, picking and cartographic projections.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "phosphor-icons/core",
+      "path": "catalogs/resources/phosphor-icons__core.json",
+      "department": "design-assets",
+      "description": "Raw SVG icon collection and searchable catalog metadata with multiple icon weights.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
