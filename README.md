@@ -10,9 +10,9 @@ Agentic software resource discovery, evaluation, procurement, and implementation
 - [Resource schema](schemas/resource.schema.json)
 - [Admission standard](docs/evaluation-standard.md)
 
-## Phase 02 — in progress
+## Phase 02 — complete
 
-The reviewed catalog and candidate queue are the canonical inventory counts. The target is 100–150 reviewed resources. Candidate classifications and upstream identities remain provisional until verified.
+The minimum target is met: 100 reference-only reviewed resources across all 15 departments, with 26 pending candidates. The [integrity audit](evaluations/inventory-integrity.json) passed all structural checks. See the [Phase 02 closeout](evaluations/phase-02-closeout.md) and [department browsing guide](catalogs/departments/README.md). Candidate classifications and upstream identities remain provisional until verified. Phase 03 (Intelligence) is pending.
 
 Consult a resource record for evidence. Reference-only access permits consulting documentation for research; it is not permission to install, execute, copy code/assets, or deploy. Before reuse, check client architecture, commercial rights, dependencies, security, cost and tests. No client-project modifications are part of this milestone.
 
