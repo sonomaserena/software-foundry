@@ -518,6 +518,48 @@
       "department": "design-assets",
       "description": "Raw SVG icon collection and searchable catalog metadata with multiple icon weights.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "rsms/inter",
+      "path": "catalogs/resources/rsms__inter.json",
+      "department": "design-assets",
+      "description": "Screen-oriented variable typeface with readability features and tabular numbers.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "twbs/icons",
+      "path": "catalogs/resources/twbs__icons.json",
+      "department": "design-assets",
+      "description": "Bootstrap SVG icon library with individual SVGs, sprites and icon fonts.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "practical-tutorials/project-based-learning",
+      "path": "catalogs/resources/practical-tutorials__project-based-learning.json",
+      "department": "master-directories",
+      "description": "Programming tutorial directory organized by language and practical projects.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "chalarangelo/30-seconds-of-code",
+      "path": "catalogs/resources/chalarangelo__30-seconds-of-code.json",
+      "department": "master-directories",
+      "description": "Searchable coding articles and short programming examples.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "awesome-selfhosted/awesome-selfhosted",
+      "path": "catalogs/resources/awesome-selfhosted__awesome-selfhosted.json",
+      "department": "master-directories",
+      "description": "Curated directory of self-hostable network services and web applications.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "simple-icons/simple-icons",
+      "path": "catalogs/resources/simple-icons__simple-icons.json",
+      "department": "design-assets",
+      "description": "SVG brand icon catalog and metadata.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
