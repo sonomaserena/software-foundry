@@ -1,0 +1,57 @@
+{
+  "id": "vitejs/vite",
+  "upstream": "vitejs/vite",
+  "url": "https://github.com/vitejs/vite",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Frontend development server and build tooling with HMR and plugin interfaces.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; linked resources, third-party dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "86bf3067e8fcaea2ad6226bb77adc72fbb2ab95a",
+    "last_observed_commit_date": "2026-11-25T05:09:55Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation/source for research only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for new browser apps; verify current project build system, runtime requirements and bundled third-party notices before migration."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/vitejs/vite/blob/main/README.md",
+      "sha": "069c468a98123f873f4626f6fb5a666389cdfb45",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/vitejs/vite/blob/main/LICENSE",
+      "sha": "b7e97ecb6aa4dd70b3e3a637afa2ae16feb7cd12",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/vitejs/vite/commit/86bf3067e8fcaea2ad6226bb77adc72fbb2ab95a",
+      "sha": "86bf3067e8fcaea2ad6226bb77adc72fbb2ab95a",
+      "observation": "Latest commit returned: 2026-11-25T05:09:55Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/vitejs/vite",
+      "observation": "Canonical public repository metadata; not archived."
+    }
+  ]
+}
