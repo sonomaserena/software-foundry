@@ -1,0 +1,57 @@
+{
+  "id": "vasturiano/globe.gl",
+  "upstream": "vasturiano/globe.gl",
+  "url": "https://github.com/vasturiano/globe.gl",
+  "department": "graphics-rendering",
+  "role": "dependency",
+  "description": "Interactive globe visualization with geographic data examples and Three.js rendering.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; third-party assets, dependencies and notices not reviewed",
+    "commercial_reuse": "not cleared for this project",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "6820a9c794bddde8e842bb203eaa698f6ed7adfe",
+    "last_observed_commit_date": "2026-08-22T20:36:19Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for marker layers and globe presentation; real-world geographic assumptions may not fit the miniature planet."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/vasturiano/globe.gl/blob/master/README.md",
+      "sha": "40b1840936b7923557c1ad82ebba63469d55c61d",
+      "observation": "README capability and documentation/examples inspected."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/vasturiano/globe.gl/blob/master/LICENSE",
+      "sha": "9a4a81d61c416993a6d4db8dcfbeb5d38b0cf577",
+      "observation": "Root license text inspected; no subcomponent audit."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/vasturiano/globe.gl/commit/6820a9c794bddde8e842bb203eaa698f6ed7adfe",
+      "sha": "6820a9c794bddde8e842bb203eaa698f6ed7adfe",
+      "observation": "Latest commit returned by connector: 2026-08-22T20:36:19Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/vasturiano/globe.gl",
+      "observation": "Canonical public repository metadata; archived=false."
+    }
+  ]
+}
