@@ -1,0 +1,57 @@
+{
+  "id": "babylonjs/babylon.js",
+  "upstream": "BabylonJS/Babylon.js",
+  "url": "https://github.com/BabylonJS/Babylon.js",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "Web 3D engine with typed modular packages and interactive playground examples.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license inspected; subcomponents, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "a39ec0fe92b0cdca30a1cb501581b9d2805b5115",
+    "last_observed_commit_date": "2026-11-25T10:48:22Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Alternative for future browser games; compare bundle size and runtime performance. Upstream warns against using its public learning CDN in production."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/BabylonJS/Babylon.js/blob/master/readme.md",
+      "sha": "dae9a1a73cd3250f9b616b1b81af46801eebe65f",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/BabylonJS/Babylon.js/blob/master/license.md",
+      "sha": "7853ac1b7b32819fb9b2182d65649e3f7d488566",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/BabylonJS/Babylon.js/commit/a39ec0fe92b0cdca30a1cb501581b9d2805b5115",
+      "sha": "a39ec0fe92b0cdca30a1cb501581b9d2805b5115",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T10:48:22Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
