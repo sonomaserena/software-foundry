@@ -1,0 +1,57 @@
+{
+  "id": "stellarium/stellarium",
+  "upstream": "Stellarium/stellarium",
+  "url": "https://github.com/Stellarium/stellarium",
+  "department": "astrology-astronomy",
+  "role": "reference",
+  "description": "Desktop open-source planetarium simulating a realistic 3D sky.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "GPL-2.0",
+    "scope": "Root license text inspected; subcomponents, assets, data and dependencies not audited.",
+    "commercial_reuse": "blocked pending project-specific license review",
+    "obligations": "Assess copyleft, corresponding source and redistribution obligations before any integration; no code copying authorized."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "e4c35747888db8d86f3c2de9a68073bfb2fd91a6",
+    "last_observed_commit_date": "2026-11-25T19:33:05Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for celestial visualization and observational sky design; GPL source redistribution obligations and separate sky culture, star catalog and artwork rights need review. Exact GPL version applicability across files remains unverified."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/Stellarium/stellarium/blob/master/README.md",
+      "sha": "c5bb63521dff287c2ca5f8506785a9b7409f5912",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/Stellarium/stellarium/blob/master/COPYING",
+      "sha": "b35f35c99338ef974fc40dd4c11320d54be65289",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/Stellarium/stellarium/commit/e4c35747888db8d86f3c2de9a68073bfb2fd91a6",
+      "sha": "e4c35747888db8d86f3c2de9a68073bfb2fd91a6",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:33:05Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/Stellarium/stellarium",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
