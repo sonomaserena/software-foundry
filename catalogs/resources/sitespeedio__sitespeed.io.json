@@ -1,0 +1,57 @@
+{
+  "id": "sitespeedio/sitespeed.io",
+  "upstream": "sitespeedio/sitespeed.io",
+  "url": "https://github.com/sitespeedio/sitespeed.io",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "Browser-driven web performance measurement with Core Web Vitals, loading videos, HAR and reports.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "af05722b2787e73f15aec97defaeb08061f1de28",
+    "last_observed_commit_date": "2026-11-24T21:28:10Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential repeatable mobile performance testing reference; redact sensitive HAR data, verify actual device/browser setup and compare measurements under controlled conditions. No monitoring infrastructure approved."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/sitespeedio/sitespeed.io/blob/main/README.md",
+      "sha": "5c4c38ece4fe93406abbbf19295b6b2dd1ef75c0",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/sitespeedio/sitespeed.io/blob/main/LICENSE",
+      "sha": "04d3527e47a015567686bf377cb7ef4ac0cffe96",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/sitespeedio/sitespeed.io/commit/af05722b2787e73f15aec97defaeb08061f1de28",
+      "sha": "af05722b2787e73f15aec97defaeb08061f1de28",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-24T21:28:10Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/sitespeedio/sitespeed.io",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
