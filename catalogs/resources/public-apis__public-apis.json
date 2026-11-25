@@ -1,0 +1,57 @@
+{
+  "id": "public-apis/public-apis",
+  "upstream": "public-apis/public-apis",
+  "url": "https://github.com/public-apis/public-apis",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Community-curated public API directory with prominent commercial API promotions.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; linked resources, third-party dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "9fb3bdb62643400aaebee03a2ecce0cd1ec934eb",
+    "last_observed_commit_date": "2026-11-22T19:57:21Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation/source for research only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Discovery only; independently check authentication, rates, prices, terms, privacy and commercial usage."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/public-apis/public-apis/blob/master/README.md",
+      "sha": "dfaa4c5092c918fcb64558b34c0d4c29156d07c0",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/public-apis/public-apis/blob/master/LICENSE",
+      "sha": "196b23b178fbf71317fc55c3d3e01d481b5760e5",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/public-apis/public-apis/commit/9fb3bdb62643400aaebee03a2ecce0cd1ec934eb",
+      "sha": "9fb3bdb62643400aaebee03a2ecce0cd1ec934eb",
+      "observation": "Latest commit returned: 2026-11-22T19:57:21Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/public-apis/public-apis",
+      "observation": "Canonical public repository metadata; not archived."
+    }
+  ]
+}
