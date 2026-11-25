@@ -1,0 +1,57 @@
+{
+  "id": "pixijs/pixijs",
+  "upstream": "pixijs/pixijs",
+  "url": "https://github.com/pixijs/pixijs",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "2D rendering library with WebGL/WebGPU, asset loading, touch support, filters and masking.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "dev",
+    "last_observed_commit": "16011d73d81678fa8c48f256ad36de7db7f90ce9",
+    "last_observed_commit_date": "2026-11-20T16:32:58Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no install, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential animated weather UI or 2D game scenes; benchmark actual mobile performance and retain accessible DOM UI."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/pixijs/pixijs/blob/dev/README.md",
+      "sha": "6d27872539a6b9530f5dcc43fc8db27ef25bb8a5",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/pixijs/pixijs/blob/dev/LICENSE",
+      "sha": "13f706e9d211dabcd69c80951b0f834f9c70f6c6",
+      "observation": "Root MIT license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/pixijs/pixijs/commit/16011d73d81678fa8c48f256ad36de7db7f90ce9",
+      "sha": "16011d73d81678fa8c48f256ad36de7db7f90ce9",
+      "observation": "Latest commit from evidence snapshot: 2026-11-20T16:32:58Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/pixijs/pixijs",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
