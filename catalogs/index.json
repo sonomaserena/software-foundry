@@ -84,6 +84,62 @@
       "department": "procedural-generation",
       "description": "JavaScript polygon triangulation for practical real-time browser geometry.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "seblague/spherical-gravity",
+      "path": "catalogs/resources/seblague__spherical-gravity.json",
+      "department": "procedural-generation",
+      "description": "Unity 5 tutorial reference for spherical gravity using a planet attractor and grounded-mask character controller.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "auburn/fastnoiselite",
+      "path": "catalogs/resources/auburn__fastnoiselite.json",
+      "department": "procedural-generation",
+      "description": "Portable seeded 2D/3D noise with Perlin, cellular, OpenSimplex2, fractal and domain-warp options; JavaScript/TypeScript and shader ports.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "vasturiano/three-globe",
+      "path": "catalogs/resources/vasturiano__three-globe.json",
+      "department": "graphics-rendering",
+      "description": "Three.js globe object with spherical projection, labels, arcs, custom layers and day/night examples.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "motiondivision/motion",
+      "path": "catalogs/resources/motiondivision__motion.json",
+      "department": "animation-effects",
+      "description": "Animation library for JavaScript, React and Vue with gestures, springs, transitions and timelines.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "vitest-dev/vitest",
+      "path": "catalogs/resources/vitest-dev__vitest.json",
+      "department": "testing-debugging-performance",
+      "description": "Vite-integrated unit, component and browser tests with mocking, coverage and benchmarking.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "ionic-team/capacitor",
+      "path": "catalogs/resources/ionic-team__capacitor.json",
+      "department": "mobile-web",
+      "description": "Native app runtime and plugin bridge for web applications on iOS and Android with PWA support.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "colinhacks/zod",
+      "path": "catalogs/resources/colinhacks__zod.json",
+      "department": "data-apis",
+      "description": "Runtime validation with TypeScript inference, browser/Node support and JSON Schema conversion.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "aloistr/swisseph",
+      "path": "catalogs/resources/aloistr__swisseph.json",
+      "department": "astrology-astronomy",
+      "description": "Astrological ephemeris toolbox with C source and astronomical data files; README describes updated DE441 data.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
