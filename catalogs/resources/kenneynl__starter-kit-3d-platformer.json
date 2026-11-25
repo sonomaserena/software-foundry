@@ -1,0 +1,57 @@
+{
+  "id": "kenneynl/starter-kit-3d-platformer",
+  "upstream": "kenneyNL/Starter-Kit-3D-Platformer",
+  "url": "https://github.com/kenneyNL/Starter-Kit-3D-Platformer",
+  "department": "design-assets",
+  "role": "example",
+  "description": "Godot 4.6 platformer starter with character controls, collectibles, camera, gamepad support and sample assets.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+    "last_observed_commit_date": "2026-03-12T08:52:37Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for future games and art asset discovery. README separately states bundled sprites, 3D models and sound effects are CC0; verify individual asset provenance and rights before reuse. Godot-specific code is not a drop-in web solution."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/main/README.md",
+      "sha": "780437a467d638c72bb84b3e367b9afd0f90baee",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/main/LICENSE.md",
+      "sha": "b98ddc44eb9f18a4ae2cc9a990d8fb79058a8b60",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/commit/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+      "sha": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-03-12T08:52:37Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
