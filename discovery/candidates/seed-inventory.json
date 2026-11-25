@@ -1,37 +1,5 @@
 [
   {
-    "id": "sindresorhus/awesome",
-    "upstream": "sindresorhus/awesome",
-    "url": "https://github.com/sindresorhus/awesome",
-    "department": "master-directories",
-    "role": "directory",
-    "description": null,
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "ellisonleao/magictools",
-    "upstream": "ellisonleao/magictools",
-    "url": "https://github.com/ellisonleao/magictools",
-    "department": "master-directories",
-    "role": "directory",
-    "description": null,
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "public-apis/public-apis",
     "upstream": "public-apis/public-apis",
     "url": "https://github.com/public-apis/public-apis",
