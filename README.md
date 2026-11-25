@@ -26,7 +26,17 @@ Consult a resource record for evidence. Reference-only access permits consulting
 - [Published validation results](evaluations/intelligence-validation.json)
 - [Phase 03 closeout](evaluations/phase-03-closeout.md)
 
-The offline evaluation checks passed three illustrative cases (seven candidate decisions). Existing resources remain reference-only; no integration or project testing is implied. Phase 04 — Agentic Operations is next.
+The offline evaluation checks passed three illustrative cases (seven candidate decisions). Existing resources remain reference-only; no integration or project testing is implied. Phase 04 — Agentic Operations is complete.
+
+## Phase 04 — complete
+
+- [Agent entrypoint](AGENTS.md)
+- [Five-mode operating protocol](docs/operating-protocol.md)
+- [Read-only catalog search](scripts/search_catalog.py)
+- [Scenario tests](tests/test_agent_scenarios.py) and [validation report](evaluations/operations-validation.json)
+- [Phase 04 closeout](evaluations/phase-04-closeout.md)
+
+Run `python3 scripts/search_catalog.py "spherical navigation mobile touch" --limit 8` from a local checkout, or browse the index through a repository connector. Search results never authorize integration. Nine deterministic offline scenarios passed. Phase 05 — Project Integration is next; no client pointers have been added yet.
 
 ## Bulk evidence collection
 
@@ -36,4 +46,4 @@ The offline evaluation checks passed three illustrative cases (seven candidate d
 
 The collector requests GitHub metadata for pending candidates. Its output, when a run succeeds, is `discovery/evidence/upstream-metadata.json`. Metadata is discovery-only; it is not a human or agent evaluation, a security audit, or a license clearance. Missing fields are reported as errors. The workflow does not admit or install any upstream resource.
 
-The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. Agent operating protocols and client integration remain later milestones.
+The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. Client integration remains the next milestone.
