@@ -1,0 +1,57 @@
+{
+  "id": "aloistr/swisseph",
+  "upstream": "aloistr/swisseph",
+  "url": "https://github.com/aloistr/swisseph",
+  "department": "astrology-astronomy",
+  "role": "dependency",
+  "description": "Astrological ephemeris toolbox with C source and astronomical data files; README describes updated DE441 data.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "AGPL-3.0-only OR LicenseRef-Swiss-Ephemeris-Professional",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "blocked pending dual-license decision and review",
+    "obligations": "AGPL or professional license required before distribution/public service; preserve notices. Exact SPDX representation is descriptive, not a verified SPDX match."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "27c94dee8b3b937d36c3f5eda8d09bcf135fe845",
+    "last_observed_commit_date": "2026-11-25T15:30:02Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference only. Upstream dual license requires selecting AGPL or purchased professional license before distribution/public service; closed-source commercial incorporation blocked pending legal/license review. Assess data size and browser runtime separately."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/aloistr/swisseph/blob/master/readme.md",
+      "sha": "0bb2fe04334ce48fb24a536932d57eae3474c77e",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/aloistr/swisseph/blob/master/LICENSE",
+      "sha": "b6f68752cdb15969a8d5e769b0c2ebe4de7c63b9",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/aloistr/swisseph/commit/27c94dee8b3b937d36c3f5eda8d09bcf135fe845",
+      "sha": "27c94dee8b3b937d36c3f5eda8d09bcf135fe845",
+      "observation": "Latest commit in collected snapshot: 2026-11-25T15:30:02Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/aloistr/swisseph",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
