@@ -182,6 +182,48 @@
       "department": "ui-accessibility",
       "description": "Anchor positioning and collision avoidance for tooltips, popovers and dropdowns; React interaction primitives.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "github/github-mcp-server",
+      "path": "catalogs/resources/github__github-mcp-server.json",
+      "department": "ai-agent-tooling",
+      "description": "Official MCP server for repository reads, code search, issues, pull requests and CI workflow intelligence.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "google/osv-scanner",
+      "path": "catalogs/resources/google__osv-scanner.json",
+      "department": "security-privacy",
+      "description": "Dependency and container vulnerability scanner using OSV and OSV-Scalibr.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "tabler/tabler-icons",
+      "path": "catalogs/resources/tabler__tabler-icons.json",
+      "department": "design-assets",
+      "description": "Large collection of consistent outline and filled SVG icons and framework packages.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "vite-pwa/vite-plugin-pwa",
+      "path": "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+      "department": "mobile-web",
+      "description": "Framework-agnostic Vite plugin for web app manifests, service workers, offline caching and asset generation.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "ajv-validator/ajv",
+      "path": "catalogs/resources/ajv-validator__ajv.json",
+      "department": "data-apis",
+      "description": "JSON Schema and JTD validator supporting modern browsers and Node.js, including draft 2020-12.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "dequelabs/axe-core",
+      "path": "catalogs/resources/dequelabs__axe-core.json",
+      "department": "ui-accessibility",
+      "description": "Automated HTML accessibility testing engine with WCAG rules and manual-review flags.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
