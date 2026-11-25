@@ -1,0 +1,57 @@
+{
+  "id": "vitest-dev/vitest",
+  "upstream": "vitest-dev/vitest",
+  "url": "https://github.com/vitest-dev/vitest",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "Vite-integrated unit, component and browser tests with mocking, coverage and benchmarking.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "a718e12109d7b98bac10c9f376dfeb6fe1ec309f",
+    "last_observed_commit_date": "2026-11-25T11:39:38Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for coordinate transforms, chart logic and regression fixtures. README currently requires Vite >=6.4 and Node >=22.12; verify version fit."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/vitest-dev/vitest/blob/main/README.md",
+      "sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
+      "sha": "0e5771dddf4e96ebc77c349f53fc763b910e63c0",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/vitest-dev/vitest/commit/a718e12109d7b98bac10c9f376dfeb6fe1ec309f",
+      "sha": "a718e12109d7b98bac10c9f376dfeb6fe1ec309f",
+      "observation": "Latest commit in collected snapshot: 2026-11-25T11:39:38Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/vitest-dev/vitest",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
