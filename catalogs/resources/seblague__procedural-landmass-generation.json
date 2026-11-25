@@ -1,0 +1,57 @@
+{
+  "id": "seblague/procedural-landmass-generation",
+  "upstream": "SebLague/Procedural-Landmass-Generation",
+  "url": "https://github.com/SebLague/Procedural-Landmass-Generation",
+  "department": "procedural-generation",
+  "role": "reference",
+  "description": "Companion source repository for a procedural landmass generation tutorial series.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "e350384ce8b59286b522c9546dcd4a34475e4aec",
+    "last_observed_commit_date": "2017-06-08T07:40:38Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for terrain generation ideas; README is brief, implementation and engine version must be inspected before adapting, and planar techniques require spherical-world validation."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/SebLague/Procedural-Landmass-Generation/blob/master/README.md",
+      "sha": "9a05d278ce3c4c08a8c021e742244680fbd2ac98",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/SebLague/Procedural-Landmass-Generation/blob/master/LICENSE.md",
+      "sha": "391dfe02864d15a5e54ba5fb62cc7a24bb64e82f",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/SebLague/Procedural-Landmass-Generation/commit/e350384ce8b59286b522c9546dcd4a34475e4aec",
+      "sha": "e350384ce8b59286b522c9546dcd4a34475e4aec",
+      "observation": "Latest commit in bulk evidence snapshot: 2017-06-08T07:40:38Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/SebLague/Procedural-Landmass-Generation",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
