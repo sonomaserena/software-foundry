@@ -1,0 +1,57 @@
+{
+  "id": "cloudflare/workerd",
+  "upstream": "cloudflare/workerd",
+  "url": "https://github.com/cloudflare/workerd",
+  "department": "infrastructure-deployment",
+  "role": "tool",
+  "description": "JavaScript/Wasm server runtime underlying Cloudflare Workers, supporting local development and self-hosting.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "b26b6c032c4232039cd36b812e0b553240500e3c",
+    "last_observed_commit_date": "2026-11-25T20:15:05Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for Workers runtime behavior and compatibility dates. README explicitly warns it is not a hardened sandbox; never execute untrusted code in it without adequate isolation. Hosting and operations remain separate costs."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/cloudflare/workerd/blob/main/README.md",
+      "sha": "62e30dd5ab502010f3cfbc7b19e7b2600c31ffe3",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/cloudflare/workerd/blob/main/LICENSE",
+      "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/cloudflare/workerd/commit/b26b6c032c4232039cd36b812e0b553240500e3c",
+      "sha": "b26b6c032c4232039cd36b812e0b553240500e3c",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T20:15:05Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/cloudflare/workerd",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
