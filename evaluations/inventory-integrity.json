@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "reviewed": 100,
+  "records_read": 100,
+  "pending": 26,
+  "unique_ids": 126,
+  "duplicate_ids": 0,
+  "department_counts": {
+    "ai-agent-tooling": 6,
+    "animation-effects": 5,
+    "astrology-astronomy": 7,
+    "audio-music": 3,
+    "data-apis": 6,
+    "design-assets": 6,
+    "game-development": 9,
+    "graphics-rendering": 7,
+    "infrastructure-deployment": 6,
+    "master-directories": 8,
+    "mobile-web": 8,
+    "procedural-generation": 8,
+    "security-privacy": 7,
+    "testing-debugging-performance": 7,
+    "ui-accessibility": 7
+  },
+  "allowed_use_counts": {
+    "reference-only": 100
+  },
+  "errors": [],
+  "scope": "Offline schema-v1 field/conditional checks, index reconciliation, path and evidence presence; not independent upstream verification or security audit."
+}
