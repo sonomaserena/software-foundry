@@ -1,0 +1,57 @@
+{
+  "id": "playcanvas/engine",
+  "upstream": "playcanvas/engine",
+  "url": "https://github.com/playcanvas/engine",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "Browser graphics engine with WebGPU/WebGL2 and modular entity/component systems.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "06e233b1a29120b208d3bdbae1f181e439bef8f8",
+    "last_observed_commit_date": "2026-11-25T15:51:49Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no install, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Evaluate for future 3D apps; replacing an existing engine would require explicit architecture and performance review; hosted editor terms separate."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/playcanvas/engine/blob/main/README.md",
+      "sha": "2e23aa6bdb4b5bc6821efb16d199e75dc0e29ccc",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/playcanvas/engine/blob/main/LICENSE",
+      "sha": "7f478db6d47a259cd70f74b1e69d8ce407fd0912",
+      "observation": "Root MIT license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/playcanvas/engine/commit/06e233b1a29120b208d3bdbae1f181e439bef8f8",
+      "sha": "06e233b1a29120b208d3bdbae1f181e439bef8f8",
+      "observation": "Latest commit from evidence snapshot: 2026-11-25T15:51:49Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/playcanvas/engine",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
