@@ -350,6 +350,48 @@
       "department": "data-apis",
       "description": "Asynchronous server-state fetching, caching, synchronization and mutation library.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "supabase/supabase",
+      "path": "catalogs/resources/supabase__supabase.json",
+      "department": "infrastructure-deployment",
+      "description": "Postgres-based backend platform with authentication, APIs, realtime, functions and file storage.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "gitleaks/gitleaks",
+      "path": "catalogs/resources/gitleaks__gitleaks.json",
+      "department": "security-privacy",
+      "description": "Secret detection tool for repositories and files.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "ossf/scorecard",
+      "path": "catalogs/resources/ossf__scorecard.json",
+      "department": "security-privacy",
+      "description": "Open-source supply-chain security practice assessment using automated heuristic checks.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "kenneynl/starter-kit-3d-platformer",
+      "path": "catalogs/resources/kenneynl__starter-kit-3d-platformer.json",
+      "department": "design-assets",
+      "description": "Godot 4.6 platformer starter with character controls, collectibles, camera, gamepad support and sample assets.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "open-meteo/open-meteo",
+      "path": "catalogs/resources/open-meteo__open-meteo.json",
+      "department": "data-apis",
+      "description": "Open-source weather API and weather-data processing service with forecasts, historical data and other APIs.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "radix-ui/primitives",
+      "path": "catalogs/resources/radix-ui__primitives.json",
+      "department": "ui-accessibility",
+      "description": "Low-level customizable web UI primitives with accessibility-oriented interaction behavior.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
