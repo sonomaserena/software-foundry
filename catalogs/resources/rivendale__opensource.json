@@ -1,0 +1,57 @@
+{
+  "id": "rivendale/opensource",
+  "upstream": "rivendale/opensource",
+  "url": "https://github.com/rivendale/opensource",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Agent-oriented catalog of open-source games and general software, with genre playbooks and license research guidance.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "534b5515f971b70e85c80bba8f1ddaf23607353e",
+    "last_observed_commit_date": "2026-11-14T22:18:41Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Excellent discovery multiplier; upstream claims 2,741 games/engines and 377 software resources. Do not inherit its license assessments or execute its glean scripts/installer; independently verify all linked resources."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/rivendale/opensource/blob/main/README.md",
+      "sha": "8024df78c8ada7b8e052ab3414598489e5a014ab",
+      "observation": "README reviewed for capability, architecture and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/rivendale/opensource/blob/main/LICENSE",
+      "sha": "852ffc7dafcba4aa453d6c1c7ba28a5fa0cb009a",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/rivendale/opensource/commit/534b5515f971b70e85c80bba8f1ddaf23607353e",
+      "sha": "534b5515f971b70e85c80bba8f1ddaf23607353e",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-14T22:18:41Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/rivendale/opensource",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
