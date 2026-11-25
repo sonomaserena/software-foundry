@@ -1,0 +1,811 @@
+{
+  "status": "passed",
+  "as_of": "2026-11-25",
+  "records_checked": 100,
+  "refresh_required": 0,
+  "metadata_comparison_requested": false,
+  "errors": [],
+  "entries": [
+    {
+      "id": "mrdoob/three.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "vasturiano/globe.gl",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "cosinekitty/astronomy",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "microsoft/playwright",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "sindresorhus/awesome",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "ellisonleao/magictools",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "nickelm/mote",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "bradtraversy/design-resources-for-developers",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "public-apis/public-apis",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "goldfire/howler.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "vitejs/vite",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "mapbox/earcut",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "seblague/spherical-gravity",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "auburn/fastnoiselite",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "vasturiano/three-globe",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "motiondivision/motion",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "vitest-dev/vitest",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "ionic-team/capacitor",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "colinhacks/zod",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "aloistr/swisseph",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "phaserjs/phaser",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "pixijs/pixijs",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "playcanvas/engine",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "pmndrs/cannon-es",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "jwagner/simplex-noise.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "floating-ui/floating-ui",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "github/github-mcp-server",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "google/osv-scanner",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "tabler/tabler-icons",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "vite-pwa/vite-plugin-pwa",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "ajv-validator/ajv",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "dequelabs/axe-core",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "rivendale/opensource",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "barrulus/proceduralterrains",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "donmccurdy/gltf-transform",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "pmndrs/postprocessing",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "juliangarnier/anime",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "googlechromelabs/web-audio-samples",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "cloudflare/workers-sdk",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "honojs/hono",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "shadcn-ui/ui",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "moment/luxon",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "googlechrome/workbox",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "g-battaglia/kerykeion",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "godotengine/godot",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "babylonjs/babylon.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "dimforge/rapier",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "recastnavigation/recastnavigation",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "dexie/dexie.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "tanstack/query",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "supabase/supabase",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "gitleaks/gitleaks",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "ossf/scorecard",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "kenneynl/starter-kit-3d-platformer",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "open-meteo/open-meteo",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "radix-ui/primitives",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "modelcontextprotocol/python-sdk",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "langchain-ai/langgraph",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "run-llama/llama_index",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "huggingface/transformers.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "ollama/ollama",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "expo/expo",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "tauri-apps/tauri",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "airbnb/lottie-web",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "rive-app/rive-wasm",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "tsparticles/tsparticles",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "tonejs/tone.js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "pmndrs/react-three-fiber",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "skyfielders/python-skyfield",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "astropy/astropy",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "commenthol/astronomia",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "stellarium/stellarium",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "visgl/deck.gl",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "phosphor-icons/core",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "rsms/inter",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "twbs/icons",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "practical-tutorials/project-based-learning",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "chalarangelo/30-seconds-of-code",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "awesome-selfhosted/awesome-selfhosted",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "simple-icons/simple-icons",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "sveltejs/svelte",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "vuejs/core",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "drizzle-team/drizzle-orm",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "stripe/stripe-js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "jestjs/jest",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "cypress-io/cypress",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "testing-library/dom-testing-library",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "googlechrome/lighthouse",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "owasp/cheatsheetseries",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "dependabot/dependabot-core",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "sigstore/cosign",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "seblague/procedural-landmass-generation",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "mourner/simplify-js",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "pmndrs/drei",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "tailwindlabs/headlessui",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "adobe/react-spectrum",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "saadeghi/daisyui",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "cloudflare/workerd",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    },
+    {
+      "id": "sitespeedio/sitespeed.io",
+      "review_age_days": 0,
+      "flags": [],
+      "refresh_required": false,
+      "metadata": "not-requested",
+      "upstream_recheck_required": true
+    }
+  ],
+  "scope": "Offline review age and optional metadata differences; no live rights, safety, maintenance or compatibility clearance."
+}
