@@ -1,0 +1,57 @@
+{
+  "id": "vasturiano/three-globe",
+  "upstream": "vasturiano/three-globe",
+  "url": "https://github.com/vasturiano/three-globe",
+  "department": "graphics-rendering",
+  "role": "dependency",
+  "description": "Three.js globe object with spherical projection, labels, arcs, custom layers and day/night examples.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "1e1f4400b80179809f761e632e207d9a3cfc298e",
+    "last_observed_commit_date": "2026-10-14T12:43:21Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for world-coordinate marker projection and layers; geographic conventions must be mapped to actual playable world geometry."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/vasturiano/three-globe/blob/master/README.md",
+      "sha": "6111ba10d51532013091905c041d45a7295e6ee5",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/vasturiano/three-globe/blob/master/LICENSE",
+      "sha": "9a4a81d61c416993a6d4db8dcfbeb5d38b0cf577",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/vasturiano/three-globe/commit/1e1f4400b80179809f761e632e207d9a3cfc298e",
+      "sha": "1e1f4400b80179809f761e632e207d9a3cfc298e",
+      "observation": "Latest commit in collected snapshot: 2026-10-14T12:43:21Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/vasturiano/three-globe",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
