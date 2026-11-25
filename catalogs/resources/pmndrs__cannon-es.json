@@ -1,0 +1,57 @@
+{
+  "id": "pmndrs/cannon-es",
+  "upstream": "pmndrs/cannon-es",
+  "url": "https://github.com/pmndrs/cannon-es",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "Typed JavaScript physics fork with ESM/CJS, collision and trigger bodies, sleeping bodies and custom friction gravity.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "dd971c4a604acdbb211955382e7a80de1f31edfb",
+    "last_observed_commit_date": "2024-01-06T04:10:13Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no install, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Research collision and object interactions; radial gravity per body needs separate design and physics-step performance testing."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/pmndrs/cannon-es/blob/master/readme.md",
+      "sha": "658c2d610ae72c89c8d8822e7499bdab8187934a",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/pmndrs/cannon-es/blob/master/LICENSE",
+      "sha": "f1a0ed0a402538a15a0f417efe4359c68b8e0014",
+      "observation": "Root MIT license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/pmndrs/cannon-es/commit/dd971c4a604acdbb211955382e7a80de1f31edfb",
+      "sha": "dd971c4a604acdbb211955382e7a80de1f31edfb",
+      "observation": "Latest commit from evidence snapshot: 2024-01-06T04:10:13Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/pmndrs/cannon-es",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
