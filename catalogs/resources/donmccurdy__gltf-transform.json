@@ -1,0 +1,57 @@
+{
+  "id": "donmccurdy/gltf-transform",
+  "upstream": "donmccurdy/glTF-Transform",
+  "url": "https://github.com/donmccurdy/glTF-Transform",
+  "department": "graphics-rendering",
+  "role": "tool",
+  "description": "JavaScript/TypeScript SDK and CLI for reproducible editing, optimization and conversion of glTF 2.0 assets.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f",
+    "last_observed_commit_date": "2026-10-16T16:09:08Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Evaluate offline model optimization for mobile load time; optional codecs and compression need separate rights, tooling and visual fidelity checks."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/donmccurdy/glTF-Transform/blob/main/README.md",
+      "sha": "0378637b45eca667ccfc9b3c596bfc4bce651fd5",
+      "observation": "README reviewed for capability, architecture and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md",
+      "sha": "066192ec0b90d3f593a83fcb0a694c2055269087",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/donmccurdy/glTF-Transform/commit/8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f",
+      "sha": "8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-10-16T16:09:08Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/donmccurdy/glTF-Transform",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
