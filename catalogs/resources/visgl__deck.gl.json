@@ -1,0 +1,57 @@
+{
+  "id": "visgl/deck.gl",
+  "upstream": "visgl/deck.gl",
+  "url": "https://github.com/visgl/deck.gl",
+  "department": "graphics-rendering",
+  "role": "dependency",
+  "description": "WebGL2/WebGPU data visualization framework with layered rendering, picking and cartographic projections.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, data and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "4819dcbe8253ab933c8dddaeb4971f937aa99422",
+    "last_observed_commit_date": "2026-11-25T16:33:53Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for geographic or layered map interfaces in future apps; assess coordinate assumptions, mobile performance and independent basemap provider terms. Not a direct replacement for the playable planet map."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/visgl/deck.gl/blob/master/README.md",
+      "sha": "aa8b0cba915c1d3130a6f50a2ff0dbf45956f0cc",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/visgl/deck.gl/blob/master/LICENSE",
+      "sha": "c4a81a00b36ba5e81056d51db21ec4bae1426f16",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/visgl/deck.gl/commit/4819dcbe8253ab933c8dddaeb4971f937aa99422",
+      "sha": "4819dcbe8253ab933c8dddaeb4971f937aa99422",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T16:33:53Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/visgl/deck.gl",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
