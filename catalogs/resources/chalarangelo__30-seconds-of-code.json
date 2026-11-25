@@ -1,0 +1,57 @@
+{
+  "id": "chalarangelo/30-seconds-of-code",
+  "upstream": "Chalarangelo/30-seconds-of-code",
+  "url": "https://github.com/Chalarangelo/30-seconds-of-code",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Searchable coding articles and short programming examples.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "scope": "Root license text inspected; subcomponents, assets, data and linked resource rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Attribute snippets and indicate modifications as required. Do not reuse other website text, assets or source absent explicit permission."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "bd756f8b2283a38560efe83cb30af38324d4e9e9",
+    "last_observed_commit_date": "2026-09-09T11:56:56Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for small algorithms and implementation patterns. README limits CC BY to snippets unless otherwise specified and reserves other material; new content contributions closed."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/Chalarangelo/30-seconds-of-code/blob/master/README.md",
+      "sha": "ee297cc3bdced7bb73ee3ee24bc90a4a2b4d1a5a",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/Chalarangelo/30-seconds-of-code/blob/master/LICENSE",
+      "sha": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/Chalarangelo/30-seconds-of-code/commit/bd756f8b2283a38560efe83cb30af38324d4e9e9",
+      "sha": "bd756f8b2283a38560efe83cb30af38324d4e9e9",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-09-09T11:56:56Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/Chalarangelo/30-seconds-of-code",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
