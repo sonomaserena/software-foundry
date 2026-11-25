@@ -1,0 +1,57 @@
+{
+  "id": "mourner/simplify-js",
+  "upstream": "mourner/simplify-js",
+  "url": "https://github.com/mourner/simplify-js",
+  "department": "procedural-generation",
+  "role": "dependency",
+  "description": "JavaScript polyline simplification library extracted from Leaflet.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "BSD-2-Clause",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Retain copyright, conditions and disclaimer in applicable source and binary distributions."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "0777f8ac6f81b15239a4dc80b6d83f956b1b7110",
+    "last_observed_commit_date": "2022-11-06T11:38:25Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential map paths and contour simplification; validate projected coordinate distance, tolerances, topology and spherical seams before use."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/mourner/simplify-js/blob/master/README.md",
+      "sha": "808c77a008c82ab07d1a39e70daf349611734ae2",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/mourner/simplify-js/blob/master/LICENSE",
+      "sha": "bda6bcc2dc1f5ac029c03750c72c07b5ba8b4f82",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/mourner/simplify-js/commit/0777f8ac6f81b15239a4dc80b6d83f956b1b7110",
+      "sha": "0777f8ac6f81b15239a4dc80b6d83f956b1b7110",
+      "observation": "Latest commit in bulk evidence snapshot: 2022-11-06T11:38:25Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/mourner/simplify-js",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
