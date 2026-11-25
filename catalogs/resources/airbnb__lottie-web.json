@@ -1,0 +1,58 @@
+{
+  "id": "airbnb/lottie-web",
+  "upstream": "airbnb/lottie-web",
+  "url": "https://github.com/airbnb/lottie-web",
+  "department": "animation-effects",
+  "role": "dependency",
+  "description": "Web animation player for JSON animations exported from After Effects using Bodymovin.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+    "last_observed_commit_date": "2024-11-19T12:25:21Z",
+    "release_review": "not performed",
+    "qualification": "Latest observed commit dates to 2024; recheck release activity and support before integration."
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for decorative animations and onboarding; snapshot latest commit dates to 2024, so recheck releases and maintenance. Verify animation asset rights, authoring costs and reduced motion; do not follow legacy installer instructions automatically."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/airbnb/lottie-web/blob/master/README.md",
+      "sha": "98de95b9459860384d8c42c129df278d94883ac4",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/airbnb/lottie-web/blob/master/LICENSE.md",
+      "sha": "9c1cd7cb84357f4aa3d57ff961cd37d993055ef5",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/airbnb/lottie-web/commit/bede03d25d232826e0c9dca1733d542d8a7754fb",
+      "sha": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+      "observation": "Latest commit in bulk evidence snapshot: 2024-11-19T12:25:21Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/airbnb/lottie-web",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
