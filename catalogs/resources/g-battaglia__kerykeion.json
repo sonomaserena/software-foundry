@@ -1,0 +1,57 @@
+{
+  "id": "g-battaglia/kerykeion",
+  "upstream": "g-battaglia/kerykeion",
+  "url": "https://github.com/g-battaglia/kerykeion",
+  "department": "astrology-astronomy",
+  "role": "dependency",
+  "description": "Python astrology library for planets, houses, aspects and SVG natal, synastry, transit and composite charts.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "blocked pending project-specific licensing review",
+    "obligations": "Assess copyleft, corresponding source and network interaction obligations; no copying or integration authorized."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "b8e10c63c58e446d0c00ca43d80086859129d0db",
+    "last_observed_commit_date": "2026-11-12T12:23:43Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for feature coverage and documentation only; AGPL copyleft and possible network-source obligations require review, including ephemeris dependency licensing. No proprietary code integration cleared."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/g-battaglia/kerykeion/blob/main/README.md",
+      "sha": "206f361c55d39f80a76ab394364df490ddc5193a",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/g-battaglia/kerykeion/blob/main/LICENSE",
+      "sha": "19bae35887757f088b6c6bbad90a7dbc8791f641",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/g-battaglia/kerykeion/commit/b8e10c63c58e446d0c00ca43d80086859129d0db",
+      "sha": "b8e10c63c58e446d0c00ca43d80086859129d0db",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-12T12:23:43Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/g-battaglia/kerykeion",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
