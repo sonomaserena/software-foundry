@@ -1,37 +1,5 @@
 [
   {
-    "id": "public-apis/public-apis",
-    "upstream": "public-apis/public-apis",
-    "url": "https://github.com/public-apis/public-apis",
-    "department": "master-directories",
-    "role": "directory",
-    "description": "Public API discovery",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "bradtraversy/design-resources-for-developers",
-    "upstream": "bradtraversy/design-resources-for-developers",
-    "url": "https://github.com/bradtraversy/design-resources-for-developers",
-    "department": "master-directories",
-    "role": "directory",
-    "description": "Design and asset directories",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "terkelg/awesome-creative-coding",
     "upstream": "terkelg/awesome-creative-coding",
     "url": "https://github.com/terkelg/awesome-creative-coding",
@@ -105,11 +73,39 @@
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
+    "license": {
+      "spdx": null,
+      "scope": "Not established; checked two conventional paths.",
+      "commercial_reuse": "blocked pending license evidence"
+    },
+    "maintenance": {
+      "archived": false,
+      "branch": "master",
+      "last_observed_commit": "c2580bfb26e53a1091449ca585f074997d0c68ac",
+      "last_observed_commit_date": "2026-11-25T20:00:33Z"
+    },
     "security": null,
     "project_fit": null,
-    "evidence": []
+    "evidence": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/ripienaar/free-for-dev",
+        "observation": "Canonical public repository; not archived."
+      },
+      {
+        "kind": "maintenance",
+        "url": "https://github.com/ripienaar/free-for-dev/commit/c2580bfb26e53a1091449ca585f074997d0c68ac",
+        "sha": "c2580bfb26e53a1091449ca585f074997d0c68ac",
+        "observation": "Latest returned commit 2026-11-25T20:00:33Z"
+      },
+      {
+        "kind": "readme",
+        "url": "https://github.com/ripienaar/free-for-dev/blob/master/README.md",
+        "sha": "c247f3d38a22c70daf8992d98674097fe29032fc",
+        "observation": "Free developer-tier service directory; LICENSE and LICENSE.md returned 404. Verify license metadata and provider-specific current pricing independently."
+      }
+    ],
+    "review_notes": "Free developer-tier service directory; LICENSE and LICENSE.md returned 404. Verify license metadata and provider-specific current pricing independently."
   },
   {
     "id": "awesome-selfhosted/awesome-selfhosted",
@@ -288,22 +284,6 @@
     "evidence": []
   },
   {
-    "id": "nickelm/mote",
-    "upstream": "nickelm/mote",
-    "url": "https://github.com/nickelm/mote",
-    "department": "procedural-generation",
-    "role": "reference",
-    "description": "Miniature planet movement example",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "lasseastrup/tinyplanet",
     "upstream": "lasseastrup/Tinyplanet",
     "url": "https://github.com/lasseastrup/Tinyplanet",
@@ -313,11 +293,39 @@
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
+    "license": {
+      "spdx": null,
+      "scope": "Not established; checked two conventional paths.",
+      "commercial_reuse": "blocked pending license evidence"
+    },
+    "maintenance": {
+      "archived": false,
+      "branch": "main",
+      "last_observed_commit": "9da3516384503f3bbdc1fa6717b07caea76dfe97",
+      "last_observed_commit_date": "2026-11-23T21:43:16Z"
+    },
     "security": null,
     "project_fit": null,
-    "evidence": []
+    "evidence": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/lasseastrup/Tinyplanet",
+        "observation": "Canonical public repository; not archived."
+      },
+      {
+        "kind": "maintenance",
+        "url": "https://github.com/lasseastrup/Tinyplanet/commit/9da3516384503f3bbdc1fa6717b07caea76dfe97",
+        "sha": "9da3516384503f3bbdc1fa6717b07caea76dfe97",
+        "observation": "Latest returned commit 2026-11-23T21:43:16Z"
+      },
+      {
+        "kind": "readme",
+        "url": "https://github.com/lasseastrup/Tinyplanet/blob/main/README.md",
+        "sha": "6274f0b284cc1490fcb582cf8b32457216522036",
+        "observation": "TypeScript/Three.js generator with seeded terrain, climate, atmosphere and tiny diorama vegetation/villages. Root LICENSE and LICENSE.md returned 404; no conclusion about actual license; block code/assets reuse and investigate other license sources."
+      }
+    ],
+    "review_notes": "TypeScript/Three.js generator with seeded terrain, climate, atmosphere and tiny diorama vegetation/villages. Root LICENSE and LICENSE.md returned 404; no conclusion about actual license; block code/assets reuse and investigate other license sources."
   },
   {
     "id": "troisjs/little-planet",
@@ -329,11 +337,33 @@
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
+    "license": {
+      "spdx": null,
+      "scope": "Not established; checked two conventional paths.",
+      "commercial_reuse": "blocked pending license evidence"
+    },
+    "maintenance": {
+      "archived": false,
+      "branch": "master",
+      "last_observed_commit": "34f5ff1daf81b29d3aeec01e0eb6809a75a53ec1",
+      "last_observed_commit_date": "2021-03-19T07:15:12Z"
+    },
     "security": null,
     "project_fit": null,
-    "evidence": []
+    "evidence": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/troisjs/little-planet",
+        "observation": "Canonical public repository; not archived."
+      },
+      {
+        "kind": "maintenance",
+        "url": "https://github.com/troisjs/little-planet/commit/34f5ff1daf81b29d3aeec01e0eb6809a75a53ec1",
+        "sha": "34f5ff1daf81b29d3aeec01e0eb6809a75a53ec1",
+        "observation": "Latest returned commit 2021-03-19T07:15:12Z"
+      }
+    ],
+    "review_notes": "Repository exists, but README.md/readme.md and LICENSE/LICENSE.md returned 404. Old last observed commit. Capability and rights unresolved; do not use for implementation."
   },
   {
     "id": "seblague/spherical-gravity",
@@ -406,22 +436,6 @@
     "department": "procedural-generation",
     "role": "dependency",
     "description": "JavaScript noise generation",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "mapbox/earcut",
-    "upstream": "mapbox/earcut",
-    "url": "https://github.com/mapbox/earcut",
-    "department": "procedural-generation",
-    "role": "dependency",
-    "description": "Polygon triangulation",
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
@@ -678,22 +692,6 @@
     "department": "animation-effects",
     "role": "dependency",
     "description": "Particle animation",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "goldfire/howler.js",
-    "upstream": "goldfire/howler.js",
-    "url": "https://github.com/goldfire/howler.js",
-    "department": "audio-music",
-    "role": "dependency",
-    "description": "Cross-browser sound playback",
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
@@ -1014,22 +1012,6 @@
     "department": "ui-accessibility",
     "role": "dependency",
     "description": "Tailwind component styles",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "vitejs/vite",
-    "upstream": "vitejs/vite",
-    "url": "https://github.com/vitejs/vite",
-    "department": "mobile-web",
-    "role": "dependency",
-    "description": "Web development build tooling",
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
