@@ -1,0 +1,57 @@
+{
+  "id": "ossf/scorecard",
+  "upstream": "ossf/scorecard",
+  "url": "https://github.com/ossf/scorecard",
+  "department": "security-privacy",
+  "role": "tool",
+  "description": "Open-source supply-chain security practice assessment using automated heuristic checks.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "789a810815a4398abf14b10898b111d3ced5d94d",
+    "last_observed_commit_date": "2026-11-23T13:43:07Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful future Foundry evaluation aid; examine individual checks and missing data rather than treating scores as security certification. Check permissions and output disclosure before scanning private repositories."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/ossf/scorecard/blob/main/README.md",
+      "sha": "5ea1831ceefe677d1d239419c00f5fb469190af2",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/ossf/scorecard/blob/main/LICENSE",
+      "sha": "18f7f43fde86f7ef648559da1e3b2ba46c167f90",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/ossf/scorecard/commit/789a810815a4398abf14b10898b111d3ced5d94d",
+      "sha": "789a810815a4398abf14b10898b111d3ced5d94d",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-23T13:43:07Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/ossf/scorecard",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
