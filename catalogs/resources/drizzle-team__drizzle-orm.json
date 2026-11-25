@@ -1,0 +1,57 @@
+{
+  "id": "drizzle-team/drizzle-orm",
+  "upstream": "drizzle-team/drizzle-orm",
+  "url": "https://github.com/drizzle-team/drizzle-orm",
+  "department": "infrastructure-deployment",
+  "role": "tool",
+  "description": "TypeScript SQL ORM with typed schemas, queries and migration tooling; README lists Cloudflare D1 support.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+    "last_observed_commit_date": "2026-11-13T14:07:33Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential structured storage for future Workers apps; verify driver, D1 transaction semantics, migrations, backups, parameterized queries and actual service costs."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/drizzle-team/drizzle-orm/blob/main/README.md",
+      "sha": "ea8205d0669fca66eb16eb4cee1e0178388a2ee3",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/drizzle-team/drizzle-orm/blob/main/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/drizzle-team/drizzle-orm/commit/3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+      "sha": "3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-13T14:07:33Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/drizzle-team/drizzle-orm",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
