@@ -1,0 +1,57 @@
+{
+  "id": "vite-pwa/vite-plugin-pwa",
+  "upstream": "vite-pwa/vite-plugin-pwa",
+  "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Framework-agnostic Vite plugin for web app manifests, service workers, offline caching and asset generation.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "355cf3dd283ca50da3ac4759501e9c3312a3da91",
+    "last_observed_commit_date": "2026-10-09T20:56:18Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no installation, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for installed browser apps; check Node/Vite requirements, cache invalidation and offline save behavior, particularly on iOS."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/README.md",
+      "sha": "396a3b8c0ecf79a3366fd18a8eef39d26f0cc90b",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/LICENSE",
+      "sha": "97b7cc87199ed2947e15ad3268d211dc3f245bd1",
+      "observation": "Root license text inspected; lengthy license excerpt reviewed, no full legal analysis."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa/commit/355cf3dd283ca50da3ac4759501e9c3312a3da91",
+      "sha": "355cf3dd283ca50da3ac4759501e9c3312a3da91",
+      "observation": "Latest commit from evidence snapshot: 2026-10-09T20:56:18Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
