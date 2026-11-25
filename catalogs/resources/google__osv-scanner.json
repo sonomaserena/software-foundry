@@ -1,0 +1,57 @@
+{
+  "id": "google/osv-scanner",
+  "upstream": "google/osv-scanner",
+  "url": "https://github.com/google/osv-scanner",
+  "department": "security-privacy",
+  "role": "tool",
+  "description": "Dependency and container vulnerability scanner using OSV and OSV-Scalibr.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text inspected; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review Apache-2.0 redistribution, attribution, NOTICE and modification requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "66586f4a200a7b08f0e202ac1894bc7670424ede",
+    "last_observed_commit_date": "2026-11-23T23:44:33Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no installation, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for dependency admission and release audits; inspect privacy/network behavior and coverage limitations; a clean scan is not proof of safety."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/google/osv-scanner/blob/main/README.md",
+      "sha": "f3e9346be71885ee20e438c62e237dbdd1d21433",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/google/osv-scanner/blob/main/LICENSE",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "observation": "Root license text inspected; lengthy license excerpt reviewed, no full legal analysis."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/google/osv-scanner/commit/66586f4a200a7b08f0e202ac1894bc7670424ede",
+      "sha": "66586f4a200a7b08f0e202ac1894bc7670424ede",
+      "observation": "Latest commit from evidence snapshot: 2026-11-23T23:44:33Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/google/osv-scanner",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
