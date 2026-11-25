@@ -158,54 +158,6 @@
     "review_notes": "Repository exists, but README.md/readme.md and LICENSE/LICENSE.md returned 404. Old last observed commit. Capability and rights unresolved; do not use for implementation."
   },
   {
-    "id": "seblague/procedural-landmass-generation",
-    "upstream": "SebLague/Procedural-Landmass-Generation",
-    "url": "https://github.com/SebLague/Procedural-Landmass-Generation",
-    "department": "procedural-generation",
-    "role": "reference",
-    "description": "Procedural terrain example",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "mourner/simplify-js",
-    "upstream": "mourner/simplify-js",
-    "url": "https://github.com/mourner/simplify-js",
-    "department": "procedural-generation",
-    "role": "dependency",
-    "description": "Geometry simplification",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "pmndrs/drei",
-    "upstream": "pmndrs/drei",
-    "url": "https://github.com/pmndrs/drei",
-    "department": "graphics-rendering",
-    "role": "dependency",
-    "description": "Helpers for React Three Fiber",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "khronosgroup/gltf",
     "upstream": "KhronosGroup/glTF",
     "url": "https://github.com/KhronosGroup/glTF",
@@ -299,7 +251,8 @@
     "maintenance": null,
     "security": null,
     "project_fit": null,
-    "evidence": []
+    "evidence": [],
+    "review_notes": "Batch 10 connector could not return readable README.md; defer pending verified source access."
   },
   {
     "id": "spotify/pedalboard",
@@ -352,22 +305,6 @@
     "review_notes": "Bulk evidence snapshot reports archived=true; defer active-library admission pending independent confirmation and maintenance assessment. No reuse authorized."
   },
   {
-    "id": "tailwindlabs/headlessui",
-    "upstream": "tailwindlabs/headlessui",
-    "url": "https://github.com/tailwindlabs/headlessui",
-    "department": "ui-accessibility",
-    "role": "dependency",
-    "description": "Headless UI components",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "ariakit/ariakit",
     "upstream": "ariakit/ariakit",
     "url": "https://github.com/ariakit/ariakit",
@@ -384,44 +321,12 @@
     "evidence": []
   },
   {
-    "id": "adobe/react-spectrum",
-    "upstream": "adobe/react-spectrum",
-    "url": "https://github.com/adobe/react-spectrum",
-    "department": "ui-accessibility",
-    "role": "dependency",
-    "description": "Accessible React interface components",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "lucide-icons/lucide",
     "upstream": "lucide-icons/lucide",
     "url": "https://github.com/lucide-icons/lucide",
     "department": "ui-accessibility",
     "role": "asset",
     "description": "Interface icon assets",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "saadeghi/daisyui",
-    "upstream": "saadeghi/daisyui",
-    "url": "https://github.com/saadeghi/daisyui",
-    "department": "ui-accessibility",
-    "role": "dependency",
-    "description": "Tailwind component styles",
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
@@ -545,22 +450,6 @@
     "evidence": []
   },
   {
-    "id": "cloudflare/workerd",
-    "upstream": "cloudflare/workerd",
-    "url": "https://github.com/cloudflare/workerd",
-    "department": "infrastructure-deployment",
-    "role": "tool",
-    "description": "Workers runtime implementation",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "pocketbase/pocketbase",
     "upstream": "pocketbase/pocketbase",
     "url": "https://github.com/pocketbase/pocketbase",
@@ -610,22 +499,6 @@
     "project_fit": null,
     "evidence": [],
     "review_notes": "Connector failed to read LICENSE during batch 09; defer pending direct license text verification."
-  },
-  {
-    "id": "sitespeedio/sitespeed.io",
-    "upstream": "sitespeedio/sitespeed.io",
-    "url": "https://github.com/sitespeedio/sitespeed.io",
-    "department": "testing-debugging-performance",
-    "role": "tool",
-    "description": "Web performance testing",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
   },
   {
     "id": "google/fonts",
