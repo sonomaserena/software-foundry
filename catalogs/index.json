@@ -224,6 +224,48 @@
       "department": "ui-accessibility",
       "description": "Automated HTML accessibility testing engine with WCAG rules and manual-review flags.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "rivendale/opensource",
+      "path": "catalogs/resources/rivendale__opensource.json",
+      "department": "master-directories",
+      "description": "Agent-oriented catalog of open-source games and general software, with genre playbooks and license research guidance.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "barrulus/proceduralterrains",
+      "path": "catalogs/resources/barrulus__proceduralterrains.json",
+      "department": "procedural-generation",
+      "description": "React/Vite/Three.js WebGL2 terrain editor with GPU-driven noise, cube-sphere planets, atmosphere and clouds.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "donmccurdy/gltf-transform",
+      "path": "catalogs/resources/donmccurdy__gltf-transform.json",
+      "department": "graphics-rendering",
+      "description": "JavaScript/TypeScript SDK and CLI for reproducible editing, optimization and conversion of glTF 2.0 assets.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "pmndrs/postprocessing",
+      "path": "catalogs/resources/pmndrs__postprocessing.json",
+      "department": "graphics-rendering",
+      "description": "Three.js post-processing library with effect composition, bloom and color-space handling.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "juliangarnier/anime",
+      "path": "catalogs/resources/juliangarnier__anime.json",
+      "department": "animation-effects",
+      "description": "JavaScript animation library for CSS, SVG, DOM attributes and JavaScript objects.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "googlechromelabs/web-audio-samples",
+      "path": "catalogs/resources/googlechromelabs__web-audio-samples.json",
+      "department": "audio-music",
+      "description": "Chrome Web Audio Team sample-site source and examples.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
