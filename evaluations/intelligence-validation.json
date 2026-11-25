@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "assessments": [
+    {
+      "assessment": "budget-distribution-reference",
+      "decisions": [
+        {
+          "id": "ionic-team/capacitor",
+          "decision": "reference-only",
+          "aggregate": null
+        },
+        {
+          "id": "vite-pwa/vite-plugin-pwa",
+          "decision": "reference-only",
+          "aggregate": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "assessment": "commercial-ephemeris-gate",
+      "decisions": [
+        {
+          "id": "aloistr/swisseph",
+          "decision": "blocked",
+          "aggregate": null
+        },
+        {
+          "id": "commenthol/astronomia",
+          "decision": "blocked",
+          "aggregate": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "assessment": "spherical-navigation-reference",
+      "decisions": [
+        {
+          "id": "nickelm/mote",
+          "decision": "reference-only",
+          "aggregate": null
+        },
+        {
+          "id": "vasturiano/globe.gl",
+          "decision": "reference-only",
+          "aggregate": null
+        },
+        {
+          "id": "microsoft/playwright",
+          "decision": "reference-only",
+          "aggregate": null
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "scope": "Offline fixture consistency and gate logic; not client tests, live upstream verification or security clearance."
+}
