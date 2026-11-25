@@ -1,0 +1,57 @@
+{
+  "id": "ajv-validator/ajv",
+  "upstream": "ajv-validator/ajv",
+  "url": "https://github.com/ajv-validator/ajv",
+  "department": "data-apis",
+  "role": "dependency",
+  "description": "JSON Schema and JTD validator supporting modern browsers and Node.js, including draft 2020-12.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+    "last_observed_commit_date": "2026-04-24T13:46:21Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no installation, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential validation for Foundry records and app data; use trusted schemas, limit untrusted inputs and verify supported draft/runtime."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/ajv-validator/ajv/blob/master/README.md",
+      "sha": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/ajv-validator/ajv/blob/master/LICENSE",
+      "sha": "139162ad2c389a18d3d66e159a2821b2e40087fc",
+      "observation": "Root license text inspected; lengthy license excerpt reviewed, no full legal analysis."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/ajv-validator/ajv/commit/f177fe323420ccb23e1a79445fd470cbf80aee7c",
+      "sha": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+      "observation": "Latest commit from evidence snapshot: 2026-04-24T13:46:21Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/ajv-validator/ajv",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
