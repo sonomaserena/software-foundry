@@ -1,0 +1,57 @@
+{
+  "id": "run-llama/llama_index",
+  "upstream": "run-llama/llama_index",
+  "url": "https://github.com/run-llama/llama_index",
+  "department": "ai-agent-tooling",
+  "role": "tool",
+  "description": "Python framework for agentic applications and retrieval over indexed data.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, models, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "0d4f96876cfe7e325f3c1b72ec5f5f580f173bb5",
+    "last_observed_commit_date": "2026-11-25T19:27:02Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential future semantic retrieval; README indicates company focus shifted to document parsing products. Review core package maintenance, integration licenses, data disclosure and paid service costs."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/run-llama/llama_index/blob/main/README.md",
+      "sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/run-llama/llama_index/blob/main/LICENSE",
+      "sha": "e6074042d0391061b7d7d45d21e6693ae108daec",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/run-llama/llama_index/commit/0d4f96876cfe7e325f3c1b72ec5f5f580f173bb5",
+      "sha": "0d4f96876cfe7e325f3c1b72ec5f5f580f173bb5",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:27:02Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/run-llama/llama_index",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
