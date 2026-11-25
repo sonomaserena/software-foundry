@@ -542,22 +542,6 @@
     "evidence": []
   },
   {
-    "id": "radix-ui/primitives",
-    "upstream": "radix-ui/primitives",
-    "url": "https://github.com/radix-ui/primitives",
-    "department": "ui-accessibility",
-    "role": "dependency",
-    "description": "Accessible component primitives",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "tailwindlabs/headlessui",
     "upstream": "tailwindlabs/headlessui",
     "url": "https://github.com/tailwindlabs/headlessui",
@@ -766,22 +750,6 @@
     "evidence": []
   },
   {
-    "id": "open-meteo/open-meteo",
-    "upstream": "open-meteo/open-meteo",
-    "url": "https://github.com/open-meteo/open-meteo",
-    "department": "data-apis",
-    "role": "tool",
-    "description": "Weather data service; review usage terms",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "axios/axios",
     "upstream": "axios/axios",
     "url": "https://github.com/axios/axios",
@@ -926,22 +894,6 @@
     "evidence": []
   },
   {
-    "id": "supabase/supabase",
-    "upstream": "supabase/supabase",
-    "url": "https://github.com/supabase/supabase",
-    "department": "infrastructure-deployment",
-    "role": "tool",
-    "description": "Backend service platform",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "pocketbase/pocketbase",
     "upstream": "pocketbase/pocketbase",
     "url": "https://github.com/pocketbase/pocketbase",
@@ -952,10 +904,28 @@
     "allowed_use": "discovery-only",
     "reviewed_at": null,
     "license": null,
-    "maintenance": null,
+    "maintenance": {
+      "archived": true,
+      "branch": "master",
+      "last_observed_commit": "7f2773ec234b62d0b80ca47c508397cb3d0da3ea",
+      "last_observed_commit_date": "2026-10-26T18:07:11Z"
+    },
     "security": null,
     "project_fit": null,
-    "evidence": []
+    "evidence": [
+      {
+        "kind": "repository",
+        "url": "https://github.com/pocketbase/pocketbase",
+        "observation": "Bulk snapshot reports archived=true; current status needs recheck."
+      },
+      {
+        "kind": "maintenance",
+        "url": "https://github.com/pocketbase/pocketbase/commit/7f2773ec234b62d0b80ca47c508397cb3d0da3ea",
+        "sha": "7f2773ec234b62d0b80ca47c508397cb3d0da3ea",
+        "observation": "Latest commit in snapshot: 2026-10-26T18:07:11Z"
+      }
+    ],
+    "review_notes": "Bulk evidence snapshot reports archived=true; defer admission as active backend until current upstream status is independently confirmed. No installation or reuse authorized."
   },
   {
     "id": "drizzle-team/drizzle-orm",
@@ -1102,38 +1072,6 @@
     "evidence": []
   },
   {
-    "id": "gitleaks/gitleaks",
-    "upstream": "gitleaks/gitleaks",
-    "url": "https://github.com/gitleaks/gitleaks",
-    "department": "security-privacy",
-    "role": "tool",
-    "description": "Credential leak detection",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "ossf/scorecard",
-    "upstream": "ossf/scorecard",
-    "url": "https://github.com/ossf/scorecard",
-    "department": "security-privacy",
-    "role": "tool",
-    "description": "Open-source supply chain assessment",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
     "id": "owasp/cheatsheetseries",
     "upstream": "OWASP/CheatSheetSeries",
     "url": "https://github.com/OWASP/CheatSheetSeries",
@@ -1268,22 +1206,6 @@
     "department": "design-assets",
     "role": "asset",
     "description": "Material Design icon collection",
-    "status": "candidate",
-    "allowed_use": "discovery-only",
-    "reviewed_at": null,
-    "license": null,
-    "maintenance": null,
-    "security": null,
-    "project_fit": null,
-    "evidence": []
-  },
-  {
-    "id": "kenneynl/starter-kit-3d-platformer",
-    "upstream": "kenneyNL/Starter-Kit-3D-Platformer",
-    "url": "https://github.com/kenneyNL/Starter-Kit-3D-Platformer",
-    "department": "design-assets",
-    "role": "example",
-    "description": "Game starter and asset reference; review separate rights",
     "status": "candidate",
     "allowed_use": "discovery-only",
     "reviewed_at": null,
