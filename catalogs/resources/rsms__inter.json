@@ -1,0 +1,57 @@
+{
+  "id": "rsms/inter",
+  "upstream": "rsms/inter",
+  "url": "https://github.com/rsms/inter",
+  "department": "design-assets",
+  "role": "asset",
+  "description": "Screen-oriented variable typeface with readability features and tabular numbers.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "OFL-1.1",
+    "scope": "Root license text inspected; subcomponents, assets, data and linked resource rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Retain OFL notices, respect reserved names and do not sell fonts by themselves."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "353b61b9f4430d5f420d56605a6e7993e0941470",
+    "last_observed_commit_date": "2024-11-19T03:16:10Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential interface typography reference; check font version, rendering, file size, reserved font names and attribution. Last observed snapshot commit is from 2024; check current releases before reuse."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/rsms/inter/blob/master/README.md",
+      "sha": "f73ae044f5cef37b82a49b5ec789b17733a649da",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/rsms/inter/blob/master/LICENSE.txt",
+      "sha": "9b2ca37b3ffc77391d8b2ebef4a974ef32bf46ea",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/rsms/inter/commit/353b61b9f4430d5f420d56605a6e7993e0941470",
+      "sha": "353b61b9f4430d5f420d56605a6e7993e0941470",
+      "observation": "Latest commit in bulk evidence snapshot: 2024-11-19T03:16:10Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/rsms/inter",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
