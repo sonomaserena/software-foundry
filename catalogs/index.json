@@ -308,6 +308,48 @@
       "department": "astrology-astronomy",
       "description": "Python astrology library for planets, houses, aspects and SVG natal, synastry, transit and composite charts.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "godotengine/godot",
+      "path": "catalogs/resources/godotengine__godot.json",
+      "department": "game-development",
+      "description": "Cross-platform 2D and 3D game engine with desktop, mobile and web exports.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "babylonjs/babylon.js",
+      "path": "catalogs/resources/babylonjs__babylon.js.json",
+      "department": "game-development",
+      "description": "Web 3D engine with typed modular packages and interactive playground examples.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "dimforge/rapier",
+      "path": "catalogs/resources/dimforge__rapier.json",
+      "department": "game-development",
+      "description": "Rust 2D/3D physics engines with examples for JavaScript and other bindings.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "recastnavigation/recastnavigation",
+      "path": "catalogs/resources/recastnavigation__recastnavigation.json",
+      "department": "game-development",
+      "description": "C++ modular navigation mesh generation, runtime pathfinding and crowd simulation.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "dexie/dexie.js",
+      "path": "catalogs/resources/dexie__dexie.js.json",
+      "department": "data-apis",
+      "description": "IndexedDB wrapper for browser, PWA and hybrid application persistence.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "tanstack/query",
+      "path": "catalogs/resources/tanstack__query.json",
+      "department": "data-apis",
+      "description": "Asynchronous server-state fetching, caching, synchronization and mutation library.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
