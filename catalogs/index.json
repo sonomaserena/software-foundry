@@ -434,6 +434,48 @@
       "department": "mobile-web",
       "description": "React and JavaScript platform for native Android/iOS and web apps.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "tauri-apps/tauri",
+      "path": "catalogs/resources/tauri-apps__tauri.json",
+      "department": "mobile-web",
+      "description": "Cross-platform application framework using a Rust backend and system webviews, with desktop and mobile targets.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "airbnb/lottie-web",
+      "path": "catalogs/resources/airbnb__lottie-web.json",
+      "department": "animation-effects",
+      "description": "Web animation player for JSON animations exported from After Effects using Bodymovin.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "rive-app/rive-wasm",
+      "path": "catalogs/resources/rive-app__rive-wasm.json",
+      "department": "animation-effects",
+      "description": "JavaScript/TypeScript and WASM runtime for interactive Rive animations, artboards and state machines.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "tsparticles/tsparticles",
+      "path": "catalogs/resources/tsparticles__tsparticles.json",
+      "department": "animation-effects",
+      "description": "TypeScript browser particle library with integrations for multiple UI frameworks.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "tonejs/tone.js",
+      "path": "catalogs/resources/tonejs__tone.js.json",
+      "department": "audio-music",
+      "description": "Web Audio music framework with synths, effects, global transport and precise scheduling.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "pmndrs/react-three-fiber",
+      "path": "catalogs/resources/pmndrs__react-three-fiber.json",
+      "department": "game-development",
+      "description": "React renderer for Three.js with declarative scenes, reusable components and render-loop hooks.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
