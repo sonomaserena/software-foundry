@@ -1,0 +1,57 @@
+{
+  "id": "cloudflare/workers-sdk",
+  "upstream": "cloudflare/workers-sdk",
+  "url": "https://github.com/cloudflare/workers-sdk",
+  "department": "infrastructure-deployment",
+  "role": "tool",
+  "description": "Official Cloudflare Workers development tooling repository, including Wrangler CLI and project setup.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements; verify package-level and alternative licenses."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "63058fe24039c16ef0c328e13b53eb470478eca8",
+    "last_observed_commit_date": "2026-11-25T18:14:37Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for existing Workers deployments and future apps; inspect package-specific and alternative licensing, platform limits, secrets and costs."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/cloudflare/workers-sdk/blob/main/README.md",
+      "sha": "feb90d4d6a28e25dcc1ba517e33f6499597078c6",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/cloudflare/workers-sdk/blob/main/LICENSE-APACHE",
+      "sha": "1b5ec8b78e237b5c3b3d812a7c0a6589d0f7161d",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/cloudflare/workers-sdk/commit/63058fe24039c16ef0c328e13b53eb470478eca8",
+      "sha": "63058fe24039c16ef0c328e13b53eb470478eca8",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T18:14:37Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/cloudflare/workers-sdk",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
