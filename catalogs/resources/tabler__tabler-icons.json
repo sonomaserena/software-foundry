@@ -1,0 +1,57 @@
+{
+  "id": "tabler/tabler-icons",
+  "upstream": "tabler/tabler-icons",
+  "url": "https://github.com/tabler/tabler-icons",
+  "department": "design-assets",
+  "role": "asset",
+  "description": "Large collection of consistent outline and filled SVG icons and framework packages.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
+    "last_observed_commit_date": "2026-11-25T11:30:40Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no installation, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential cohesive UI iconography for future apps; verify individual asset rights, attribution, visual consistency and accessible labels."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/tabler/tabler-icons/blob/main/README.md",
+      "sha": "9cef4b8c9d38e2eb1ae5a35a1d94df5b923ae3dc",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "sha": "3e82379dab3fe93d9ee22251949604ed63ddea39",
+      "observation": "Root license text inspected; lengthy license excerpt reviewed, no full legal analysis."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/tabler/tabler-icons/commit/a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
+      "sha": "a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
+      "observation": "Latest commit from evidence snapshot: 2026-11-25T11:30:40Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/tabler/tabler-icons",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
