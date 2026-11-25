@@ -1,0 +1,57 @@
+{
+  "id": "tailwindlabs/headlessui",
+  "upstream": "tailwindlabs/headlessui",
+  "url": "https://github.com/tailwindlabs/headlessui",
+  "department": "ui-accessibility",
+  "role": "dependency",
+  "description": "Unstyled accessibility-oriented UI components for React and Vue.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+    "last_observed_commit_date": "2026-04-13T16:12:23Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for menus, dialogs and keyboard behavior; verify stable package versions, screen-reader and touch tests. Avoid insiders builds for production without review."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/tailwindlabs/headlessui/blob/main/README.md",
+      "sha": "4d8575d7370dd619d6ad6008a67eb9f07baa9290",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/tailwindlabs/headlessui/blob/main/LICENSE",
+      "sha": "634e7f20855319d08ba17e062386c3394708142c",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba",
+      "sha": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-04-13T16:12:23Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/tailwindlabs/headlessui",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
