@@ -1,0 +1,46 @@
+name: Validate Foundry maintenance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'catalogs/**'
+      - 'scripts/check_freshness.py'
+      - 'tests/test_check_freshness.py'
+      - '.github/workflows/validate-maintenance.yml'
+permissions:
+  contents: write
+concurrency:
+  group: foundry-maintenance-validation
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run offline maintenance tests
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, unittest, sys
+          suite = unittest.defaultTestLoader.discover("tests", pattern="test_check_freshness.py")
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          report = {"status":"passed" if result.wasSuccessful() else "failed","tests_run":result.testsRun,"failures":[str(x[0]) for x in result.failures],"errors":[str(x[0]) for x in result.errors],"skipped":len(result.skipped)}
+          pathlib.Path("evaluations/maintenance-validation.json").write_text(json.dumps(report,indent=2)+"\n")
+          sys.exit(0 if result.wasSuccessful() else 1)
+          PY
+      - name: Review current inventory age
+        run: python3 scripts/check_freshness.py --output evaluations/freshness-report.json
+      - name: Publish reports
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- evaluations/maintenance-validation.json
+          if [ -f evaluations/freshness-report.json ]; then git add -- evaluations/freshness-report.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record Foundry maintenance validation'
+          git fetch origin main
+          if ! git diff --quiet HEAD origin/main -- catalogs scripts/check_freshness.py tests/test_check_freshness.py .github/workflows/validate-maintenance.yml; then exit 1; fi
+          git rebase origin/main
+          git push origin HEAD:main
