@@ -1,0 +1,57 @@
+{
+  "id": "astropy/astropy",
+  "upstream": "astropy/astropy",
+  "url": "https://github.com/astropy/astropy",
+  "department": "astrology-astronomy",
+  "role": "dependency",
+  "description": "Core scientific Python astronomy library and interoperability framework.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "scope": "Root license text inspected; subcomponents, assets, data and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Retain copyright, conditions and disclaimers; do not imply endorsement."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "82df8b2486bdc2aa4b189674031fdfe9785d6e82",
+    "last_observed_commit_date": "2026-11-25T14:53:08Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential independent reference for astronomical calculations and coordinate/time transformations; assess runtime and compiled dependencies, citation guidance, data sources and reproducibility before use."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/astropy/astropy/blob/main/README.rst",
+      "sha": "48f27ec0d4640dbd96ab0a5334361cc3879971b6",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/astropy/astropy/blob/main/LICENSE.rst",
+      "sha": "5945355a71905c7f88387398591d1df67162e7a3",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/astropy/astropy/commit/82df8b2486bdc2aa4b189674031fdfe9785d6e82",
+      "sha": "82df8b2486bdc2aa4b189674031fdfe9785d6e82",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T14:53:08Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/astropy/astropy",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
