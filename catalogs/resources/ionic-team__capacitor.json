@@ -1,0 +1,57 @@
+{
+  "id": "ionic-team/capacitor",
+  "upstream": "ionic-team/capacitor",
+  "url": "https://github.com/ionic-team/capacitor",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Native app runtime and plugin bridge for web applications on iOS and Android with PWA support.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "a926634471df6f44c015ac6e6d2ac16365346ce5",
+    "last_observed_commit_date": "2026-11-25T20:13:44Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential App Store packaging path for Astral Bloom; evaluate WKWebView performance, native build/signing requirements, plugin permissions and store costs."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/ionic-team/capacitor/blob/main/README.md",
+      "sha": "402988ea4388cfcca962f5d18a50dd48003820f9",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/ionic-team/capacitor/blob/main/LICENSE",
+      "sha": "c3e903bdded1959466a54a74dd3e9361481f8144",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/ionic-team/capacitor/commit/a926634471df6f44c015ac6e6d2ac16365346ce5",
+      "sha": "a926634471df6f44c015ac6e6d2ac16365346ce5",
+      "observation": "Latest commit in collected snapshot: 2026-11-25T20:13:44Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/ionic-team/capacitor",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
