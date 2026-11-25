@@ -1,0 +1,58 @@
+{
+  "id": "gitleaks/gitleaks",
+  "upstream": "gitleaks/gitleaks",
+  "url": "https://github.com/gitleaks/gitleaks",
+  "department": "security-privacy",
+  "role": "tool",
+  "description": "Secret detection tool for repositories and files.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+    "last_observed_commit_date": "2026-10-23T20:44:59Z",
+    "release_review": "not performed",
+    "upstream_notice": "Feature complete; future releases security patches only; maintainer recommends investigating Betterleaks."
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "README says feature development has ended and future releases are security patches only; compare successor Betterleaks independently. Redact scanner findings and rotate exposed credentials; scanning alone does not remediate leaks."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/gitleaks/gitleaks/blob/master/README.md",
+      "sha": "6bdd5d960fd9f81a5221819509c4e9f5cb7d251e",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/gitleaks/gitleaks/blob/master/LICENSE",
+      "sha": "3c270b36c539ca8fbc4cc1017d3cbb7be1e44bbc",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/gitleaks/gitleaks/commit/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+      "sha": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-10-23T20:44:59Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
