@@ -1,0 +1,57 @@
+{
+  "id": "tanstack/query",
+  "upstream": "tanstack/query",
+  "url": "https://github.com/tanstack/query",
+  "department": "data-apis",
+  "role": "dependency",
+  "description": "Asynchronous server-state fetching, caching, synchronization and mutation library.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "18b1aded329058c074cda6b1c1a08aba73fdc914",
+    "last_observed_commit_date": "2026-11-25T10:24:12Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential for future API-heavy apps; avoid duplicating local game state and verify cache lifetime, privacy and framework adapter compatibility."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/TanStack/query/blob/main/README.md",
+      "sha": "6b7bcbb71c5d7a68a6a50176725b757daaa6d544",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/TanStack/query/blob/main/LICENSE",
+      "sha": "1869e21fc3c80b3010c3e60c5ab6dda077ce1f22",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/TanStack/query/commit/18b1aded329058c074cda6b1c1a08aba73fdc914",
+      "sha": "18b1aded329058c074cda6b1c1a08aba73fdc914",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T10:24:12Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/TanStack/query",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
