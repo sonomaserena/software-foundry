@@ -1,0 +1,57 @@
+{
+  "id": "barrulus/proceduralterrains",
+  "upstream": "barrulus/proceduralterrains",
+  "url": "https://github.com/barrulus/proceduralterrains",
+  "department": "procedural-generation",
+  "role": "reference",
+  "description": "React/Vite/Three.js WebGL2 terrain editor with GPU-driven noise, cube-sphere planets, atmosphere and clouds.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "493a4cd6cb7a7c4fe6af9822fc9fefbd23e9f2ea",
+    "last_observed_commit_date": "2026-06-29T14:59:40Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference PlanetWorld.js, PlanetMaterial.js and noise stack for approved expansion ideas; GPU costs and coordinate conventions need device-specific testing."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/barrulus/proceduralterrains/blob/main/README.md",
+      "sha": "4dbcd5890ee1cd4b532724aa882b616dc7b19dec",
+      "observation": "README reviewed for capability, architecture and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/barrulus/proceduralterrains/blob/main/LICENSE",
+      "sha": "c266b2b96bc763bb9109953ed3e6376548f0de63",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/barrulus/proceduralterrains/commit/493a4cd6cb7a7c4fe6af9822fc9fefbd23e9f2ea",
+      "sha": "493a4cd6cb7a7c4fe6af9822fc9fefbd23e9f2ea",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-06-29T14:59:40Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/barrulus/proceduralterrains",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
