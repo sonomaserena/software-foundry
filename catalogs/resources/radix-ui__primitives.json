@@ -1,0 +1,57 @@
+{
+  "id": "radix-ui/primitives",
+  "upstream": "radix-ui/primitives",
+  "url": "https://github.com/radix-ui/primitives",
+  "department": "ui-accessibility",
+  "role": "dependency",
+  "description": "Low-level customizable web UI primitives with accessibility-oriented interaction behavior.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+    "last_observed_commit_date": "2026-10-14T19:06:36Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential foundation for future dialogs and menus; verify framework compatibility, keyboard and touch behavior, focus handling and actual assistive technology testing."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/radix-ui/primitives/blob/main/README.md",
+      "sha": "1c9ac6cbfea839808d9bd0390389b09ffafb82d2",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/radix-ui/primitives/blob/main/LICENSE",
+      "sha": "a18858fb7b014098cba85703e66609be66a26ef5",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/radix-ui/primitives/commit/eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "sha": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-10-14T19:06:36Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/radix-ui/primitives",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
