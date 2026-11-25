@@ -1,0 +1,57 @@
+{
+  "id": "motiondivision/motion",
+  "upstream": "motiondivision/motion",
+  "url": "https://github.com/motiondivision/motion",
+  "department": "animation-effects",
+  "role": "dependency",
+  "description": "Animation library for JavaScript, React and Vue with gestures, springs, transitions and timelines.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "1fa0e141f7b3f0a4eea258d5debc7dfbe5af6ffc",
+    "last_observed_commit_date": "2026-11-24T11:52:18Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for menu transitions and gentle UI motion; verify reduced-motion behavior, runtime overhead and distinguish paid Motion+ assets from MIT core."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/motiondivision/motion/blob/main/README.md",
+      "sha": "2f173be65a53c078c9d4b1c379c81b5e4c897bd0",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/motiondivision/motion/blob/main/LICENSE.md",
+      "sha": "81110442c72270dd317667cc52181522647401f2",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/motiondivision/motion/commit/1fa0e141f7b3f0a4eea258d5debc7dfbe5af6ffc",
+      "sha": "1fa0e141f7b3f0a4eea258d5debc7dfbe5af6ffc",
+      "observation": "Latest commit in collected snapshot: 2026-11-24T11:52:18Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/motiondivision/motion",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
