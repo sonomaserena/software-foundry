@@ -1,0 +1,57 @@
+{
+  "id": "dexie/dexie.js",
+  "upstream": "dexie/Dexie.js",
+  "url": "https://github.com/dexie/Dexie.js",
+  "department": "data-apis",
+  "role": "dependency",
+  "description": "IndexedDB wrapper for browser, PWA and hybrid application persistence.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license inspected; subcomponents, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "95666bf5370a222a21d7f53130d87b42e9b7bac7",
+    "last_observed_commit_date": "2026-11-09T08:29:31Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for local saves and settings; test quota, eviction, migrations, backup and iOS behavior. Dexie Cloud is a separate service with separate terms."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/dexie/Dexie.js/blob/master/README.md",
+      "sha": "35a2fed726d484c8c5f2c9e5fe6f9818d5bc2fe4",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/dexie/Dexie.js/blob/master/LICENSE",
+      "sha": "e06d2081865a766a8668acc12878f98b27fc9ea0",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/dexie/Dexie.js/commit/95666bf5370a222a21d7f53130d87b42e9b7bac7",
+      "sha": "95666bf5370a222a21d7f53130d87b42e9b7bac7",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-09T08:29:31Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/dexie/Dexie.js",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
