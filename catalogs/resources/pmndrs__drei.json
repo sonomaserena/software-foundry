@@ -1,0 +1,57 @@
+{
+  "id": "pmndrs/drei",
+  "upstream": "pmndrs/drei",
+  "url": "https://github.com/pmndrs/drei",
+  "department": "graphics-rendering",
+  "role": "dependency",
+  "description": "Reusable React Three Fiber helpers and abstractions with web and native variants.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "bf6f4addf47467d3885de272d94ca5127f6ef68f",
+    "last_observed_commit_date": "2026-09-30T16:14:27Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for cameras, controls and positional audio; inspect dependency versions, three-stdlib and platform-specific exports. Not a drop-in vanilla Three.js dependency."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/pmndrs/drei/blob/master/README.md",
+      "sha": "3c9c2f48995fab5f1dfcecd0c1ac728cf7c54397",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/pmndrs/drei/blob/master/LICENSE",
+      "sha": "55e1bd7f9a4bcd86361e735f17d740ee35757c7b",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/pmndrs/drei/commit/bf6f4addf47467d3885de272d94ca5127f6ef68f",
+      "sha": "bf6f4addf47467d3885de272d94ca5127f6ef68f",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-09-30T16:14:27Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/pmndrs/drei",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
