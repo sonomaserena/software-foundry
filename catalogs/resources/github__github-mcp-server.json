@@ -1,0 +1,57 @@
+{
+  "id": "github/github-mcp-server",
+  "upstream": "github/github-mcp-server",
+  "url": "https://github.com/github/github-mcp-server",
+  "department": "ai-agent-tooling",
+  "role": "tool",
+  "description": "Official MCP server for repository reads, code search, issues, pull requests and CI workflow intelligence.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "7edc2dd123a8923db389de8772170663cb2d8e17",
+    "last_observed_commit_date": "2026-11-25T15:04:09Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no installation, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential Foundry interface; start read-only with least privilege, restrict write tool access and review module version correction before consuming."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/github/github-mcp-server/blob/main/README.md",
+      "sha": "ab7377f1271c4630868c9b692bb13499d3eae77f",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/github/github-mcp-server/blob/main/LICENSE",
+      "sha": "9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc",
+      "observation": "Root license text inspected; lengthy license excerpt reviewed, no full legal analysis."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/github/github-mcp-server/commit/7edc2dd123a8923db389de8772170663cb2d8e17",
+      "sha": "7edc2dd123a8923db389de8772170663cb2d8e17",
+      "observation": "Latest commit from evidence snapshot: 2026-11-25T15:04:09Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/github/github-mcp-server",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
