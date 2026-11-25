@@ -560,6 +560,48 @@
       "department": "design-assets",
       "description": "SVG brand icon catalog and metadata.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "sveltejs/svelte",
+      "path": "catalogs/resources/sveltejs__svelte.json",
+      "department": "mobile-web",
+      "description": "Compiler-based web UI framework that transforms declarative components into JavaScript DOM updates.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "vuejs/core",
+      "path": "catalogs/resources/vuejs__core.json",
+      "department": "mobile-web",
+      "description": "Core Vue web UI framework repository and official documentation entrypoint.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "drizzle-team/drizzle-orm",
+      "path": "catalogs/resources/drizzle-team__drizzle-orm.json",
+      "department": "infrastructure-deployment",
+      "description": "TypeScript SQL ORM with typed schemas, queries and migration tooling; README lists Cloudflare D1 support.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "stripe/stripe-js",
+      "path": "catalogs/resources/stripe__stripe-js.json",
+      "department": "infrastructure-deployment",
+      "description": "JavaScript module loader and types for Stripe.js payment interfaces.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "jestjs/jest",
+      "path": "catalogs/resources/jestjs__jest.json",
+      "department": "testing-debugging-performance",
+      "description": "JavaScript testing framework with watch mode and snapshot testing.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "cypress-io/cypress",
+      "path": "catalogs/resources/cypress-io__cypress.json",
+      "department": "testing-debugging-performance",
+      "description": "Browser-based end-to-end and component testing with failure debugging.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
