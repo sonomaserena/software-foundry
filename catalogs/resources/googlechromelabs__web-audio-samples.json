@@ -1,0 +1,57 @@
+{
+  "id": "googlechromelabs/web-audio-samples",
+  "upstream": "GoogleChromeLabs/web-audio-samples",
+  "url": "https://github.com/GoogleChromeLabs/web-audio-samples",
+  "department": "audio-music",
+  "role": "example",
+  "description": "Chrome Web Audio Team sample-site source and examples.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices and modification attribution before reuse."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "e7c0e7276a526b5394a836716ce25aa8cd26ebdb",
+    "last_observed_commit_date": "2026-09-19T02:28:43Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for browser audio implementations; individual example assets and browser autoplay/interruptions need review."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/GoogleChromeLabs/web-audio-samples/blob/main/README.md",
+      "sha": "7e38890bd1e896b31cd396b8fa3a1f282f2feac0",
+      "observation": "README reviewed for capability, architecture and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/GoogleChromeLabs/web-audio-samples/blob/main/LICENSE",
+      "sha": "7e0217f52dda23c084bb1840f74aa0d15f4b7d20",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/GoogleChromeLabs/web-audio-samples/commit/e7c0e7276a526b5394a836716ce25aa8cd26ebdb",
+      "sha": "e7c0e7276a526b5394a836716ce25aa8cd26ebdb",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-09-19T02:28:43Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/GoogleChromeLabs/web-audio-samples",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
