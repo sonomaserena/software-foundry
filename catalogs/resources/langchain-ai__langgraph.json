@@ -1,0 +1,57 @@
+{
+  "id": "langchain-ai/langgraph",
+  "upstream": "langchain-ai/langgraph",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "department": "ai-agent-tooling",
+  "role": "tool",
+  "description": "Stateful agent orchestration framework with durable execution, human oversight and memory.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, models, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "ad48a3597d5f172099fed7a045a6b2db487a2224",
+    "last_observed_commit_date": "2026-11-25T19:43:12Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Future multi-stage evaluation workflows; verify checkpoint privacy, bounded tool permissions, failure recovery and optional hosted service costs. No need to introduce it to current repository-first architecture."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
+      "sha": "97c31e9cb4d8fe56be8d768ce3eb5e22400e897e",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+      "sha": "fc0602feecdd6748623c852ab534e1ca612673c7",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/langchain-ai/langgraph/commit/ad48a3597d5f172099fed7a045a6b2db487a2224",
+      "sha": "ad48a3597d5f172099fed7a045a6b2db487a2224",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:43:12Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
