@@ -1,0 +1,57 @@
+{
+  "id": "stripe/stripe-js",
+  "upstream": "stripe/stripe-js",
+  "url": "https://github.com/stripe/stripe-js",
+  "department": "infrastructure-deployment",
+  "role": "tool",
+  "description": "JavaScript module loader and types for Stripe.js payment interfaces.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "cbebe83c1fe1212661c11369b884eb63757b34fc",
+    "last_observed_commit_date": "2026-11-25T17:43:40Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential future browser checkout reference. README requires loading Stripe.js directly from Stripe; hosted service terms, fees, PCI obligations, server-side fulfillment, app-store payment policy and privacy are independent of SDK license. No payment integration approved."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/stripe/stripe-js/blob/master/README.md",
+      "sha": "a1569cee27fe55f7224827857307b06fb132be09",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/stripe/stripe-js/blob/master/LICENSE",
+      "sha": "a97e81d3844a6fc3c704196c502ad15fccd8e2cd",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/stripe/stripe-js/commit/cbebe83c1fe1212661c11369b884eb63757b34fc",
+      "sha": "cbebe83c1fe1212661c11369b884eb63757b34fc",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T17:43:40Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/stripe/stripe-js",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
