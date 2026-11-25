@@ -1,0 +1,57 @@
+{
+  "id": "phaserjs/phaser",
+  "upstream": "phaserjs/phaser",
+  "url": "https://github.com/phaserjs/phaser",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "HTML5 game framework with Canvas/WebGL rendering and JavaScript/TypeScript development.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "02d8931b626d9764c133cbb3fbf99966c03c757c",
+    "last_observed_commit_date": "2026-08-21T06:04:38Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no install, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential 2D games or mini-games; avoid introducing a second engine into the existing 3D world without a measured need."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/phaserjs/phaser/blob/master/README.md",
+      "sha": "15fb582058a775acce50d390dbabef4b2b5e19af",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/phaserjs/phaser/blob/master/LICENSE.md",
+      "sha": "33aa21b2adf01a08ca6acb55ddaf8fd2dc4b3368",
+      "observation": "Root MIT license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/phaserjs/phaser/commit/02d8931b626d9764c133cbb3fbf99966c03c757c",
+      "sha": "02d8931b626d9764c133cbb3fbf99966c03c757c",
+      "observation": "Latest commit from evidence snapshot: 2026-08-21T06:04:38Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/phaserjs/phaser",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
