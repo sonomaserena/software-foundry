@@ -1,0 +1,57 @@
+{
+  "id": "microsoft/playwright",
+  "upstream": "microsoft/playwright",
+  "url": "https://github.com/microsoft/playwright",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "Browser automation and regression testing across Chromium, Firefox and WebKit.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text observed; third-party assets, dependencies and notices not reviewed",
+    "commercial_reuse": "not cleared for this project",
+    "obligations": "Review Apache-2.0 notice, attribution and modification requirements before reuse."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "81f985211281bf435a112eaf6532293d3c7523fb",
+    "last_observed_commit_date": "2026-11-25T19:05:07Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for browser regressions; WebKit and device emulation cannot substitute for physical iPhone touch validation."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/microsoft/playwright/blob/main/README.md",
+      "sha": "d4c06545fddb5171d1dcf341f03db98d294283f0",
+      "observation": "README capability and documentation/examples inspected."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+      "sha": "df112373eb2e23e459bf93ec412be1764dc5a38b",
+      "observation": "Root license text inspected; no subcomponent audit."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/microsoft/playwright/commit/81f985211281bf435a112eaf6532293d3c7523fb",
+      "sha": "81f985211281bf435a112eaf6532293d3c7523fb",
+      "observation": "Latest commit returned by connector: 2026-11-25T19:05:07Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/microsoft/playwright",
+      "observation": "Canonical public repository metadata; archived=false."
+    }
+  ]
+}
