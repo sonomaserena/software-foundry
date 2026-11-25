@@ -1,0 +1,57 @@
+{
+  "id": "sveltejs/svelte",
+  "upstream": "sveltejs/svelte",
+  "url": "https://github.com/sveltejs/svelte",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Compiler-based web UI framework that transforms declarative components into JavaScript DOM updates.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "9cb9328de02cc66b823b874fa6144470dd58b745",
+    "last_observed_commit_date": "2026-11-25T17:14:23Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Candidate for future lightweight apps; assess compiler/runtime version, component ecosystem, migration cost, accessibility and device performance."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/sveltejs/svelte/blob/main/README.md",
+      "sha": "7ea71647521ae850fd0933665f94760806ac5b29",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/sveltejs/svelte/blob/main/LICENSE.md",
+      "sha": "e700d39c85a352939f6dc4a15d1cd2fa3430463d",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/sveltejs/svelte/commit/9cb9328de02cc66b823b874fa6144470dd58b745",
+      "sha": "9cb9328de02cc66b823b874fa6144470dd58b745",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T17:14:23Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/sveltejs/svelte",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
