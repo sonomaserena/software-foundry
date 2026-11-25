@@ -42,6 +42,48 @@
       "department": "master-directories",
       "description": "Curated game-development resource directory with category and license tags.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "nickelm/mote",
+      "path": "catalogs/resources/nickelm__mote.json",
+      "department": "procedural-generation",
+      "description": "Three.js miniature spherical world exploration prototype with procedural terrain and spherical gravity.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "bradtraversy/design-resources-for-developers",
+      "path": "catalogs/resources/bradtraversy__design-resources-for-developers.json",
+      "department": "master-directories",
+      "description": "Design resource directory covering interface components, fonts, illustration, animation and audio.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "public-apis/public-apis",
+      "path": "catalogs/resources/public-apis__public-apis.json",
+      "department": "master-directories",
+      "description": "Community-curated public API directory with prominent commercial API promotions.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "goldfire/howler.js",
+      "path": "catalogs/resources/goldfire__howler.js.json",
+      "department": "audio-music",
+      "description": "Browser audio library using Web Audio with HTML5 fallback; supports fades, sound sprites and spatial sound.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "vitejs/vite",
+      "path": "catalogs/resources/vitejs__vite.json",
+      "department": "mobile-web",
+      "description": "Frontend development server and build tooling with HMR and plugin interfaces.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "mapbox/earcut",
+      "path": "catalogs/resources/mapbox__earcut.json",
+      "department": "procedural-generation",
+      "description": "JavaScript polygon triangulation for practical real-time browser geometry.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
