@@ -1,0 +1,57 @@
+{
+  "id": "tonejs/tone.js",
+  "upstream": "Tonejs/Tone.js",
+  "url": "https://github.com/Tonejs/Tone.js",
+  "department": "audio-music",
+  "role": "dependency",
+  "description": "Web Audio music framework with synths, effects, global transport and precise scheduling.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "dev",
+    "last_observed_commit": "b48d2990b92e8c1068ea912a43dd5fd3ac6f64c3",
+    "last_observed_commit_date": "2026-11-20T14:27:52Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential procedural ambient music and interactive sound design; validate user-gesture audio start, iOS audio interruptions, CPU use and musical asset rights."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/Tonejs/Tone.js/blob/dev/README.md",
+      "sha": "87f1ee5c596323dff1f5957321b2b50941a75643",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/Tonejs/Tone.js/blob/dev/LICENSE.md",
+      "sha": "9368a0276030d8dc22200bdc3071ffa77ae0c393",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/Tonejs/Tone.js/commit/b48d2990b92e8c1068ea912a43dd5fd3ac6f64c3",
+      "sha": "b48d2990b92e8c1068ea912a43dd5fd3ac6f64c3",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-20T14:27:52Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/Tonejs/Tone.js",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
