@@ -1,0 +1,57 @@
+{
+  "id": "open-meteo/open-meteo",
+  "upstream": "open-meteo/open-meteo",
+  "url": "https://github.com/open-meteo/open-meteo",
+  "department": "data-apis",
+  "role": "tool",
+  "description": "Open-source weather API and weather-data processing service with forecasts, historical data and other APIs.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "blocked pending project-specific license and service terms review",
+    "obligations": "Assess copyleft, corresponding source, network interaction obligations and independent hosted-service terms."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "130e2b967ab8fc32176e305a94964faf721ded96",
+    "last_observed_commit_date": "2026-11-25T15:30:54Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential Mallow Skies reference. README distinguishes AGPL source, CC BY 4.0 data and free hosted access for noncommercial use; verify current commercial API terms, attribution and quotas separately."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/open-meteo/open-meteo/blob/main/README.md",
+      "sha": "3535dda467460ca47c24ea120ed93df39c5b057b",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/open-meteo/open-meteo/blob/main/LICENSE",
+      "sha": "29ebfa545f5580919a4e884d7014d7a3eb2df762",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/open-meteo/open-meteo/commit/130e2b967ab8fc32176e305a94964faf721ded96",
+      "sha": "130e2b967ab8fc32176e305a94964faf721ded96",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T15:30:54Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/open-meteo/open-meteo",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
