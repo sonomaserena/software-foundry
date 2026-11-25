@@ -1,0 +1,57 @@
+{
+  "id": "godotengine/godot",
+  "upstream": "godotengine/godot",
+  "url": "https://github.com/godotengine/godot",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "Cross-platform 2D and 3D game engine with desktop, mobile and web exports.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "8f2e46bca3c1cca8f3b759a0eaf67e44082b81a4",
+    "last_observed_commit_date": "2026-11-25T14:51:20Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for future standalone games; avoid migrating Astral Bloom without an explicit architecture decision. Verify export restrictions and third-party engine notices."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/godotengine/godot/blob/master/README.md",
+      "sha": "aa4bc5f484dbf486a2bd7f1773fdc7ec97f210e1",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/godotengine/godot/blob/master/LICENSE.txt",
+      "sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/godotengine/godot/commit/8f2e46bca3c1cca8f3b759a0eaf67e44082b81a4",
+      "sha": "8f2e46bca3c1cca8f3b759a0eaf67e44082b81a4",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T14:51:20Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/godotengine/godot",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
