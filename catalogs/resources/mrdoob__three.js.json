@@ -1,0 +1,57 @@
+{
+  "id": "mrdoob/three.js",
+  "upstream": "mrdoob/three.js",
+  "url": "https://github.com/mrdoob/three.js",
+  "department": "graphics-rendering",
+  "role": "dependency",
+  "description": "Cross-browser JavaScript 3D library with WebGL/WebGPU rendering, documentation and examples.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; third-party assets, dependencies and notices not reviewed",
+    "commercial_reuse": "not cleared for this project",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "dev",
+    "last_observed_commit": "1d3772857eb8970ce24b3757980c5e9d46c0d6ff",
+    "last_observed_commit_date": "2026-11-25T14:45:44Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Rendering, cameras and spatial geometry; inspect existing project engine before considering a dependency."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/mrdoob/three.js/blob/dev/README.md",
+      "sha": "7237aa514f305d2e3011a984673c07921076e2b6",
+      "observation": "README capability and documentation/examples inspected."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+      "sha": "8ada2a5f982916b0ba4b7a0aa7de347587e745d7",
+      "observation": "Root license text inspected; no subcomponent audit."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/mrdoob/three.js/commit/1d3772857eb8970ce24b3757980c5e9d46c0d6ff",
+      "sha": "1d3772857eb8970ce24b3757980c5e9d46c0d6ff",
+      "observation": "Latest commit returned by connector: 2026-11-25T14:45:44Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/mrdoob/three.js",
+      "observation": "Canonical public repository metadata; archived=false."
+    }
+  ]
+}
