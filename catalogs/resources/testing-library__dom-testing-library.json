@@ -1,0 +1,57 @@
+{
+  "id": "testing-library/dom-testing-library",
+  "upstream": "testing-library/dom-testing-library",
+  "url": "https://github.com/testing-library/dom-testing-library",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "DOM testing utilities oriented toward user-visible behavior and maintainable tests.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "6049cc0bc7cf2201625c476c95fa6299d0e2fa8b",
+    "last_observed_commit_date": "2026-09-13T18:04:38Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for app menus, dialogs and forms; prefer role/name queries and behavior assertions. Simulated DOM tests cannot verify WebGL rendering or physical device touch behavior."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/testing-library/dom-testing-library/blob/main/README.md",
+      "sha": "2011260acf6436e88aecb2197debae83aac4d3b9",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/testing-library/dom-testing-library/blob/main/LICENSE",
+      "sha": "4c43675bc4da5d353732ebb199ebaaf5eeeef014",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/testing-library/dom-testing-library/commit/6049cc0bc7cf2201625c476c95fa6299d0e2fa8b",
+      "sha": "6049cc0bc7cf2201625c476c95fa6299d0e2fa8b",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-09-13T18:04:38Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/testing-library/dom-testing-library",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
