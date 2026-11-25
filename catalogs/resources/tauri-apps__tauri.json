@@ -1,0 +1,58 @@
+{
+  "id": "tauri-apps/tauri",
+  "upstream": "tauri-apps/tauri",
+  "url": "https://github.com/tauri-apps/tauri",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Cross-platform application framework using a Rust backend and system webviews, with desktop and mobile targets.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements.",
+    "qualification": "README advertises MIT OR Apache-2.0; only Apache-2.0 text inspected, alternative license and package scope pending."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "dev",
+    "last_observed_commit": "89caf00bd46c19564b7cb62688a8f3120e9e24e8",
+    "last_observed_commit_date": "2026-11-25T20:00:37Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential packaging option for web-based apps; assess Rust toolchain, OS webview capabilities, mobile signing, app store rules and IPC permissions. README advertises MIT or Apache 2.0; only Apache license text inspected."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/tauri-apps/tauri/blob/dev/README.md",
+      "sha": "4ce52087bc7e171e6eb8742dd280518b68841cb3",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/tauri-apps/tauri/blob/dev/LICENSE-APACHE-2.0",
+      "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/tauri-apps/tauri/commit/89caf00bd46c19564b7cb62688a8f3120e9e24e8",
+      "sha": "89caf00bd46c19564b7cb62688a8f3120e9e24e8",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T20:00:37Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/tauri-apps/tauri",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
