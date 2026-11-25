@@ -45,7 +45,18 @@ Run `python3 scripts/search_catalog.py "spherical navigation mobile touch" --lim
 - [Mallow Skies deferred client placeholder](project-profiles/mallow-skies.md)
 - [Integration progress and evidence](evaluations/phase-05-progress.md)
 
-Astral Bloom can consult Foundry via its new AGENTS.md, provided the agent can access both repositories. Only agent guidance changed. The owner confirmed the original Mallow Skies repository was deleted and may be recreated. The original two-client acceptance gate is partially fulfilled; the second client is deferred until revival. Phase 06 is next.
+Astral Bloom can consult Foundry via its new AGENTS.md, provided the agent can access both repositories. Only agent guidance changed. The owner confirmed the original Mallow Skies repository was deleted and may be recreated. The original two-client acceptance gate is partially fulfilled; the second client is deferred until revival. Phase 06 (Continuous Growth) is complete.
+
+## Phase 06 — complete
+
+- [Maintenance policy](docs/maintenance-policy.md)
+- [Freshness checker](scripts/check_freshness.py) and [freshness report](evaluations/freshness-report.json)
+- [Maintenance validation](evaluations/maintenance-validation.json)
+- [Resource review template](templates/resource-review.md) and [outcome template](templates/solution-record.md)
+- [Verified Solutions Library](verified-solutions/README.md) and [failure patterns](implementation-patterns/README.md)
+- [Phase 06 closeout](evaluations/phase-06-closeout.md)
+
+Run `python3 scripts/check_freshness.py` on demand. Seven maintenance tests passed; no scheduled discovery or automatic promotion is enabled. The foundational roadmap is operational for Astral Bloom; Mallow Skies remains deferred. Recheck upstream before use and capture actual outcomes after authorized work.
 
 ## Bulk evidence collection
 
@@ -55,4 +66,4 @@ Astral Bloom can consult Foundry via its new AGENTS.md, provided the agent can a
 
 The collector requests GitHub metadata for pending candidates. Its output, when a run succeeds, is `discovery/evidence/upstream-metadata.json`. Metadata is discovery-only; it is not a human or agent evaluation, a security audit, or a license clearance. Missing fields are reported as errors. The workflow does not admit or install any upstream resource.
 
-The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. Phase 06 — Continuous Growth is the next milestone; future client integrations can follow the existing protocol.
+The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. The foundational implementation is operational; future client integrations and evidence-driven maintenance follow the existing protocol.
