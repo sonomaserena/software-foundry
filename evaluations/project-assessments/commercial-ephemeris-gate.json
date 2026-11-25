@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "assessment_id": "commercial-ephemeris-gate",
+  "assessment_date": "2026-11-25",
+  "scope": "illustrative",
+  "task": "Proposed direct incorporation of an ephemeris in a hypothetical proprietary browser game.",
+  "project": {
+    "name": "Hypothetical browser application",
+    "revision": null,
+    "sources": [],
+    "constraints": [
+      "No commercial license purchase approved",
+      "No source disclosure decision",
+      "No project stack verified"
+    ],
+    "verified": false
+  },
+  "requested_use": "integration",
+  "dimensions": [
+    "capability",
+    "documentation",
+    "maintenance",
+    "integration_burden",
+    "device_performance",
+    "cost",
+    "operational_risk"
+  ],
+  "candidates": [
+    {
+      "resource_id": "aloistr/swisseph",
+      "role": "dependency",
+      "record_path": "catalogs/resources/aloistr__swisseph.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json",
+            "https://github.com/aloistr/swisseph/blob/master/readme.md"
+          ]
+        },
+        "rights": {
+          "status": "fail",
+          "reason": "Scenario assumes no professional license selected and no AGPL compliance plan; proprietary incorporation cannot proceed under unresolved dual-license terms.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json",
+            "https://github.com/aloistr/swisseph/blob/master/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Catalog identifies a specialized ephemeris and data; exact browser performance and required astrology features remain untested.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json",
+            "https://github.com/aloistr/swisseph/blob/master/readme.md"
+          ]
+        },
+        "project_fit": {
+          "status": "unknown",
+          "reason": "Client implementation and version not inspected.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json",
+            "https://github.com/aloistr/swisseph/commit/27c94dee8b3b937d36c3f5eda8d09bcf135fe845"
+          ]
+        },
+        "authority": {
+          "status": "fail",
+          "reason": "Reference-only catalog status prohibits integration.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 4,
+          "applicability": "applicable",
+          "reason": "Catalog identifies a specialized ephemeris and data; exact browser performance and required astrology features remain untested.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json",
+            "https://github.com/aloistr/swisseph/blob/master/readme.md"
+          ]
+        },
+        "documentation": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/aloistr__swisseph.json",
+            "https://github.com/aloistr/swisseph/blob/master/readme.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "blocked"
+    },
+    {
+      "resource_id": "commenthol/astronomia",
+      "role": "dependency",
+      "record_path": "catalogs/resources/commenthol__astronomia.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json",
+            "https://github.com/commenthol/astronomia/blob/master/README.md"
+          ]
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "Root terms recorded; complete rights for incorporation not established.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json",
+            "https://github.com/commenthol/astronomia/blob/master/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "JavaScript celestial algorithms are relevant; complete chart calculations, provenance and accuracy remain unverified.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json",
+            "https://github.com/commenthol/astronomia/blob/master/README.md"
+          ]
+        },
+        "project_fit": {
+          "status": "unknown",
+          "reason": "Client implementation and version not inspected.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json",
+            "https://github.com/commenthol/astronomia/commit/0c811f5825b72eec9bad784e70baf97ff19db864"
+          ]
+        },
+        "authority": {
+          "status": "fail",
+          "reason": "Reference-only catalog status prohibits integration.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "JavaScript celestial algorithms are relevant; complete chart calculations, provenance and accuracy remain unverified.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json",
+            "https://github.com/commenthol/astronomia/blob/master/README.md"
+          ]
+        },
+        "documentation": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/commenthol__astronomia.json",
+            "https://github.com/commenthol/astronomia/blob/master/README.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "blocked"
+    }
+  ],
+  "recommendation": {
+    "preferred": "Make no integration. Research Astronomia and existing calculation code; evaluate exact artifacts, licensing and independently benchmark required outputs before seeking approval.",
+    "alternatives": [
+      "Investigate a compliant Swiss Ephemeris licensing route only if owner authorizes cost or distribution terms."
+    ],
+    "rejections": [
+      "Swiss Ephemeris: rights and authority gates fail.",
+      "Astronomia: reference-only permission; project fit, security and rights unresolved."
+    ],
+    "next_checks": [
+      "Define chart features and numerical tolerances.",
+      "Inspect package/data provenance and actual project runtime."
+    ],
+    "validation": [
+      "Compare fixed-date planetary positions and chart edge cases against independent reference data.",
+      "Validate timezone/DST handling and mobile bundle costs."
+    ],
+    "rollback": "No changes performed.",
+    "confidence": "high that incorporation is blocked under stated constraints; low for compatibility",
+    "authorization": "No implementation authorized."
+  }
+}
