@@ -1,0 +1,57 @@
+{
+  "id": "saadeghi/daisyui",
+  "upstream": "saadeghi/daisyui",
+  "url": "https://github.com/saadeghi/daisyui",
+  "department": "ui-accessibility",
+  "role": "dependency",
+  "description": "Tailwind CSS component and theme library.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "43bc54e9ea25a0f26d85392c169dae6b9839d6e5",
+    "last_observed_commit_date": "2026-11-20T22:06:34Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential rapid UI prototyping reference; check Tailwind version, CSS size, accessibility and project-specific visual identity. No design migration approved."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/saadeghi/daisyui/blob/master/README.md",
+      "sha": "cad466e72e9b47ab39d75f34ac0c130a4d44fdc4",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/saadeghi/daisyui/blob/master/LICENSE",
+      "sha": "232b9a3f6fe8ccf533576c7e39b2ab31ce699c67",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/saadeghi/daisyui/commit/43bc54e9ea25a0f26d85392c169dae6b9839d6e5",
+      "sha": "43bc54e9ea25a0f26d85392c169dae6b9839d6e5",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-20T22:06:34Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/saadeghi/daisyui",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
