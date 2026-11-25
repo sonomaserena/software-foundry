@@ -1,0 +1,57 @@
+{
+  "id": "twbs/icons",
+  "upstream": "twbs/icons",
+  "url": "https://github.com/twbs/icons",
+  "department": "design-assets",
+  "role": "asset",
+  "description": "Bootstrap SVG icon library with individual SVGs, sprites and icon fonts.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, data and linked resource rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "8ead55224786ab489ad7e5db78b3ab23b2045934",
+    "last_observed_commit_date": "2026-11-23T22:16:19Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful general app icon reference; choose consistent icon styles, verify individual rights, accessible names and packaging rather than importing entire library."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/twbs/icons/blob/main/README.md",
+      "sha": "e68ac534e06c42cead73d1363ae62958a59d9ace",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/twbs/icons/blob/main/LICENSE",
+      "sha": "f95243911022df8e34bb8c73c87ef491ee1696cf",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/twbs/icons/commit/8ead55224786ab489ad7e5db78b3ab23b2045934",
+      "sha": "8ead55224786ab489ad7e5db78b3ab23b2045934",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-23T22:16:19Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/twbs/icons",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
