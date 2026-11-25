@@ -1,0 +1,57 @@
+{
+  "id": "practical-tutorials/project-based-learning",
+  "upstream": "practical-tutorials/project-based-learning",
+  "url": "https://github.com/practical-tutorials/project-based-learning",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Programming tutorial directory organized by language and practical projects.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, data and linked resource rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable notices; linked materials have independent rights."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "8ebaf25f31a276beb157bfd1c1f2f33148c40d07",
+    "last_observed_commit_date": "2026-11-23T06:40:59Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Discovery multiplier for building unfamiliar components from scratch; verify tutorial freshness, code rights, external resources and security independently. Do not execute tutorials automatically."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/practical-tutorials/project-based-learning/blob/master/README.md",
+      "sha": "b5906c7ef98aa98401f51d10469da76eaa288091",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/practical-tutorials/project-based-learning/blob/master/LICENSE.md",
+      "sha": "3632221e90963ae21a4e5b75db7feda0cb8a8bbe",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/practical-tutorials/project-based-learning/commit/8ebaf25f31a276beb157bfd1c1f2f33148c40d07",
+      "sha": "8ebaf25f31a276beb157bfd1c1f2f33148c40d07",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-23T06:40:59Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
