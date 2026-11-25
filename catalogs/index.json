@@ -28,6 +28,20 @@
       "department": "testing-debugging-performance",
       "description": "Browser automation and regression testing across Chromium, Firefox and WebKit.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "sindresorhus/awesome",
+      "path": "catalogs/resources/sindresorhus__awesome.json",
+      "department": "master-directories",
+      "description": "Cross-domain directory of curated lists spanning platforms, languages, security and testing.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "ellisonleao/magictools",
+      "path": "catalogs/resources/ellisonleao__magictools.json",
+      "department": "master-directories",
+      "description": "Curated game-development resource directory with category and license tags.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
