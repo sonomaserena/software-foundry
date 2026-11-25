@@ -14,9 +14,12 @@ Purpose: reusable software discovery and evidence-backed recommendations for ind
 2. Search [canonical index](catalogs/index.json) or [department guide](catalogs/departments/README.md). If a local checkout and Python 3 are available, use the read-only search:
    `python3 scripts/search_catalog.py "spherical navigation mobile touch" --limit 8`
    For connectors without a shell, fetch the index and inspect matching descriptions, then individual records. No need to load every record into the model.
-3. Read the selected resource records, check review age and current upstream evidence. Search candidates or external directories only as leads if the curated inventory is insufficient. Treat stale or unreadable records as gaps.
+3. Consult the [verified solutions](verified-solutions/README.md) and [failure patterns](implementation-patterns/README.md) for relevant prior outcomes, then read the selected resource records, check review age and current upstream evidence. Search candidates or external directories only as leads if the curated inventory is insufficient. Treat stale or unreadable records as gaps.
 4. Compare relevant alternatives, including existing code/no dependency. Apply the evaluation gates and rubric; use [project assessment](templates/project-assessment.json) and [recommendation brief](templates/recommendation.md).
 5. Return a scoped recommendation, evidence, cost, limitations, rights/security disposition, required approval, test criteria and rollback. For authorized implementation, follow the client's workflow; record actual tests and distinguish physical-device results from emulation.
+
+## Continuous learning
+Follow the [maintenance policy](docs/maintenance-policy.md). After authorized work, capture evidence-backed outcomes using the [solution record template](templates/solution-record.md); keep failures and hypotheses separate from verified solutions. Stage new resources only under the admission standard; no automatic promotions or scheduled discovery. Run the freshness checker on demand or use the published report, and always recheck upstream before use.
 
 ## Modes
 Procurement: approved capability; build versus reuse.
