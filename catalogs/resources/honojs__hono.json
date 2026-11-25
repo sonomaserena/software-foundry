@@ -1,0 +1,57 @@
+{
+  "id": "honojs/hono",
+  "upstream": "honojs/hono",
+  "url": "https://github.com/honojs/hono",
+  "department": "infrastructure-deployment",
+  "role": "tool",
+  "description": "Web-standards JavaScript and TypeScript HTTP framework supporting Workers and other runtimes.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "9c2f2948498434506f9ebc77a213bf67a2da5603",
+    "last_observed_commit_date": "2026-11-25T00:03:04Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential small API routing layer; compare native Workers routing and validate middleware, authentication, runtime limits and dependency risks."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/honojs/hono/blob/main/README.md",
+      "sha": "e6ca421f735d2edc8cbf5188edd68ca068168314",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/honojs/hono/blob/main/LICENSE",
+      "sha": "bd174facca69a827a3a5410fa09361da5493e024",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/honojs/hono/commit/9c2f2948498434506f9ebc77a213bf67a2da5603",
+      "sha": "9c2f2948498434506f9ebc77a213bf67a2da5603",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T00:03:04Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/honojs/hono",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
