@@ -1,0 +1,63 @@
+{
+  "id": "simple-icons/simple-icons",
+  "upstream": "simple-icons/simple-icons",
+  "url": "https://github.com/simple-icons/simple-icons",
+  "department": "design-assets",
+  "role": "asset",
+  "description": "SVG brand icon catalog and metadata.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "CC0-1.0",
+    "scope": "Root license text inspected; subcomponents, assets, data and linked resource rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Check each icon's license, trademark and brand guidelines independently; CC0 is not blanket permission for brand marks."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "develop",
+    "last_observed_commit": "801eaab5b70f4933137069397ebbd2ce5f9ad56e",
+    "last_observed_commit_date": "2026-11-24T21:44:28Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential third-party integration labels; upstream disclaimer explicitly says catalog CC0 does not establish each icon's license. Verify individual permissions, trademark and brand guidelines before use; no brand endorsement implied."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/README.md",
+      "sha": "8f20062d58b0a93e8f895ee2b598d1b6dd4b1f99",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "sha": "70d4a7b6740c5d9b594ff2fc27d3ea7e89413185",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/simple-icons/simple-icons/commit/801eaab5b70f4933137069397ebbd2ce5f9ad56e",
+      "sha": "801eaab5b70f4933137069397ebbd2ce5f9ad56e",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-24T21:44:28Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/simple-icons/simple-icons",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    },
+    {
+      "kind": "legal-disclaimer",
+      "url": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md",
+      "sha": "49f239e6400ca3d10932e34f5bf52a8f883f88e5",
+      "observation": "Explicit individual icon license and trademark restrictions reviewed."
+    }
+  ]
+}
