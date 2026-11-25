@@ -1,0 +1,48 @@
+name: Validate Foundry operations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'AGENTS.md'
+      - 'docs/operating-protocol.md'
+      - 'scripts/search_catalog.py'
+      - 'tests/test_agent_scenarios.py'
+      - '.github/workflows/validate-operations.yml'
+permissions:
+  contents: write
+concurrency:
+  group: foundry-operations-validation
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run offline scenarios and publish report
+        run: |
+          python3 - <<'PY'
+          import json, unittest, pathlib, sys
+          suite = unittest.defaultTestLoader.discover("tests", pattern="test_agent_scenarios.py")
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          report = {"status": "passed" if result.wasSuccessful() else "failed", "tests_run": result.testsRun, "failures": [str(x[0]) for x in result.failures], "errors": [str(x[0]) for x in result.errors], "skipped": len(result.skipped), "scope": "Deterministic offline retrieval and policy scenarios; not live LLM behavior or client integration."}
+          pathlib.Path("evaluations/operations-validation.json").write_text(json.dumps(report, indent=2) + "\n")
+          sys.exit(0 if result.wasSuccessful() else 1)
+          PY
+      - name: Publish validation report
+        if: always()
+        run: |
+          if [ ! -f evaluations/operations-validation.json ]; then exit 1; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- evaluations/operations-validation.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Record Foundry operations validation'
+          git fetch origin main
+          if ! git diff --quiet HEAD origin/main -- catalogs discovery/candidates scripts/search_catalog.py scripts/evaluate_assessments.py tests/test_agent_scenarios.py evaluations/project-assessments AGENTS.md docs/operating-protocol.md; then
+            echo 'Inputs changed; refusing stale report.'
+            exit 1
+          fi
+          git rebase origin/main
+          git push origin HEAD:main
