@@ -1,0 +1,57 @@
+{
+  "id": "cypress-io/cypress",
+  "upstream": "cypress-io/cypress",
+  "url": "https://github.com/cypress-io/cypress",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "Browser-based end-to-end and component testing with failure debugging.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "develop",
+    "last_observed_commit": "5a30d970af1b90446eb618c85453c29696fd8ad9",
+    "last_observed_commit_date": "2026-11-24T19:35:52Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Alternative browser regression reference; compare existing Playwright tests, supported browsers and CI resource costs. Cypress Cloud is separate; physical iPhone testing remains necessary."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/cypress-io/cypress/blob/develop/README.md",
+      "sha": "3cfb75a88c8b5b280ad348b692cca83905650dec",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/cypress-io/cypress/blob/develop/LICENSE",
+      "sha": "c7379e8b1d096feb1af8f54a69cf846015286dfa",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/cypress-io/cypress/commit/5a30d970af1b90446eb618c85453c29696fd8ad9",
+      "sha": "5a30d970af1b90446eb618c85453c29696fd8ad9",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-24T19:35:52Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/cypress-io/cypress",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
