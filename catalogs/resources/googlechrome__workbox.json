@@ -1,0 +1,57 @@
+{
+  "id": "googlechrome/workbox",
+  "upstream": "GoogleChrome/workbox",
+  "url": "https://github.com/GoogleChrome/workbox",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "Progressive Web App libraries for service workers, caching strategies and offline behavior.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "v7",
+    "last_observed_commit": "4ea3138a120fd2c87389b54130e25f47e0fd7089",
+    "last_observed_commit_date": "2026-09-02T14:12:28Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential reference for offline capability and updates; ensure no stale deployments, private data caching or broken iOS behavior."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/GoogleChrome/workbox/blob/v7/README.md",
+      "sha": "367126fc43bb7e3910f60d8f019c91f4d37bfc5b",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/GoogleChrome/workbox/blob/v7/LICENSE",
+      "sha": "845b545fd0f5031a944cda8cf9018eb066500040",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/GoogleChrome/workbox/commit/4ea3138a120fd2c87389b54130e25f47e0fd7089",
+      "sha": "4ea3138a120fd2c87389b54130e25f47e0fd7089",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-09-02T14:12:28Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/GoogleChrome/workbox",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
