@@ -1,0 +1,57 @@
+{
+  "id": "jestjs/jest",
+  "upstream": "jestjs/jest",
+  "url": "https://github.com/jestjs/jest",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "JavaScript testing framework with watch mode and snapshot testing.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "aa88f7cf0bfc7a3a2efbfcab97914886b22d4454",
+    "last_observed_commit_date": "2026-11-11T00:33:55Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Compare against existing Vitest or other test stack; prefer behavioral assertions and numerical tolerances over snapshot-only coverage. Check module and environment compatibility."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/jestjs/jest/blob/main/README.md",
+      "sha": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/jestjs/jest/blob/main/LICENSE",
+      "sha": "b862434861bdae81fe584a1f644915eb60a2f61a",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/jestjs/jest/commit/aa88f7cf0bfc7a3a2efbfcab97914886b22d4454",
+      "sha": "aa88f7cf0bfc7a3a2efbfcab97914886b22d4454",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-11T00:33:55Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/jestjs/jest",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
