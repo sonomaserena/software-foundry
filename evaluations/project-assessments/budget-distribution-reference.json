@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "assessment_id": "budget-distribution-reference",
+  "assessment_date": "2026-11-25",
+  "scope": "illustrative",
+  "task": "Research distribution alternatives for a hypothetical existing browser app with no approved new spend.",
+  "project": {
+    "name": "Hypothetical browser application",
+    "revision": null,
+    "sources": [],
+    "constraints": [
+      "Retain browser deployment",
+      "No paid services approved",
+      "Native distribution is optional"
+    ],
+    "verified": false
+  },
+  "requested_use": "reference",
+  "dimensions": [
+    "capability",
+    "documentation",
+    "maintenance",
+    "integration_burden",
+    "device_performance",
+    "cost",
+    "operational_risk"
+  ],
+  "candidates": [
+    {
+      "resource_id": "ionic-team/capacitor",
+      "role": "dependency",
+      "record_path": "catalogs/resources/ionic-team__capacitor.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json",
+            "https://github.com/ionic-team/capacitor/blob/main/README.md"
+          ]
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "Root terms recorded; complete rights for incorporation not established.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json",
+            "https://github.com/ionic-team/capacitor/blob/main/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Native bridge is relevant to packaging existing web content; signing and store requirements are separate.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json",
+            "https://github.com/ionic-team/capacitor/blob/main/README.md"
+          ]
+        },
+        "project_fit": {
+          "status": "not-applicable",
+          "reason": "Illustrative research only; no project integration requested.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json",
+            "https://github.com/ionic-team/capacitor/commit/a926634471df6f44c015ac6e6d2ac16365346ce5"
+          ]
+        },
+        "authority": {
+          "status": "pass",
+          "reason": "Catalog permits reading public documentation for reference.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Native bridge is relevant to packaging existing web content; signing and store requirements are separate.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json",
+            "https://github.com/ionic-team/capacitor/blob/main/README.md"
+          ]
+        },
+        "documentation": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/ionic-team__capacitor.json",
+            "https://github.com/ionic-team/capacitor/blob/main/README.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "not-applicable",
+          "reason": "Reading documentation only; no integration requested.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "reference-only"
+    },
+    {
+      "resource_id": "vite-pwa/vite-plugin-pwa",
+      "role": "dependency",
+      "record_path": "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+            "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/README.md"
+          ]
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "Root terms recorded; complete rights for incorporation not established.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+            "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Web manifest and service-worker capabilities fit browser installation research; Vite compatibility unknown.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+            "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/README.md"
+          ]
+        },
+        "project_fit": {
+          "status": "not-applicable",
+          "reason": "Illustrative research only; no project integration requested.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+            "https://github.com/vite-pwa/vite-plugin-pwa/commit/355cf3dd283ca50da3ac4759501e9c3312a3da91"
+          ]
+        },
+        "authority": {
+          "status": "pass",
+          "reason": "Catalog permits reading public documentation for reference.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 4,
+          "applicability": "applicable",
+          "reason": "Web manifest and service-worker capabilities fit browser installation research; Vite compatibility unknown.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+            "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/README.md"
+          ]
+        },
+        "documentation": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/vite-pwa__vite-plugin-pwa.json",
+            "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/README.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "not-applicable",
+          "reason": "Reading documentation only; no integration requested.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "reference-only"
+    }
+  ],
+  "recommendation": {
+    "preferred": "Investigate existing browser/PWA installation before native packaging; neither new dependency nor paid service is necessary to begin research.",
+    "alternatives": [
+      "Native packaging with Capacitor, after platform requirements and costs are checked."
+    ],
+    "rejections": [
+      "No native-store launch recommendation while signing, account fees, runtime compatibility and project scope are unknown."
+    ],
+    "next_checks": [
+      "Inspect existing build configuration and offline behavior.",
+      "Verify current distribution terms and pricing."
+    ],
+    "validation": [
+      "Test installation, cache invalidation, offline recovery and physical device performance."
+    ],
+    "rollback": "No changes performed.",
+    "confidence": "moderate for research relevance; low for actual costs and fit",
+    "authorization": "No implementation authorized."
+  }
+}
