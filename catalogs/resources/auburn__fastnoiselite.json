@@ -1,0 +1,57 @@
+{
+  "id": "auburn/fastnoiselite",
+  "upstream": "Auburn/FastNoiseLite",
+  "url": "https://github.com/Auburn/FastNoiseLite",
+  "department": "procedural-generation",
+  "role": "dependency",
+  "description": "Portable seeded 2D/3D noise with Perlin, cellular, OpenSimplex2, fractal and domain-warp options; JavaScript/TypeScript and shader ports.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "785f37a9ad76e283586a379675085f2063ae03f7",
+    "last_observed_commit_date": "2026-06-21T19:35:59Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Evaluate deterministic biome and vegetation placement or terrain textures; upstream C++ benchmarks do not establish iPhone JS performance."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/Auburn/FastNoiseLite/blob/master/README.md",
+      "sha": "36620b4e912f57b96416242e9414e22686fbfc49",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/Auburn/FastNoiseLite/blob/master/LICENSE",
+      "sha": "dd6df2c160a31fff4e781e9589d56bc29dabb5c0",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/Auburn/FastNoiseLite/commit/785f37a9ad76e283586a379675085f2063ae03f7",
+      "sha": "785f37a9ad76e283586a379675085f2063ae03f7",
+      "observation": "Latest commit in collected snapshot: 2026-06-21T19:35:59Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/Auburn/FastNoiseLite",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
