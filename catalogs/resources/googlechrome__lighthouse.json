@@ -1,0 +1,57 @@
+{
+  "id": "googlechrome/lighthouse",
+  "upstream": "GoogleChrome/lighthouse",
+  "url": "https://github.com/GoogleChrome/lighthouse",
+  "department": "testing-debugging-performance",
+  "role": "tool",
+  "description": "Web page and application auditing for performance metrics and developer best practices.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "ed5eb559f5bb2422df28ec5f80766909acc3a460",
+    "last_observed_commit_date": "2026-11-25T13:52:43Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential baseline for deployed apps; distinguish lab scores from actual mobile experience, WebGL frame timing and accessibility testing. Verify audit environment and version."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+      "sha": "2eaa7464da6e44239a59ee45687df99355d3557d",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/GoogleChrome/lighthouse/blob/main/LICENSE",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/GoogleChrome/lighthouse/commit/ed5eb559f5bb2422df28ec5f80766909acc3a460",
+      "sha": "ed5eb559f5bb2422df28ec5f80766909acc3a460",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T13:52:43Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
