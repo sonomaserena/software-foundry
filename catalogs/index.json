@@ -140,6 +140,48 @@
       "department": "astrology-astronomy",
       "description": "Astrological ephemeris toolbox with C source and astronomical data files; README describes updated DE441 data.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "phaserjs/phaser",
+      "path": "catalogs/resources/phaserjs__phaser.json",
+      "department": "game-development",
+      "description": "HTML5 game framework with Canvas/WebGL rendering and JavaScript/TypeScript development.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "pixijs/pixijs",
+      "path": "catalogs/resources/pixijs__pixijs.json",
+      "department": "game-development",
+      "description": "2D rendering library with WebGL/WebGPU, asset loading, touch support, filters and masking.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "playcanvas/engine",
+      "path": "catalogs/resources/playcanvas__engine.json",
+      "department": "game-development",
+      "description": "Browser graphics engine with WebGPU/WebGL2 and modular entity/component systems.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "pmndrs/cannon-es",
+      "path": "catalogs/resources/pmndrs__cannon-es.json",
+      "department": "game-development",
+      "description": "Typed JavaScript physics fork with ESM/CJS, collision and trigger bodies, sleeping bodies and custom friction gravity.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "jwagner/simplex-noise.js",
+      "path": "catalogs/resources/jwagner__simplex-noise.js.json",
+      "department": "procedural-generation",
+      "description": "Small JS/TS simplex noise library with 2D/3D/4D sampling and optional seeded PRNG.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "floating-ui/floating-ui",
+      "path": "catalogs/resources/floating-ui__floating-ui.json",
+      "department": "ui-accessibility",
+      "description": "Anchor positioning and collision avoidance for tooltips, popovers and dropdowns; React interaction primitives.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
