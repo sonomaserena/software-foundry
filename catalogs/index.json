@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "curated": [],
+  "candidate_queue": "discovery/candidates/seed-inventory.json",
+  "target": {
+    "minimum": 100,
+    "maximum": 150
+  },
+  "departments": [
+    "master-directories",
+    "game-development",
+    "procedural-generation",
+    "graphics-rendering",
+    "animation-effects",
+    "audio-music",
+    "astrology-astronomy",
+    "ui-accessibility",
+    "mobile-web",
+    "data-apis",
+    "ai-agent-tooling",
+    "infrastructure-deployment",
+    "testing-debugging-performance",
+    "security-privacy",
+    "design-assets"
+  ]
+}
