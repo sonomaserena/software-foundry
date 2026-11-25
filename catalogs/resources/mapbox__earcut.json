@@ -1,0 +1,57 @@
+{
+  "id": "mapbox/earcut",
+  "upstream": "mapbox/earcut",
+  "url": "https://github.com/mapbox/earcut",
+  "department": "procedural-generation",
+  "role": "dependency",
+  "description": "JavaScript polygon triangulation for practical real-time browser geometry.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "ISC",
+    "scope": "Root license text observed; linked resources, third-party dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notice."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "934e54d8bed85387330b7acaa5d2f5ba30a460a3",
+    "last_observed_commit_date": "2026-10-22T21:10:00Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation/source for research only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Consider for flat polygon meshes, holes and projected terrain geometry; not a spherical triangulation algorithm and not guaranteed correct for all degeneracies."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/mapbox/earcut/blob/main/README.md",
+      "sha": "b5e706d6e19f0cb9c1985d95b31d1f92e841c349",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/mapbox/earcut/blob/main/LICENSE",
+      "sha": "e8c743021ce8b1d66e518740be16ec6647589192",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/mapbox/earcut/commit/934e54d8bed85387330b7acaa5d2f5ba30a460a3",
+      "sha": "934e54d8bed85387330b7acaa5d2f5ba30a460a3",
+      "observation": "Latest commit returned: 2026-10-22T21:10:00Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/mapbox/earcut",
+      "observation": "Canonical public repository metadata; not archived."
+    }
+  ]
+}
