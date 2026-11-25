@@ -1,0 +1,57 @@
+{
+  "id": "sigstore/cosign",
+  "upstream": "sigstore/cosign",
+  "url": "https://github.com/sigstore/cosign",
+  "department": "security-privacy",
+  "role": "tool",
+  "description": "Artifact and OCI container signing and verification tool supporting keyless and key-based signing.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "fd42a8ca2855fe1fa50034133ecb10bdb88efdfd",
+    "last_observed_commit_date": "2026-11-25T19:46:27Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential supply-chain provenance reference; verify expected signer identity, issuer and digest, trust roots and transparency log privacy implications. Signatures establish provenance under a trust policy, not software safety."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/sigstore/cosign/blob/main/README.md",
+      "sha": "3d0d43693014bfd2e03420223aed88ecfb708f75",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/sigstore/cosign/blob/main/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/sigstore/cosign/commit/fd42a8ca2855fe1fa50034133ecb10bdb88efdfd",
+      "sha": "fd42a8ca2855fe1fa50034133ecb10bdb88efdfd",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:46:27Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/sigstore/cosign",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
