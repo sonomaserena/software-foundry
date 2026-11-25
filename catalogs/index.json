@@ -602,6 +602,48 @@
       "department": "testing-debugging-performance",
       "description": "Browser-based end-to-end and component testing with failure debugging.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "testing-library/dom-testing-library",
+      "path": "catalogs/resources/testing-library__dom-testing-library.json",
+      "department": "testing-debugging-performance",
+      "description": "DOM testing utilities oriented toward user-visible behavior and maintainable tests.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "googlechrome/lighthouse",
+      "path": "catalogs/resources/googlechrome__lighthouse.json",
+      "department": "testing-debugging-performance",
+      "description": "Web page and application auditing for performance metrics and developer best practices.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "path": "catalogs/resources/aquasecurity__trivy.json",
+      "department": "security-privacy",
+      "description": "Security scanner for dependencies, vulnerabilities, licenses, secrets and configuration across several target types.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "owasp/cheatsheetseries",
+      "path": "catalogs/resources/owasp__cheatsheetseries.json",
+      "department": "security-privacy",
+      "description": "OWASP application security implementation guidance and cheat sheets.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "dependabot/dependabot-core",
+      "path": "catalogs/resources/dependabot__dependabot-core.json",
+      "department": "security-privacy",
+      "description": "Dependency update library underlying Dependabot, generating updated manifests and lockfiles.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "sigstore/cosign",
+      "path": "catalogs/resources/sigstore__cosign.json",
+      "department": "security-privacy",
+      "description": "Artifact and OCI container signing and verification tool supporting keyless and key-based signing.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
