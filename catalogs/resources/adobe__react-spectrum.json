@@ -1,0 +1,57 @@
+{
+  "id": "adobe/react-spectrum",
+  "upstream": "adobe/react-spectrum",
+  "url": "https://github.com/adobe/react-spectrum",
+  "department": "ui-accessibility",
+  "role": "dependency",
+  "description": "React Spectrum, React Aria, React Stately and internationalization packages for adaptive interfaces.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Apache-2.0",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Review license, notices, patent and modification attribution requirements."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "aadf9e27c03df966bc8caa4ae1d8f06d894b2aa2",
+    "last_observed_commit_date": "2026-11-25T19:19:39Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for accessible UI primitives and localized date input; select only relevant packages, validate device and assistive technology behavior, and check separate brand/asset rights."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/adobe/react-spectrum/blob/main/README.md",
+      "sha": "3e165434ad64dd3444f69ad8690151eb2ba0f151",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/adobe/react-spectrum/blob/main/LICENSE",
+      "sha": "e3af6041dce3ff35457db0cfded595ec7421300e",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/adobe/react-spectrum/commit/aadf9e27c03df966bc8caa4ae1d8f06d894b2aa2",
+      "sha": "aadf9e27c03df966bc8caa4ae1d8f06d894b2aa2",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:19:39Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/adobe/react-spectrum",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
