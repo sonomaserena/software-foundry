@@ -1,0 +1,55 @@
+{
+  "id": "ellisonleao/magictools",
+  "upstream": "ellisonleao/magictools",
+  "url": "https://github.com/ellisonleao/magictools",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Curated game-development resource directory with category and license tags.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license only; linked resources retain their own terms",
+    "commercial_reuse": "not evaluated for any linked resource"
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "c62f936e9a217d6c750f88bddc75e082a8316b32",
+    "last_observed_commit_date": "2026-11-25T17:34:57Z"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Follow links for research only; no scripts, installation or code copying before review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Source of game engines, artwork and development tools; tags and star thresholds do not replace independent review."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/ellisonleao/magictools/blob/main/README.md",
+      "sha": "6e347b062ab02e1475903a2af9e6fdd54e489418",
+      "observation": "Directory organization and scope observed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/ellisonleao/magictools/blob/main/LICENSE",
+      "sha": "a4cc16240b94db0026b11d30d4221f79f9e78dea",
+      "observation": "Root license text observed."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/ellisonleao/magictools/commit/c62f936e9a217d6c750f88bddc75e082a8316b32",
+      "sha": "c62f936e9a217d6c750f88bddc75e082a8316b32",
+      "observation": "Latest returned commit 2026-11-25T17:34:57Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/ellisonleao/magictools",
+      "observation": "Canonical public repository; not archived."
+    }
+  ]
+}
