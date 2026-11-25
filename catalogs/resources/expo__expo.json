@@ -1,0 +1,57 @@
+{
+  "id": "expo/expo",
+  "upstream": "expo/expo",
+  "url": "https://github.com/expo/expo",
+  "department": "mobile-web",
+  "role": "dependency",
+  "description": "React and JavaScript platform for native Android/iOS and web apps.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, models, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "9745a8385824eaa47b04d655b38a69d1182beea0",
+    "last_observed_commit_date": "2026-11-25T19:40:24Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Future native app development reference; verify build and signing requirements, store policies, native module compatibility, and separate hosted build costs. Not a drop-in wrapper for existing Three.js game."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/expo/expo/blob/main/README.md",
+      "sha": "fe33b0961a1cf87bc3c2ad15bae375d251153db6",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/expo/expo/blob/main/LICENSE",
+      "sha": "30b20e3b5f0f470947ba9480d90587ba07c137b4",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/expo/expo/commit/9745a8385824eaa47b04d655b38a69d1182beea0",
+      "sha": "9745a8385824eaa47b04d655b38a69d1182beea0",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T19:40:24Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/expo/expo",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
