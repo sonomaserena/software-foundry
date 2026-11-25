@@ -11,7 +11,7 @@ permissions:
   contents: write
 concurrency:
   group: foundry-upstream-evidence-main
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   collect:
     if: github.ref == 'refs/heads/main'
@@ -33,4 +33,10 @@ jobs:
           git add -- discovery/evidence/upstream-metadata.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Record upstream evidence snapshot (no admissions)'
+          git fetch origin main
+          if ! git diff --quiet HEAD origin/main -- discovery/candidates/seed-inventory.json scripts/collect_upstream_evidence.py; then
+            echo 'Queue or collector changed; refusing to publish stale evidence.'
+            exit 1
+          fi
+          git rebase origin/main
           git push origin HEAD:main
