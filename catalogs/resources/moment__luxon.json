@@ -1,0 +1,57 @@
+{
+  "id": "moment/luxon",
+  "upstream": "moment/luxon",
+  "url": "https://github.com/moment/luxon",
+  "department": "data-apis",
+  "role": "dependency",
+  "description": "JavaScript date/time, interval and duration library with native Intl and timezone support.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and license notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "f427515a38f6a671f8de663e6bcc040ed81f114e",
+    "last_observed_commit_date": "2026-08-09T12:44:44Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Reference for birth-time conversion and timezones; test historical offsets, DST ambiguity and platform timezone database behavior before relying on results."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/moment/luxon/blob/master/README.md",
+      "sha": "5ac623d8408b2f58335d7372507720ad0bb173e5",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/moment/luxon/blob/master/LICENSE.md",
+      "sha": "2d560a6433eb68f3b1277d58a819ce56a01f9dd5",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/moment/luxon/commit/f427515a38f6a671f8de663e6bcc040ed81f114e",
+      "sha": "f427515a38f6a671f8de663e6bcc040ed81f114e",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-08-09T12:44:44Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/moment/luxon",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
