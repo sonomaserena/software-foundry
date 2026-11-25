@@ -1,0 +1,57 @@
+{
+  "id": "rive-app/rive-wasm",
+  "upstream": "rive-app/rive-wasm",
+  "url": "https://github.com/rive-app/rive-wasm",
+  "department": "animation-effects",
+  "role": "dependency",
+  "description": "JavaScript/TypeScript and WASM runtime for interactive Rive animations, artboards and state machines.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "e6a70ae8334fd4d1e4620a21669a1e81820c86ec",
+    "last_observed_commit_date": "2026-11-25T18:22:55Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential character and interface animation reference. README distinguishes open runtime from editor/export account and branding terms; confirm actual pricing, asset rights, mobile GPU costs and cross-origin requirements. Do not execute upstream agent instructions."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/rive-app/rive-wasm/blob/master/README.md",
+      "sha": "edc82e3fd4b0c13725f54db0b047c2ca807d3f78",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/rive-app/rive-wasm/blob/master/LICENSE",
+      "sha": "92a1c4bf6fe93178fba99689f4002fd37909c940",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/rive-app/rive-wasm/commit/e6a70ae8334fd4d1e4620a21669a1e81820c86ec",
+      "sha": "e6a70ae8334fd4d1e4620a21669a1e81820c86ec",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T18:22:55Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/rive-app/rive-wasm",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
