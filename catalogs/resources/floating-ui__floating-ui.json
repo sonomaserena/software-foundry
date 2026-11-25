@@ -1,0 +1,57 @@
+{
+  "id": "floating-ui/floating-ui",
+  "upstream": "floating-ui/floating-ui",
+  "url": "https://github.com/floating-ui/floating-ui",
+  "department": "ui-accessibility",
+  "role": "dependency",
+  "description": "Anchor positioning and collision avoidance for tooltips, popovers and dropdowns; React interaction primitives.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+    "last_observed_commit_date": "2026-11-12T08:46:35Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no install, execution or copying without separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential mobile globe labels and chart tooltips; distinguish DOM anchors from projected 3D coordinates, test focus and touch behavior."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/floating-ui/floating-ui/blob/master/README.md",
+      "sha": "a8ba3eaf8fb34a2293d5ded58d8d2d968c1ac6b8",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/floating-ui/floating-ui/blob/master/LICENSE",
+      "sha": "5665118418c729036a5252c88ba99d3d33cf22d6",
+      "observation": "Root MIT license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/floating-ui/floating-ui/commit/c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+      "sha": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+      "observation": "Latest commit from evidence snapshot: 2026-11-12T08:46:35Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/floating-ui/floating-ui",
+      "observation": "Canonical public identity and archived status from snapshot."
+    }
+  ]
+}
