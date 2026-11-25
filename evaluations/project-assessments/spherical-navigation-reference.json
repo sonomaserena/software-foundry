@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "assessment_id": "spherical-navigation-reference",
+  "assessment_date": "2026-11-25",
+  "scope": "illustrative",
+  "task": "Research radial orientation, marker mapping and regression coverage for an illustrative miniature-planet touch issue.",
+  "project": {
+    "name": "Hypothetical browser application",
+    "revision": null,
+    "sources": [],
+    "constraints": [
+      "Preserve actual world coordinates",
+      "Physical iPhone verification required",
+      "No new dependency assumed"
+    ],
+    "verified": false
+  },
+  "requested_use": "reference",
+  "dimensions": [
+    "capability",
+    "documentation",
+    "maintenance",
+    "integration_burden",
+    "device_performance",
+    "cost",
+    "operational_risk"
+  ],
+  "candidates": [
+    {
+      "resource_id": "nickelm/mote",
+      "role": "reference",
+      "record_path": "catalogs/resources/nickelm__mote.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json",
+            "https://github.com/nickelm/mote/blob/main/README.md"
+          ]
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "Root terms recorded; complete rights for incorporation not established.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json",
+            "https://github.com/nickelm/mote/blob/main/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Controller source observation identifies radial up and forward transport; desktop controls do not establish touch behavior.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json",
+            "https://github.com/nickelm/mote/blob/main/README.md"
+          ]
+        },
+        "project_fit": {
+          "status": "not-applicable",
+          "reason": "Illustrative research only; no project integration requested.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json",
+            "https://github.com/nickelm/mote/commit/324ef30ec43870a4762de84b60efd9ba311e209c"
+          ]
+        },
+        "authority": {
+          "status": "pass",
+          "reason": "Catalog permits reading public documentation for reference.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 4,
+          "applicability": "applicable",
+          "reason": "Controller source observation identifies radial up and forward transport; desktop controls do not establish touch behavior.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json",
+            "https://github.com/nickelm/mote/blob/main/README.md"
+          ]
+        },
+        "documentation": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/nickelm__mote.json",
+            "https://github.com/nickelm/mote/blob/main/README.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "not-applicable",
+          "reason": "Reading documentation only; no integration requested.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "reference-only"
+    },
+    {
+      "resource_id": "vasturiano/globe.gl",
+      "role": "dependency",
+      "record_path": "catalogs/resources/vasturiano__globe.gl.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json",
+            "https://github.com/vasturiano/globe.gl/blob/master/README.md"
+          ]
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "Root terms recorded; complete rights for incorporation not established.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json",
+            "https://github.com/vasturiano/globe.gl/blob/master/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Globe layers and geographic markers are relevant; real-world coordinate assumptions may differ.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json",
+            "https://github.com/vasturiano/globe.gl/blob/master/README.md"
+          ]
+        },
+        "project_fit": {
+          "status": "not-applicable",
+          "reason": "Illustrative research only; no project integration requested.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json",
+            "https://github.com/vasturiano/globe.gl/commit/6820a9c794bddde8e842bb203eaa698f6ed7adfe"
+          ]
+        },
+        "authority": {
+          "status": "pass",
+          "reason": "Catalog permits reading public documentation for reference.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Globe layers and geographic markers are relevant; real-world coordinate assumptions may differ.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json",
+            "https://github.com/vasturiano/globe.gl/blob/master/README.md"
+          ]
+        },
+        "documentation": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/vasturiano__globe.gl.json",
+            "https://github.com/vasturiano/globe.gl/blob/master/README.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "not-applicable",
+          "reason": "Reading documentation only; no integration requested.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "reference-only"
+    },
+    {
+      "resource_id": "microsoft/playwright",
+      "role": "tool",
+      "record_path": "catalogs/resources/microsoft__playwright.json",
+      "gates": {
+        "identity": {
+          "status": "pass",
+          "reason": "Canonical identity and README recorded in catalog.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json",
+            "https://github.com/microsoft/playwright/blob/main/README.md"
+          ]
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "Root terms recorded; complete rights for incorporation not established.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json",
+            "https://github.com/microsoft/playwright/blob/main/LICENSE"
+          ]
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "No dependency or runtime security audit performed.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json"
+          ]
+        },
+        "relevance": {
+          "status": "pass",
+          "reason": "Browser regression tooling is relevant to validation but is not a movement implementation.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json",
+            "https://github.com/microsoft/playwright/blob/main/README.md"
+          ]
+        },
+        "project_fit": {
+          "status": "not-applicable",
+          "reason": "Illustrative research only; no project integration requested.",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "pass",
+          "reason": "Illustrative evaluation as of the same day as stored review; not a new live upstream check.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json",
+            "https://github.com/microsoft/playwright/commit/81f985211281bf435a112eaf6532293d3c7523fb"
+          ]
+        },
+        "authority": {
+          "status": "pass",
+          "reason": "Catalog permits reading public documentation for reference.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json"
+          ]
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": 3,
+          "applicability": "applicable",
+          "reason": "Browser regression tooling is relevant to validation but is not a movement implementation.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json",
+            "https://github.com/microsoft/playwright/blob/main/README.md"
+          ]
+        },
+        "documentation": {
+          "score": 4,
+          "applicability": "applicable",
+          "reason": "Stored README and linked examples give an adequate or strong starting point for the stated research task.",
+          "evidence": [
+            "catalogs/resources/microsoft__playwright.json",
+            "https://github.com/microsoft/playwright/blob/main/README.md"
+          ]
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "not-applicable",
+          "reason": "Reading documentation only; no integration requested.",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "Insufficient task-specific evidence; do not infer suitability.",
+          "evidence": []
+        }
+      },
+      "expected_decision": "reference-only"
+    }
+  ],
+  "recommendation": {
+    "preferred": "Study Mote orientation and Globe.GL marker concepts; inspect actual client transforms and existing tests before selecting a minimal fix. Use Playwright as a validation reference.",
+    "alternatives": [
+      "Adapt existing coordinate transforms without a new dependency."
+    ],
+    "rejections": [
+      "Do not import a desktop movement controller as an iPhone touch solution.",
+      "Do not replace the globe with a geographic engine without verified coordinate fit."
+    ],
+    "next_checks": [
+      "Inspect client revision, coordinate convention and event handlers.",
+      "Refresh upstream evidence before a real recommendation."
+    ],
+    "validation": [
+      "Check marker/player projection at poles and seam, drag/tap separation, and movement invariants.",
+      "Run existing regression suite and separately verify physical iPhone touch."
+    ],
+    "rollback": "No code changes; if later authorized, revert only the isolated patch.",
+    "confidence": "moderate for reference relevance, low for integration",
+    "authorization": "No implementation authorized."
+  }
+}
