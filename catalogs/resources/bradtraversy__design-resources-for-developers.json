@@ -1,0 +1,57 @@
+{
+  "id": "bradtraversy/design-resources-for-developers",
+  "upstream": "bradtraversy/design-resources-for-developers",
+  "url": "https://github.com/bradtraversy/design-resources-for-developers",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Design resource directory covering interface components, fonts, illustration, animation and audio.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text observed; linked resources, third-party dependencies and assets not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "035bac33121d13f51983c2997ba7369abdce082c",
+    "last_observed_commit_date": "2026-10-18T12:50:01Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Read documentation/source for research only; no execution, dependency installation or copying before further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "New resource submissions paused according to README; verify links and individual asset licenses."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/bradtraversy/design-resources-for-developers/blob/master/readme.md",
+      "sha": "4f01b1cc3334015d04adc08ffc6e445259b4b492",
+      "observation": "README capabilities and limitations reviewed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/bradtraversy/design-resources-for-developers/blob/master/LICENSE",
+      "sha": "b12310044cbb45f3089e3ccd0aa54a00b976f639",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/bradtraversy/design-resources-for-developers/commit/035bac33121d13f51983c2997ba7369abdce082c",
+      "sha": "035bac33121d13f51983c2997ba7369abdce082c",
+      "observation": "Latest commit returned: 2026-10-18T12:50:01Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/bradtraversy/design-resources-for-developers",
+      "observation": "Canonical public repository metadata; not archived."
+    }
+  ]
+}
