@@ -1,0 +1,57 @@
+{
+  "id": "dependabot/dependabot-core",
+  "upstream": "dependabot/dependabot-core",
+  "url": "https://github.com/dependabot/dependabot-core",
+  "department": "security-privacy",
+  "role": "tool",
+  "description": "Dependency update library underlying Dependabot, generating updated manifests and lockfiles.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, services and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "208a6001fecd2cc7b35e2f573dd48baa1ca4f246",
+    "last_observed_commit_date": "2026-11-25T20:16:47Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential maintenance automation reference; distinguish library from hosted GitHub service. Require tests, review, version pinning and explicit approval before enabling or merging dependency updates."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/dependabot/dependabot-core/blob/main/README.md",
+      "sha": "d18141f45b46040dc93b7be0cf92831fdf4b81b7",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/dependabot/dependabot-core/blob/main/LICENSE",
+      "sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/dependabot/dependabot-core/commit/208a6001fecd2cc7b35e2f573dd48baa1ca4f246",
+      "sha": "208a6001fecd2cc7b35e2f573dd48baa1ca4f246",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T20:16:47Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/dependabot/dependabot-core",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
