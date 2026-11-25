@@ -1,0 +1,57 @@
+{
+  "id": "pmndrs/postprocessing",
+  "upstream": "pmndrs/postprocessing",
+  "url": "https://github.com/pmndrs/postprocessing",
+  "department": "graphics-rendering",
+  "role": "dependency",
+  "description": "Three.js post-processing library with effect composition, bloom and color-space handling.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "Zlib",
+    "scope": "Root license observed; subcomponents, linked content, assets and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve notices, mark altered versions, do not misrepresent origin."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "a1f103559d15cf56cbcbb15d4373711b09418f3f",
+    "last_observed_commit_date": "2026-11-01T13:53:09Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential glow and atmospheric effects; requires compatible Three.js and framebuffer/GPU profiling on iPhone. Zlib notice and altered-source marking requirements apply."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/pmndrs/postprocessing/blob/main/README.md",
+      "sha": "ad632035c753a5d025a5fa6b3d0ecf3d136ebb15",
+      "observation": "README reviewed for capability, architecture and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/pmndrs/postprocessing/blob/main/LICENSE.md",
+      "sha": "0dbaabc8f47bb16b8fd827d2fb9cc953bd26c54d",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/pmndrs/postprocessing/commit/a1f103559d15cf56cbcbb15d4373711b09418f3f",
+      "sha": "a1f103559d15cf56cbcbb15d4373711b09418f3f",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-01T13:53:09Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/pmndrs/postprocessing",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
