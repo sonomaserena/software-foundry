@@ -1,0 +1,57 @@
+{
+  "id": "pmndrs/react-three-fiber",
+  "upstream": "pmndrs/react-three-fiber",
+  "url": "https://github.com/pmndrs/react-three-fiber",
+  "department": "game-development",
+  "role": "dependency",
+  "description": "React renderer for Three.js with declarative scenes, reusable components and render-loop hooks.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "d74622ea8ed717f7212d7e19d65ff3e325508389",
+    "last_observed_commit_date": "2026-10-14T20:25:51Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Useful for future React-based 3D experiences. README requires compatible React major versions. Do not migrate current vanilla Three.js code without architecture approval; independently benchmark performance claims."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/pmndrs/react-three-fiber/blob/master/readme.md",
+      "sha": "d14eaf7e8981c0692b438bb24f0ae8df5b2c58cd",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/pmndrs/react-three-fiber/blob/master/LICENSE",
+      "sha": "493cfb3c8335c31bea327e0e27a8cb22004111d7",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/pmndrs/react-three-fiber/commit/d74622ea8ed717f7212d7e19d65ff3e325508389",
+      "sha": "d74622ea8ed717f7212d7e19d65ff3e325508389",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-10-14T20:25:51Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
