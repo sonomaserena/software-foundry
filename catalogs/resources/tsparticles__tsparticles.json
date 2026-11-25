@@ -1,0 +1,57 @@
+{
+  "id": "tsparticles/tsparticles",
+  "upstream": "tsparticles/tsparticles",
+  "url": "https://github.com/tsparticles/tsparticles",
+  "department": "animation-effects",
+  "role": "dependency",
+  "description": "TypeScript browser particle library with integrations for multiple UI frameworks.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "814efd3b661df2e0594168430926331ff753a0e6",
+    "last_observed_commit_date": "2026-11-18T08:28:09Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential 2D celestial and decorative interface effects; distinguish overlay particles from world-space 3D particles. Profile CPU/GPU, battery and reduced-motion behavior."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/tsparticles/tsparticles/blob/main/README.md",
+      "sha": "01e26e603c0a58f8c3733d0d471de43054e594f4",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/tsparticles/tsparticles/blob/main/LICENSE",
+      "sha": "bdc05f528fa76c20578b5d4e98637a3ffafe0804",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/tsparticles/tsparticles/commit/814efd3b661df2e0594168430926331ff753a0e6",
+      "sha": "814efd3b661df2e0594168430926331ff753a0e6",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-18T08:28:09Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/tsparticles/tsparticles",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
