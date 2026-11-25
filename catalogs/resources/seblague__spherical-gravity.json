@@ -1,0 +1,57 @@
+{
+  "id": "seblague/spherical-gravity",
+  "upstream": "SebLague/Spherical-Gravity",
+  "url": "https://github.com/SebLague/Spherical-Gravity",
+  "department": "procedural-generation",
+  "role": "reference",
+  "description": "Unity 5 tutorial reference for spherical gravity using a planet attractor and grounded-mask character controller.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text reviewed; third-party and asset terms not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "08d6662f457a02817faa1214fc147c3bbad29bc1",
+    "last_observed_commit_date": "2016-12-04T06:05:34Z",
+    "release_review": "not performed; snapshot evidence"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Reference research only; do not execute, install or copy prior to separate review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Old Unity/C# example (2016 last observed commit); conceptual radial gravity and ground checks only, not a browser or mobile implementation."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/SebLague/Spherical-Gravity/blob/master/README.md",
+      "sha": "adf592988f0d0490a106bb3b832c9fca6534da99",
+      "observation": "README read and capability/limitations assessed."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/SebLague/Spherical-Gravity/blob/master/LICENSE.md",
+      "sha": "391dfe02864d15a5e54ba5fb62cc7a24bb64e82f",
+      "observation": "Root license text read."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/SebLague/Spherical-Gravity/commit/08d6662f457a02817faa1214fc147c3bbad29bc1",
+      "sha": "08d6662f457a02817faa1214fc147c3bbad29bc1",
+      "observation": "Latest commit in collected snapshot: 2016-12-04T06:05:34Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/SebLague/Spherical-Gravity",
+      "observation": "Public canonical identity and archived status in evidence snapshot."
+    }
+  ]
+}
