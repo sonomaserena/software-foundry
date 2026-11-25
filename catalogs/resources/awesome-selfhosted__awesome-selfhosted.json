@@ -1,0 +1,58 @@
+{
+  "id": "awesome-selfhosted/awesome-selfhosted",
+  "upstream": "awesome-selfhosted/awesome-selfhosted",
+  "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+  "department": "master-directories",
+  "role": "directory",
+  "description": "Curated directory of self-hostable network services and web applications.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "CC-BY-SA-3.0",
+    "scope": "Root license text inspected; subcomponents, assets, data and linked resource rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Attribute and review share-alike obligations when redistributing adapted catalog content; link rather than copying the collection.",
+    "qualification": "GitHub metadata returned NOASSERTION; actual LICENSE begins with CC-BY-SA-3.0. Scope of individual files remains unverified."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "6e7abbc2294fde161ce28811c5e2a7db9d498ba0",
+    "last_observed_commit_date": "2026-11-22T15:24:52Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Discovery multiplier for alternatives to recurring SaaS costs; assess real hosting, backup, security and operational costs. README directs users to current HTML catalog and separates nonfree software. Individual software licenses independent."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/README.md",
+      "sha": "b8f0212e0ceaa84d80d0b6166675bdab1b367a7d",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/LICENSE",
+      "sha": "2ba9425992f65e8556cbbd2702bf92e0fbb9aadc",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/commit/6e7abbc2294fde161ce28811c5e2a7db9d498ba0",
+      "sha": "6e7abbc2294fde161ce28811c5e2a7db9d498ba0",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-22T15:24:52Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
