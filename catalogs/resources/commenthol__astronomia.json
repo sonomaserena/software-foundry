@@ -1,0 +1,57 @@
+{
+  "id": "commenthol/astronomia",
+  "upstream": "commenthol/astronomia",
+  "url": "https://github.com/commenthol/astronomia",
+  "department": "astrology-astronomy",
+  "role": "dependency",
+  "description": "JavaScript astronomical algorithms including coordinate transformations, lunar phases, conjunctions and Julian dates.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license text inspected; subcomponents, assets, data and dependencies not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "master",
+    "last_observed_commit": "0c811f5825b72eec9bad784e70baf97ff19db864",
+    "last_observed_commit_date": "2026-11-08T16:54:12Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential browser-side celestial calculation reference; verify numerical tolerances and date ranges against independent ephemerides. Check rights and provenance of underlying algorithm translations and data separately."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/commenthol/astronomia/blob/master/README.md",
+      "sha": "352223e83c76d5f44940bf3b48ddd27e8210fd28",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/commenthol/astronomia/blob/master/LICENSE",
+      "sha": "2466722a72cd6f7e643f964f7c3c940a15ddd501",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/commenthol/astronomia/commit/0c811f5825b72eec9bad784e70baf97ff19db864",
+      "sha": "0c811f5825b72eec9bad784e70baf97ff19db864",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-08T16:54:12Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/commenthol/astronomia",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
