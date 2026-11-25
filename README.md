@@ -36,7 +36,16 @@ The offline evaluation checks passed three illustrative cases (seven candidate d
 - [Scenario tests](tests/test_agent_scenarios.py) and [validation report](evaluations/operations-validation.json)
 - [Phase 04 closeout](evaluations/phase-04-closeout.md)
 
-Run `python3 scripts/search_catalog.py "spherical navigation mobile touch" --limit 8` from a local checkout, or browse the index through a repository connector. Search results never authorize integration. Nine deterministic offline scenarios passed. Phase 05 — Project Integration is next; no client pointers have been added yet.
+Run `python3 scripts/search_catalog.py "spherical navigation mobile touch" --limit 8` from a local checkout, or browse the index through a repository connector. Search results never authorize integration. Nine deterministic offline scenarios passed. Phase 05 — Project Integration is partially complete. Astral Bloom has a verified profile and documentation-only client pointer; Mallow Skies access is blocked.
+
+## Phase 05 — partial
+
+- [Astral Bloom verified profile](project-profiles/astral-bloom.md)
+- [Real client HUD consultation](evaluations/project-assessments/astral-bloom-hud-reference.md)
+- [Mallow Skies access-blocked placeholder](project-profiles/mallow-skies.md)
+- [Integration progress and evidence](evaluations/phase-05-progress.md)
+
+Astral Bloom can consult Foundry via its new AGENTS.md, provided the agent can access both repositories. Only agent guidance changed. Mallow Skies could not be retrieved, so the two-client acceptance gate remains open.
 
 ## Bulk evidence collection
 
@@ -46,4 +55,4 @@ Run `python3 scripts/search_catalog.py "spherical navigation mobile touch" --lim
 
 The collector requests GitHub metadata for pending candidates. Its output, when a run succeeds, is `discovery/evidence/upstream-metadata.json`. Metadata is discovery-only; it is not a human or agent evaluation, a security audit, or a license clearance. Missing fields are reported as errors. The workflow does not admit or install any upstream resource.
 
-The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. Client integration remains the next milestone.
+The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. Complete the blocked second client integration before closing Phase 05.
