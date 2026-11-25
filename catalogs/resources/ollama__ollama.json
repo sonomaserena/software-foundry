@@ -1,0 +1,57 @@
+{
+  "id": "ollama/ollama",
+  "upstream": "ollama/ollama",
+  "url": "https://github.com/ollama/ollama",
+  "department": "ai-agent-tooling",
+  "role": "tool",
+  "description": "Runtime and API for local model inference with optional cloud integrations.",
+  "status": "curated",
+  "allowed_use": "reference-only",
+  "reviewed_at": "2026-11-25",
+  "license": {
+    "spdx": "MIT",
+    "scope": "Root license inspected; subcomponents, assets, models, services and dependency rights not audited.",
+    "commercial_reuse": "not cleared",
+    "obligations": "Preserve applicable copyright and permission notices."
+  },
+  "maintenance": {
+    "archived": false,
+    "branch": "main",
+    "last_observed_commit": "784dd544291825e8f5f064672dc2bd7f4d9345ed",
+    "last_observed_commit_date": "2026-11-25T16:56:03Z",
+    "release_review": "not performed"
+  },
+  "security": {
+    "status": "unassessed",
+    "restriction": "Research only; no execution, installation or copying without further review."
+  },
+  "project_fit": {
+    "status": "unverified",
+    "hypothesis": "Potential low-recurring-cost local agent experiments subject to hardware availability; verify model terms, local versus cloud routing, endpoint exposure and resource costs. Do not run installer scripts from README."
+  },
+  "evidence": [
+    {
+      "kind": "readme",
+      "url": "https://github.com/ollama/ollama/blob/main/README.md",
+      "sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+      "observation": "README reviewed for capability and limitations."
+    },
+    {
+      "kind": "license",
+      "url": "https://github.com/ollama/ollama/blob/main/LICENSE",
+      "sha": "8e3dc978a7ca8c53f56bbedc5b558116140fc02e",
+      "observation": "Root license text inspected."
+    },
+    {
+      "kind": "maintenance",
+      "url": "https://github.com/ollama/ollama/commit/784dd544291825e8f5f064672dc2bd7f4d9345ed",
+      "sha": "784dd544291825e8f5f064672dc2bd7f4d9345ed",
+      "observation": "Latest commit in bulk evidence snapshot: 2026-11-25T16:56:03Z"
+    },
+    {
+      "kind": "repository",
+      "url": "https://github.com/ollama/ollama",
+      "observation": "Canonical public repository, non-archived in bulk evidence snapshot."
+    }
+  ]
+}
