@@ -1,0 +1,4667 @@
+{
+  "generated_at": "2026-11-25T20:21:11.503221+00:00",
+  "purpose": "Metadata leads only; inspect upstream documents, license and source before admission.",
+  "count": 114,
+  "complete_metadata": 105,
+  "records": [
+    {
+      "id": "terkelg/awesome-creative-coding",
+      "upstream": "terkelg/awesome-creative-coding",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "terkelg/awesome-creative-coding",
+        "html_url": "https://github.com/terkelg/awesome-creative-coding",
+        "description": "Creative Coding: Generative Art, Data visualization, Interaction Design, Resources.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-07-21T15:01:30Z",
+        "language": "HTML",
+        "topics": [
+          "3d-graphics",
+          "art",
+          "awesome",
+          "awesome-list",
+          "computer-graphics",
+          "creative-coding",
+          "data-visualization",
+          "design",
+          "generative-art",
+          "graphics-programming",
+          "information-visualization",
+          "interaction-design",
+          "list",
+          "programming-graphics",
+          "resources",
+          "shaders",
+          "webgl"
+        ]
+      },
+      "readme": {
+        "sha": "31bbe349632f7e59e5b6324e53236f69d4e9b2ee",
+        "url": "https://github.com/terkelg/awesome-creative-coding/blob/main/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "9643124b4a883e20dfb1b79df69505418728dbeb",
+        "url": "https://github.com/terkelg/awesome-creative-coding/commit/9643124b4a883e20dfb1b79df69505418728dbeb",
+        "date": "2026-07-21T15:01:29Z"
+      }
+    },
+    {
+      "id": "codecrafters-io/build-your-own-x",
+      "upstream": "codecrafters-io/build-your-own-x",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "codecrafters-io/build-your-own-x",
+        "html_url": "https://github.com/codecrafters-io/build-your-own-x",
+        "description": "Master programming by recreating your favorite technologies from scratch.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-19T05:32:02Z",
+        "language": "Markdown",
+        "topics": [
+          "awesome-list",
+          "free",
+          "programming",
+          "tutorial-code",
+          "tutorial-exercises",
+          "tutorials"
+        ]
+      },
+      "readme": {
+        "sha": "106e5657e728748ecd60682ce27bf571bf3edaab",
+        "url": "https://github.com/codecrafters-io/build-your-own-x/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "94e4be4102452119008fe47199f3cb915abe0c50",
+        "url": "https://github.com/codecrafters-io/build-your-own-x/commit/94e4be4102452119008fe47199f3cb915abe0c50",
+        "date": "2026-11-19T05:32:02Z"
+      }
+    },
+    {
+      "id": "practical-tutorials/project-based-learning",
+      "upstream": "practical-tutorials/project-based-learning",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "practical-tutorials/project-based-learning",
+        "html_url": "https://github.com/practical-tutorials/project-based-learning",
+        "description": "Curated list of project-based tutorials",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-23T06:41:02Z",
+        "language": "Python",
+        "topics": [
+          "beginner-project",
+          "cpp",
+          "golang",
+          "javascript",
+          "project",
+          "python",
+          "tutorial",
+          "webdevelopment"
+        ]
+      },
+      "readme": {
+        "sha": "b5906c7ef98aa98401f51d10469da76eaa288091",
+        "url": "https://github.com/practical-tutorials/project-based-learning/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "3632221e90963ae21a4e5b75db7feda0cb8a8bbe",
+        "url": "https://github.com/practical-tutorials/project-based-learning/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "8ebaf25f31a276beb157bfd1c1f2f33148c40d07",
+        "url": "https://github.com/practical-tutorials/project-based-learning/commit/8ebaf25f31a276beb157bfd1c1f2f33148c40d07",
+        "date": "2026-11-23T06:40:59Z"
+      }
+    },
+    {
+      "id": "chalarangelo/30-seconds-of-code",
+      "upstream": "Chalarangelo/30-seconds-of-code",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "Chalarangelo/30-seconds-of-code",
+        "html_url": "https://github.com/Chalarangelo/30-seconds-of-code",
+        "description": "Coding articles to level up your development skills",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-17T00:53:28Z",
+        "language": "JavaScript",
+        "topics": [
+          "astro",
+          "awesome-list",
+          "css",
+          "education",
+          "es6-javascript",
+          "git",
+          "html",
+          "javascript",
+          "learn-to-code",
+          "learning-resources",
+          "nodejs",
+          "programming",
+          "snippets"
+        ]
+      },
+      "readme": {
+        "sha": "ee297cc3bdced7bb73ee3ee24bc90a4a2b4d1a5a",
+        "url": "https://github.com/Chalarangelo/30-seconds-of-code/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
+        "url": "https://github.com/Chalarangelo/30-seconds-of-code/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "CC-BY-4.0"
+      },
+      "latest_commit": {
+        "sha": "bd756f8b2283a38560efe83cb30af38324d4e9e9",
+        "url": "https://github.com/Chalarangelo/30-seconds-of-code/commit/bd756f8b2283a38560efe83cb30af38324d4e9e9",
+        "date": "2026-09-09T11:56:56Z"
+      }
+    },
+    {
+      "id": "ripienaar/free-for-dev",
+      "upstream": "ripienaar/free-for-dev",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "ripienaar/free-for-dev",
+        "html_url": "https://github.com/ripienaar/free-for-dev",
+        "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:00:33Z",
+        "language": "HTML",
+        "topics": [
+          "awesome-list",
+          "free-for-developers"
+        ]
+      },
+      "readme": {
+        "sha": "c247f3d38a22c70daf8992d98674097fe29032fc",
+        "url": "https://github.com/ripienaar/free-for-dev/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "c2580bfb26e53a1091449ca585f074997d0c68ac",
+        "url": "https://github.com/ripienaar/free-for-dev/commit/c2580bfb26e53a1091449ca585f074997d0c68ac",
+        "date": "2026-11-25T20:00:33Z"
+      }
+    },
+    {
+      "id": "awesome-selfhosted/awesome-selfhosted",
+      "upstream": "awesome-selfhosted/awesome-selfhosted",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "awesome-selfhosted/awesome-selfhosted",
+        "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+        "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-22T15:24:53Z",
+        "language": null,
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "cloud",
+          "free-software",
+          "hosting",
+          "privacy",
+          "self-hosted",
+          "selfhosted"
+        ]
+      },
+      "readme": {
+        "sha": "b8f0212e0ceaa84d80d0b6166675bdab1b367a7d",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "2ba9425992f65e8556cbbd2702bf92e0fbb9aadc",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "6e7abbc2294fde161ce28811c5e2a7db9d498ba0",
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/commit/6e7abbc2294fde161ce28811c5e2a7db9d498ba0",
+        "date": "2026-11-22T15:24:52Z"
+      }
+    },
+    {
+      "id": "rivendale/opensource",
+      "upstream": "rivendale/opensource",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "rivendale/opensource",
+        "html_url": "https://github.com/rivendale/opensource",
+        "description": "Build from open source instead of from scratch: license-checked catalogs of games and engines, and of open-source software beyond games (self-hosting, local AI, MCP, media, documents, learning, privacy and more), with build playbooks and AI tooling guides.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-14T22:19:42Z",
+        "language": "Python",
+        "topics": [
+          "ai-assisted-development",
+          "awesome-list",
+          "build-playbooks",
+          "developer-tools",
+          "game-development",
+          "game-engines",
+          "gamedev",
+          "license-compliance",
+          "local-ai",
+          "mcp",
+          "open-source",
+          "open-source-game",
+          "open-source-games",
+          "self-hosting"
+        ]
+      },
+      "readme": {
+        "sha": "8024df78c8ada7b8e052ab3414598489e5a014ab",
+        "url": "https://github.com/rivendale/opensource/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "852ffc7dafcba4aa453d6c1c7ba28a5fa0cb009a",
+        "url": "https://github.com/rivendale/opensource/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "534b5515f971b70e85c80bba8f1ddaf23607353e",
+        "url": "https://github.com/rivendale/opensource/commit/534b5515f971b70e85c80bba8f1ddaf23607353e",
+        "date": "2026-11-14T22:18:41Z"
+      }
+    },
+    {
+      "id": "phaserjs/phaser",
+      "upstream": "phaserjs/phaser",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "phaserjs/phaser",
+        "html_url": "https://github.com/phaserjs/phaser",
+        "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-08-21T06:56:13Z",
+        "language": "JavaScript",
+        "topics": [
+          "canvas",
+          "discord-activities",
+          "facebook-instant-games",
+          "game-development",
+          "game-frameworks",
+          "gamedev",
+          "html5-game-development",
+          "javascript",
+          "phaser",
+          "phaser-development",
+          "phaserjs",
+          "webgl",
+          "youtube-playables"
+        ]
+      },
+      "readme": {
+        "sha": "15fb582058a775acce50d390dbabef4b2b5e19af",
+        "url": "https://github.com/phaserjs/phaser/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "33aa21b2adf01a08ca6acb55ddaf8fd2dc4b3368",
+        "url": "https://github.com/phaserjs/phaser/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "02d8931b626d9764c133cbb3fbf99966c03c757c",
+        "url": "https://github.com/phaserjs/phaser/commit/02d8931b626d9764c133cbb3fbf99966c03c757c",
+        "date": "2026-08-21T06:04:38Z"
+      }
+    },
+    {
+      "id": "pixijs/pixijs",
+      "upstream": "pixijs/pixijs",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "pixijs/pixijs",
+        "html_url": "https://github.com/pixijs/pixijs",
+        "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+        "default_branch": "dev",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:05:14Z",
+        "language": "TypeScript",
+        "topics": [
+          "canvas",
+          "canvas2d",
+          "data-visualization",
+          "game",
+          "glsl",
+          "javascript",
+          "pixi",
+          "pixijs",
+          "renderer",
+          "rendering",
+          "rendering-2d-graphics",
+          "rendering-engine",
+          "webgl"
+        ]
+      },
+      "readme": {
+        "sha": "6d27872539a6b9530f5dcc43fc8db27ef25bb8a5",
+        "url": "https://github.com/pixijs/pixijs/blob/dev/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "13f706e9d211dabcd69c80951b0f834f9c70f6c6",
+        "url": "https://github.com/pixijs/pixijs/blob/dev/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "16011d73d81678fa8c48f256ad36de7db7f90ce9",
+        "url": "https://github.com/pixijs/pixijs/commit/16011d73d81678fa8c48f256ad36de7db7f90ce9",
+        "date": "2026-11-20T16:32:58Z"
+      }
+    },
+    {
+      "id": "godotengine/godot",
+      "upstream": "godotengine/godot",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "godotengine/godot",
+        "html_url": "https://github.com/godotengine/godot",
+        "description": "Godot Engine \u2013 Multi-platform 2D and 3D game engine",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T14:54:44Z",
+        "language": "C++",
+        "topics": [
+          "game-development",
+          "game-engine",
+          "gamedev",
+          "godot",
+          "godotengine",
+          "multi-platform",
+          "open-source"
+        ]
+      },
+      "readme": {
+        "sha": "aa4bc5f484dbf486a2bd7f1773fdc7ec97f210e1",
+        "url": "https://github.com/godotengine/godot/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+        "url": "https://github.com/godotengine/godot/blob/master/LICENSE.txt",
+        "path": "LICENSE.txt",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "8f2e46bca3c1cca8f3b759a0eaf67e44082b81a4",
+        "url": "https://github.com/godotengine/godot/commit/8f2e46bca3c1cca8f3b759a0eaf67e44082b81a4",
+        "date": "2026-11-25T14:51:20Z"
+      }
+    },
+    {
+      "id": "playcanvas/engine",
+      "upstream": "playcanvas/engine",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "playcanvas/engine",
+        "html_url": "https://github.com/playcanvas/engine",
+        "description": "Open-source web graphics engine built on WebGPU and WebGL2",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T17:00:34Z",
+        "language": "JavaScript",
+        "topics": [
+          "3d-gaussian-splatting",
+          "3dgs",
+          "game-development",
+          "game-engine",
+          "gamedev",
+          "gaussian-splatting",
+          "gltf",
+          "hacktoberfest",
+          "javascript",
+          "nodejs",
+          "playcanvas",
+          "typescript",
+          "virtual-reality",
+          "webgl",
+          "webgl2",
+          "webgpu",
+          "webxr"
+        ]
+      },
+      "readme": {
+        "sha": "2e23aa6bdb4b5bc6821efb16d199e75dc0e29ccc",
+        "url": "https://github.com/playcanvas/engine/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "7f478db6d47a259cd70f74b1e69d8ce407fd0912",
+        "url": "https://github.com/playcanvas/engine/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "06e233b1a29120b208d3bdbae1f181e439bef8f8",
+        "url": "https://github.com/playcanvas/engine/commit/06e233b1a29120b208d3bdbae1f181e439bef8f8",
+        "date": "2026-11-25T15:51:49Z"
+      }
+    },
+    {
+      "id": "babylonjs/babylon.js",
+      "upstream": "BabylonJS/Babylon.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "BabylonJS/Babylon.js",
+        "html_url": "https://github.com/BabylonJS/Babylon.js",
+        "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T10:48:24Z",
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "babylon",
+          "game-development",
+          "game-engine",
+          "game-engine-3d",
+          "typescript",
+          "webaudio",
+          "webgl",
+          "webgl2",
+          "webgpu",
+          "webvr",
+          "webxr"
+        ]
+      },
+      "readme": {
+        "sha": "dae9a1a73cd3250f9b616b1b81af46801eebe65f",
+        "url": "https://github.com/BabylonJS/Babylon.js/blob/master/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": {
+        "sha": "7853ac1b7b32819fb9b2182d65649e3f7d488566",
+        "url": "https://github.com/BabylonJS/Babylon.js/blob/master/license.md",
+        "path": "license.md",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "a39ec0fe92b0cdca30a1cb501581b9d2805b5115",
+        "url": "https://github.com/BabylonJS/Babylon.js/commit/a39ec0fe92b0cdca30a1cb501581b9d2805b5115",
+        "date": "2026-11-25T10:48:22Z"
+      }
+    },
+    {
+      "id": "pmndrs/react-three-fiber",
+      "upstream": "pmndrs/react-three-fiber",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "pmndrs/react-three-fiber",
+        "html_url": "https://github.com/pmndrs/react-three-fiber",
+        "description": "\ud83c\udde8\ud83c\udded A React renderer for Three.js",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-10-21T15:24:39Z",
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "animation",
+          "fiber",
+          "react",
+          "renderer",
+          "threejs"
+        ]
+      },
+      "readme": {
+        "sha": "d14eaf7e8981c0692b438bb24f0ae8df5b2c58cd",
+        "url": "https://github.com/pmndrs/react-three-fiber/blob/master/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": {
+        "sha": "493cfb3c8335c31bea327e0e27a8cb22004111d7",
+        "url": "https://github.com/pmndrs/react-three-fiber/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "d74622ea8ed717f7212d7e19d65ff3e325508389",
+        "url": "https://github.com/pmndrs/react-three-fiber/commit/d74622ea8ed717f7212d7e19d65ff3e325508389",
+        "date": "2026-10-14T20:25:51Z"
+      }
+    },
+    {
+      "id": "dimforge/rapier",
+      "upstream": "dimforge/rapier",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "dimforge/rapier",
+        "html_url": "https://github.com/dimforge/rapier",
+        "description": "2D and 3D physics engines focused on performance.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-01T21:48:29Z",
+        "language": "Rust",
+        "topics": []
+      },
+      "readme": {
+        "sha": "57a45c700893beae8a46dc61ef03600f932201ea",
+        "url": "https://github.com/dimforge/rapier/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "97f4383a35a48ddd50566a879e836491d2fe9b75",
+        "url": "https://github.com/dimforge/rapier/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "url": "https://github.com/dimforge/rapier/commit/475caa3ff4646fd9a796b67d14116256f4962bc7",
+        "date": "2026-10-10T12:08:56Z"
+      }
+    },
+    {
+      "id": "pmndrs/cannon-es",
+      "upstream": "pmndrs/cannon-es",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "pmndrs/cannon-es",
+        "html_url": "https://github.com/pmndrs/cannon-es",
+        "description": "\ud83d\udca3 A lightweight 3D physics engine written in JavaScript.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2024-01-06T04:10:33Z",
+        "language": "TypeScript",
+        "topics": [
+          "cannonjs",
+          "physics"
+        ]
+      },
+      "readme": {
+        "sha": "658c2d610ae72c89c8d8822e7499bdab8187934a",
+        "url": "https://github.com/pmndrs/cannon-es/blob/master/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": {
+        "sha": "f1a0ed0a402538a15a0f417efe4359c68b8e0014",
+        "url": "https://github.com/pmndrs/cannon-es/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "dd971c4a604acdbb211955382e7a80de1f31edfb",
+        "url": "https://github.com/pmndrs/cannon-es/commit/dd971c4a604acdbb211955382e7a80de1f31edfb",
+        "date": "2024-01-06T04:10:13Z"
+      }
+    },
+    {
+      "id": "recastnavigation/recastnavigation",
+      "upstream": "recastnavigation/recastnavigation",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "recastnavigation/recastnavigation",
+        "html_url": "https://github.com/recastnavigation/recastnavigation",
+        "description": "Industry-standard navigation-mesh toolset for games",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-02-27T07:17:13Z",
+        "language": "C++",
+        "topics": [
+          "ai",
+          "crowd-simulation",
+          "game",
+          "game-ai",
+          "game-dev",
+          "game-development",
+          "game-tool",
+          "gamedev",
+          "navigation",
+          "navmesh",
+          "navmesh-generation",
+          "pathfinding",
+          "pathfinding-library"
+        ]
+      },
+      "readme": {
+        "sha": "db009aa985fbc7b9ef7a6d09bb3abc2eb8593662",
+        "url": "https://github.com/recastnavigation/recastnavigation/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "c259ddf6cd36f4745ca71bff1092d3c9d2af900d",
+        "url": "https://github.com/recastnavigation/recastnavigation/blob/main/License.txt",
+        "path": "License.txt",
+        "spdx": "Zlib"
+      },
+      "latest_commit": {
+        "sha": "9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+        "url": "https://github.com/recastnavigation/recastnavigation/commit/9f4ce64458dfae86e1239c525ddc219c4e9e06f1",
+        "date": "2026-02-27T07:16:52Z"
+      }
+    },
+    {
+      "id": "lasseastrup/tinyplanet",
+      "upstream": "lasseastrup/Tinyplanet",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "lasseastrup/Tinyplanet",
+        "html_url": "https://github.com/lasseastrup/Tinyplanet",
+        "description": null,
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-23T21:46:18Z",
+        "language": "TypeScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "6274f0b284cc1490fcb582cf8b32457216522036",
+        "url": "https://github.com/lasseastrup/Tinyplanet/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "9da3516384503f3bbdc1fa6717b07caea76dfe97",
+        "url": "https://github.com/lasseastrup/Tinyplanet/commit/9da3516384503f3bbdc1fa6717b07caea76dfe97",
+        "date": "2026-11-23T21:43:16Z"
+      }
+    },
+    {
+      "id": "troisjs/little-planet",
+      "upstream": "troisjs/little-planet",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "readme": "HTTP 404",
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "troisjs/little-planet",
+        "html_url": "https://github.com/troisjs/little-planet",
+        "description": "\ud83e\ude90 Procedural Low Poly Planet Generator \u2728",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2021-05-13T17:25:12Z",
+        "language": "Vue",
+        "topics": []
+      },
+      "readme": null,
+      "root_license": null,
+      "latest_commit": {
+        "sha": "34f5ff1daf81b29d3aeec01e0eb6809a75a53ec1",
+        "url": "https://github.com/troisjs/little-planet/commit/34f5ff1daf81b29d3aeec01e0eb6809a75a53ec1",
+        "date": "2021-03-19T07:15:12Z"
+      }
+    },
+    {
+      "id": "seblague/spherical-gravity",
+      "upstream": "SebLague/Spherical-Gravity",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "SebLague/Spherical-Gravity",
+        "html_url": "https://github.com/SebLague/Spherical-Gravity",
+        "description": null,
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2022-06-20T09:17:23Z",
+        "language": "C#",
+        "topics": []
+      },
+      "readme": {
+        "sha": "adf592988f0d0490a106bb3b832c9fca6534da99",
+        "url": "https://github.com/SebLague/Spherical-Gravity/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "391dfe02864d15a5e54ba5fb62cc7a24bb64e82f",
+        "url": "https://github.com/SebLague/Spherical-Gravity/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "08d6662f457a02817faa1214fc147c3bbad29bc1",
+        "url": "https://github.com/SebLague/Spherical-Gravity/commit/08d6662f457a02817faa1214fc147c3bbad29bc1",
+        "date": "2016-12-04T06:05:34Z"
+      }
+    },
+    {
+      "id": "barrulus/proceduralterrains",
+      "upstream": "barrulus/proceduralterrains",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "barrulus/proceduralterrains",
+        "html_url": "https://github.com/barrulus/proceduralterrains",
+        "description": "Three.js procedural terrain generator with tile, infinite world, planet mode, volumetric clouds, realistic water and GLB export.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-06-29T21:00:22Z",
+        "language": null,
+        "topics": []
+      },
+      "readme": {
+        "sha": "4dbcd5890ee1cd4b532724aa882b616dc7b19dec",
+        "url": "https://github.com/barrulus/proceduralterrains/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "c266b2b96bc763bb9109953ed3e6376548f0de63",
+        "url": "https://github.com/barrulus/proceduralterrains/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "493a4cd6cb7a7c4fe6af9822fc9fefbd23e9f2ea",
+        "url": "https://github.com/barrulus/proceduralterrains/commit/493a4cd6cb7a7c4fe6af9822fc9fefbd23e9f2ea",
+        "date": "2026-06-29T14:59:40Z"
+      }
+    },
+    {
+      "id": "seblague/procedural-landmass-generation",
+      "upstream": "SebLague/Procedural-Landmass-Generation",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "SebLague/Procedural-Landmass-Generation",
+        "html_url": "https://github.com/SebLague/Procedural-Landmass-Generation",
+        "description": "Procedural Landmass Generation in Unity",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2024-01-12T08:26:42Z",
+        "language": "C#",
+        "topics": []
+      },
+      "readme": {
+        "sha": "9a05d278ce3c4c08a8c021e742244680fbd2ac98",
+        "url": "https://github.com/SebLague/Procedural-Landmass-Generation/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "391dfe02864d15a5e54ba5fb62cc7a24bb64e82f",
+        "url": "https://github.com/SebLague/Procedural-Landmass-Generation/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "e350384ce8b59286b522c9546dcd4a34475e4aec",
+        "url": "https://github.com/SebLague/Procedural-Landmass-Generation/commit/e350384ce8b59286b522c9546dcd4a34475e4aec",
+        "date": "2017-06-08T07:40:38Z"
+      }
+    },
+    {
+      "id": "auburn/fastnoiselite",
+      "upstream": "Auburn/FastNoiseLite",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "Auburn/FastNoiseLite",
+        "html_url": "https://github.com/Auburn/FastNoiseLite",
+        "description": "Fast Portable Noise Library - C# C++ C Java HLSL GLSL JavaScript Rust Go ",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-10-17T21:55:56Z",
+        "language": "Rust",
+        "topics": [
+          "cellular-noise",
+          "cubic-noise",
+          "fractal-algorithms",
+          "hacktoberfest",
+          "noise",
+          "noise-2d",
+          "noise-3d",
+          "noise-algorithms",
+          "noise-generator",
+          "noise-library",
+          "perlin",
+          "perlin-noise",
+          "procedural",
+          "procedural-generation",
+          "shader",
+          "simplex",
+          "simplex-algorithm",
+          "terrain-generation",
+          "voronoi"
+        ]
+      },
+      "readme": {
+        "sha": "36620b4e912f57b96416242e9414e22686fbfc49",
+        "url": "https://github.com/Auburn/FastNoiseLite/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "dd6df2c160a31fff4e781e9589d56bc29dabb5c0",
+        "url": "https://github.com/Auburn/FastNoiseLite/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "785f37a9ad76e283586a379675085f2063ae03f7",
+        "url": "https://github.com/Auburn/FastNoiseLite/commit/785f37a9ad76e283586a379675085f2063ae03f7",
+        "date": "2026-06-21T19:35:59Z"
+      }
+    },
+    {
+      "id": "jwagner/simplex-noise.js",
+      "upstream": "jwagner/simplex-noise.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "jwagner/simplex-noise.js",
+        "html_url": "https://github.com/jwagner/simplex-noise.js",
+        "description": "A fast simplex noise implementation in Javascript / Typescript.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2024-07-26T17:06:06Z",
+        "language": "TypeScript",
+        "topics": [
+          "demo",
+          "gfx",
+          "javascript",
+          "nodejs",
+          "noise-functions",
+          "procedural",
+          "procedural-art",
+          "procedural-generation",
+          "procedural-terrain",
+          "procedural-textures",
+          "simplex",
+          "typescript"
+        ]
+      },
+      "readme": {
+        "sha": "d75116f5a963ada3868bf0c44c32417546c61914",
+        "url": "https://github.com/jwagner/simplex-noise.js/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "1bb2368517c0082d2597851c1e3b2b5ba3751c2a",
+        "url": "https://github.com/jwagner/simplex-noise.js/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "6bfff874f5f0efed6375a9bf27fbd39b3cec6b4e",
+        "url": "https://github.com/jwagner/simplex-noise.js/commit/6bfff874f5f0efed6375a9bf27fbd39b3cec6b4e",
+        "date": "2024-07-26T17:02:32Z"
+      }
+    },
+    {
+      "id": "mourner/simplify-js",
+      "upstream": "mourner/simplify-js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "mourner/simplify-js",
+        "html_url": "https://github.com/mourner/simplify-js",
+        "description": "High-performance JavaScript polyline simplification library",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2022-11-14T20:13:23Z",
+        "language": "JavaScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "808c77a008c82ab07d1a39e70daf349611734ae2",
+        "url": "https://github.com/mourner/simplify-js/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "bda6bcc2dc1f5ac029c03750c72c07b5ba8b4f82",
+        "url": "https://github.com/mourner/simplify-js/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "BSD-2-Clause"
+      },
+      "latest_commit": {
+        "sha": "0777f8ac6f81b15239a4dc80b6d83f956b1b7110",
+        "url": "https://github.com/mourner/simplify-js/commit/0777f8ac6f81b15239a4dc80b6d83f956b1b7110",
+        "date": "2022-11-06T11:38:25Z"
+      }
+    },
+    {
+      "id": "vasturiano/three-globe",
+      "upstream": "vasturiano/three-globe",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "vasturiano/three-globe",
+        "html_url": "https://github.com/vasturiano/three-globe",
+        "description": "WebGL Globe Data Visualization as a ThreeJS reusable 3D object",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-10-14T12:43:23Z",
+        "language": "JavaScript",
+        "topics": [
+          "data-visualization",
+          "globe",
+          "threejs",
+          "webgl"
+        ]
+      },
+      "readme": {
+        "sha": "6111ba10d51532013091905c041d45a7295e6ee5",
+        "url": "https://github.com/vasturiano/three-globe/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "9a4a81d61c416993a6d4db8dcfbeb5d38b0cf577",
+        "url": "https://github.com/vasturiano/three-globe/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "1e1f4400b80179809f761e632e207d9a3cfc298e",
+        "url": "https://github.com/vasturiano/three-globe/commit/1e1f4400b80179809f761e632e207d9a3cfc298e",
+        "date": "2026-10-14T12:43:21Z"
+      }
+    },
+    {
+      "id": "pmndrs/drei",
+      "upstream": "pmndrs/drei",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "pmndrs/drei",
+        "html_url": "https://github.com/pmndrs/drei",
+        "description": "\ud83e\udd49 useful helpers for react-three-fiber",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-17T17:53:59Z",
+        "language": "JavaScript",
+        "topics": [
+          "helpers",
+          "hooks",
+          "react",
+          "react-three-fiber",
+          "threejs"
+        ]
+      },
+      "readme": {
+        "sha": "3c9c2f48995fab5f1dfcecd0c1ac728cf7c54397",
+        "url": "https://github.com/pmndrs/drei/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "55e1bd7f9a4bcd86361e735f17d740ee35757c7b",
+        "url": "https://github.com/pmndrs/drei/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "bf6f4addf47467d3885de272d94ca5127f6ef68f",
+        "url": "https://github.com/pmndrs/drei/commit/bf6f4addf47467d3885de272d94ca5127f6ef68f",
+        "date": "2026-09-30T16:14:27Z"
+      }
+    },
+    {
+      "id": "pmndrs/postprocessing",
+      "upstream": "pmndrs/postprocessing",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "pmndrs/postprocessing",
+        "html_url": "https://github.com/pmndrs/postprocessing",
+        "description": "A post processing library for three.js.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-22T15:27:35Z",
+        "language": "JavaScript",
+        "topics": [
+          "2d-filter-effects",
+          "composer",
+          "effects",
+          "image-effects",
+          "image-processing",
+          "post-processing",
+          "real-time",
+          "three-js",
+          "webgl"
+        ]
+      },
+      "readme": {
+        "sha": "ad632035c753a5d025a5fa6b3d0ecf3d136ebb15",
+        "url": "https://github.com/pmndrs/postprocessing/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "0dbaabc8f47bb16b8fd827d2fb9cc953bd26c54d",
+        "url": "https://github.com/pmndrs/postprocessing/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "Zlib"
+      },
+      "latest_commit": {
+        "sha": "a1f103559d15cf56cbcbb15d4373711b09418f3f",
+        "url": "https://github.com/pmndrs/postprocessing/commit/a1f103559d15cf56cbcbb15d4373711b09418f3f",
+        "date": "2026-11-01T13:53:09Z"
+      }
+    },
+    {
+      "id": "khronosgroup/gltf",
+      "upstream": "KhronosGroup/glTF",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "KhronosGroup/glTF",
+        "html_url": "https://github.com/KhronosGroup/glTF",
+        "description": "glTF \u2013 Runtime 3D Asset Delivery",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:16:29Z",
+        "language": "HTML",
+        "topics": []
+      },
+      "readme": {
+        "sha": "e5941f5579fe3ae3166a975142dacbb5a742222a",
+        "url": "https://github.com/KhronosGroup/glTF/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "6ed5b1020ed6e7e640dee06aa80d42d2584da79b",
+        "url": "https://github.com/KhronosGroup/glTF/blob/main/LICENSE.adoc",
+        "path": "LICENSE.adoc",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "da88a3bbbe168cc728eddf71fa5e1915cc2c0629",
+        "url": "https://github.com/KhronosGroup/glTF/commit/da88a3bbbe168cc728eddf71fa5e1915cc2c0629",
+        "date": "2026-11-23T22:06:05Z"
+      }
+    },
+    {
+      "id": "donmccurdy/gltf-transform",
+      "upstream": "donmccurdy/glTF-Transform",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "donmccurdy/glTF-Transform",
+        "html_url": "https://github.com/donmccurdy/glTF-Transform",
+        "description": "glTF 2.0 SDK for JavaScript and TypeScript, on Web and Node.js.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-10-20T11:41:51Z",
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "compression",
+          "glb",
+          "gltf",
+          "mesh-processing",
+          "optimization",
+          "scene-graph"
+        ]
+      },
+      "readme": {
+        "sha": "0378637b45eca667ccfc9b3c596bfc4bce651fd5",
+        "url": "https://github.com/donmccurdy/glTF-Transform/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "066192ec0b90d3f593a83fcb0a694c2055269087",
+        "url": "https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f",
+        "url": "https://github.com/donmccurdy/glTF-Transform/commit/8e2a94a2616d293c4b503d0fb6a4b42e6ec7c62f",
+        "date": "2026-10-16T16:09:08Z"
+      }
+    },
+    {
+      "id": "maplibre/maplibre-gl-js",
+      "upstream": "maplibre/maplibre-gl-js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "maplibre/maplibre-gl-js",
+        "html_url": "https://github.com/maplibre/maplibre-gl-js",
+        "description": "MapLibre GL JS - Interactive vector tile maps in the browser",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-24T21:30:32Z",
+        "language": "TypeScript",
+        "topics": [
+          "hacktoberfest",
+          "maplibre",
+          "maplibre-gl",
+          "maplibre-gl-js",
+          "typescript",
+          "webgl2"
+        ]
+      },
+      "readme": {
+        "sha": "003feca1715ba46dcfd1ee452934b45410409bd6",
+        "url": "https://github.com/maplibre/maplibre-gl-js/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "1e8acbb54fa7baddc844377507cc5a79353174fb",
+        "url": "https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt",
+        "path": "LICENSE.txt",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "edbe4866e964d3b9346c9e696ea47e54b59b69cb",
+        "url": "https://github.com/maplibre/maplibre-gl-js/commit/edbe4866e964d3b9346c9e696ea47e54b59b69cb",
+        "date": "2026-11-24T21:30:32Z"
+      }
+    },
+    {
+      "id": "visgl/deck.gl",
+      "upstream": "visgl/deck.gl",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "visgl/deck.gl",
+        "html_url": "https://github.com/visgl/deck.gl",
+        "description": "WebGL2 powered visualization framework",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T18:18:11Z",
+        "language": "TypeScript",
+        "topics": [
+          "data-visualization",
+          "geospatial-analysis",
+          "javascript",
+          "maps",
+          "python",
+          "visualization",
+          "webgl"
+        ]
+      },
+      "readme": {
+        "sha": "aa8b0cba915c1d3130a6f50a2ff0dbf45956f0cc",
+        "url": "https://github.com/visgl/deck.gl/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "c4a81a00b36ba5e81056d51db21ec4bae1426f16",
+        "url": "https://github.com/visgl/deck.gl/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "4819dcbe8253ab933c8dddaeb4971f937aa99422",
+        "url": "https://github.com/visgl/deck.gl/commit/4819dcbe8253ab933c8dddaeb4971f937aa99422",
+        "date": "2026-11-25T16:33:53Z"
+      }
+    },
+    {
+      "id": "regl-project/regl",
+      "upstream": "regl-project/regl",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "regl-project/regl",
+        "html_url": "https://github.com/regl-project/regl",
+        "description": "\ud83d\udc51 Functional WebGL",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-10-17T02:38:06Z",
+        "language": "JavaScript",
+        "topics": [
+          "javascript",
+          "regl",
+          "webgl"
+        ]
+      },
+      "readme": {
+        "sha": "d7cb65105f47e6217a63e2642f62b10606df6686",
+        "url": "https://github.com/regl-project/regl/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "675e313e0c0d66ff3e83cb5af6ddb47408c0537e",
+        "url": "https://github.com/regl-project/regl/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "581f8071182a8127d37a0cd1d3b035d7e5fef074",
+        "url": "https://github.com/regl-project/regl/commit/581f8071182a8127d37a0cd1d3b035d7e5fef074",
+        "date": "2026-06-22T00:01:25Z"
+      }
+    },
+    {
+      "id": "motiondivision/motion",
+      "upstream": "motiondivision/motion",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "motiondivision/motion",
+        "html_url": "https://github.com/motiondivision/motion",
+        "description": "A modern animation library for React and JavaScript",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T09:39:49Z",
+        "language": "TypeScript",
+        "topics": [
+          "animation",
+          "animation-js",
+          "motion",
+          "react",
+          "reactanimations",
+          "spring"
+        ]
+      },
+      "readme": {
+        "sha": "2f173be65a53c078c9d4b1c379c81b5e4c897bd0",
+        "url": "https://github.com/motiondivision/motion/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "81110442c72270dd317667cc52181522647401f2",
+        "url": "https://github.com/motiondivision/motion/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "1fa0e141f7b3f0a4eea258d5debc7dfbe5af6ffc",
+        "url": "https://github.com/motiondivision/motion/commit/1fa0e141f7b3f0a4eea258d5debc7dfbe5af6ffc",
+        "date": "2026-11-24T11:52:18Z"
+      }
+    },
+    {
+      "id": "greensock/gsap",
+      "upstream": "greensock/GSAP",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "greensock/GSAP",
+        "html_url": "https://github.com/greensock/GSAP",
+        "description": "GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-04T00:56:41Z",
+        "language": "JavaScript",
+        "topics": [
+          "animation",
+          "gsap",
+          "javascript",
+          "javascript-library",
+          "scroll"
+        ]
+      },
+      "readme": {
+        "sha": "9e79ffa4d9f19b38030f161c96c1a5f8b08acbc5",
+        "url": "https://github.com/greensock/GSAP/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+        "url": "https://github.com/greensock/GSAP/commit/5e6c35ff8eedea12d4f229129def635277d8b0f2",
+        "date": "2026-11-04T00:56:17Z"
+      }
+    },
+    {
+      "id": "juliangarnier/anime",
+      "upstream": "juliangarnier/anime",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "juliangarnier/anime",
+        "html_url": "https://github.com/juliangarnier/anime",
+        "description": "JavaScript animation engine",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-02T22:25:55Z",
+        "language": "JavaScript",
+        "topics": [
+          "animation",
+          "anime",
+          "canvas",
+          "css",
+          "javascript",
+          "javascript-library",
+          "svg"
+        ]
+      },
+      "readme": {
+        "sha": "14403f081e2ba79daaaa68b09fc4bcf04e0ee5f0",
+        "url": "https://github.com/juliangarnier/anime/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "f999fa58ebdda6d8d0f3ae581ebdfe821f09603a",
+        "url": "https://github.com/juliangarnier/anime/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "01b81be1df6843ccfe0a71c0699a746bf740dd77",
+        "url": "https://github.com/juliangarnier/anime/commit/01b81be1df6843ccfe0a71c0699a746bf740dd77",
+        "date": "2026-08-09T16:40:07Z"
+      }
+    },
+    {
+      "id": "airbnb/lottie-web",
+      "upstream": "airbnb/lottie-web",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "airbnb/lottie-web",
+        "html_url": "https://github.com/airbnb/lottie-web",
+        "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2025-09-01T09:01:31Z",
+        "language": "JavaScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "98de95b9459860384d8c42c129df278d94883ac4",
+        "url": "https://github.com/airbnb/lottie-web/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "9c1cd7cb84357f4aa3d57ff961cd37d993055ef5",
+        "url": "https://github.com/airbnb/lottie-web/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+        "url": "https://github.com/airbnb/lottie-web/commit/bede03d25d232826e0c9dca1733d542d8a7754fb",
+        "date": "2024-11-19T12:25:21Z"
+      }
+    },
+    {
+      "id": "rive-app/rive-wasm",
+      "upstream": "rive-app/rive-wasm",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "rive-app/rive-wasm",
+        "html_url": "https://github.com/rive-app/rive-wasm",
+        "description": "Web runtime (JS/WASM) for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T18:22:58Z",
+        "language": "TypeScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "edc82e3fd4b0c13725f54db0b047c2ca807d3f78",
+        "url": "https://github.com/rive-app/rive-wasm/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "92a1c4bf6fe93178fba99689f4002fd37909c940",
+        "url": "https://github.com/rive-app/rive-wasm/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "e6a70ae8334fd4d1e4620a21669a1e81820c86ec",
+        "url": "https://github.com/rive-app/rive-wasm/commit/e6a70ae8334fd4d1e4620a21669a1e81820c86ec",
+        "date": "2026-11-25T18:22:55Z"
+      }
+    },
+    {
+      "id": "theatre-js/theatre",
+      "upstream": "theatre-js/theatre",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "theatre-js/theatre",
+        "html_url": "https://github.com/theatre-js/theatre",
+        "description": "Motion design editor for the web",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2024-08-14T13:20:18Z",
+        "language": "TypeScript",
+        "topics": [
+          "animation",
+          "devtools",
+          "generative-art",
+          "motion-design",
+          "r3f",
+          "threejs"
+        ]
+      },
+      "readme": {
+        "sha": "6a0cf34cf98e39f2708a99d7d96edfd6b8f7dca4",
+        "url": "https://github.com/theatre-js/theatre/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "5cdf25efd64842fdfde11ad49db04cd4a3efbd63",
+        "url": "https://github.com/theatre-js/theatre/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "6ea82b938ea49609489f6377ded693ccc6ee8f5b",
+        "url": "https://github.com/theatre-js/theatre/commit/6ea82b938ea49609489f6377ded693ccc6ee8f5b",
+        "date": "2024-04-11T09:35:04Z"
+      }
+    },
+    {
+      "id": "tsparticles/tsparticles",
+      "upstream": "tsparticles/tsparticles",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "tsparticles/tsparticles",
+        "html_url": "https://github.com/tsparticles/tsparticles",
+        "description": "tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T16:05:22Z",
+        "language": "TypeScript",
+        "topics": [
+          "2d",
+          "angular",
+          "animations",
+          "bg",
+          "canvas",
+          "confetti",
+          "fireworks",
+          "hacktoberfest",
+          "html",
+          "javascript",
+          "js",
+          "npm",
+          "particles",
+          "react",
+          "svelte",
+          "ts",
+          "tsparticles",
+          "typescript",
+          "vue",
+          "web"
+        ]
+      },
+      "readme": {
+        "sha": "01e26e603c0a58f8c3733d0d471de43054e594f4",
+        "url": "https://github.com/tsparticles/tsparticles/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "bdc05f528fa76c20578b5d4e98637a3ffafe0804",
+        "url": "https://github.com/tsparticles/tsparticles/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "814efd3b661df2e0594168430926331ff753a0e6",
+        "url": "https://github.com/tsparticles/tsparticles/commit/814efd3b661df2e0594168430926331ff753a0e6",
+        "date": "2026-11-18T08:28:09Z"
+      }
+    },
+    {
+      "id": "tonejs/tone.js",
+      "upstream": "Tonejs/Tone.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "Tonejs/Tone.js",
+        "html_url": "https://github.com/Tonejs/Tone.js",
+        "description": "A Web Audio framework for making interactive music in the browser.",
+        "default_branch": "dev",
+        "archived": false,
+        "pushed_at": "2026-11-20T14:27:53Z",
+        "language": "TypeScript",
+        "topics": [
+          "javascript",
+          "music",
+          "samples",
+          "scheduling",
+          "synthesis",
+          "tone",
+          "web-audio"
+        ]
+      },
+      "readme": {
+        "sha": "87f1ee5c596323dff1f5957321b2b50941a75643",
+        "url": "https://github.com/Tonejs/Tone.js/blob/dev/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "9368a0276030d8dc22200bdc3071ffa77ae0c393",
+        "url": "https://github.com/Tonejs/Tone.js/blob/dev/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "b48d2990b92e8c1068ea912a43dd5fd3ac6f64c3",
+        "url": "https://github.com/Tonejs/Tone.js/commit/b48d2990b92e8c1068ea912a43dd5fd3ac6f64c3",
+        "date": "2026-11-20T14:27:52Z"
+      }
+    },
+    {
+      "id": "wavesurfer-js/wavesurfer.js",
+      "upstream": "wavesurfer-js/wavesurfer.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "katspaugh/wavesurfer.js",
+        "html_url": "https://github.com/katspaugh/wavesurfer.js",
+        "description": "Audio waveform player",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-24T13:07:45Z",
+        "language": "TypeScript",
+        "topics": [
+          "audio",
+          "javascript",
+          "music",
+          "typescript",
+          "waveform",
+          "web-audio"
+        ]
+      },
+      "readme": {
+        "sha": "8dc9a6c5e0970b3d7871c36382e6936633600259",
+        "url": "https://github.com/katspaugh/wavesurfer.js/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "88998ae68f38edb56942bc14533861b511b4e305",
+        "url": "https://github.com/katspaugh/wavesurfer.js/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "BSD-3-Clause"
+      },
+      "latest_commit": {
+        "sha": "252798567ca23a4f0bdcc919e7a21a189b0b50d5",
+        "url": "https://github.com/katspaugh/wavesurfer.js/commit/252798567ca23a4f0bdcc919e7a21a189b0b50d5",
+        "date": "2026-11-24T13:04:52Z"
+      }
+    },
+    {
+      "id": "googlechromelabs/web-audio-samples",
+      "upstream": "GoogleChromeLabs/web-audio-samples",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "GoogleChromeLabs/web-audio-samples",
+        "html_url": "https://github.com/GoogleChromeLabs/web-audio-samples",
+        "description": "Web Audio API samples by Chrome Web Audio Team",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-10-22T02:04:36Z",
+        "language": "JavaScript",
+        "topics": [
+          "audio",
+          "audioworklet",
+          "chrome",
+          "webaudioapi",
+          "webmidiapi"
+        ]
+      },
+      "readme": {
+        "sha": "7e38890bd1e896b31cd396b8fa3a1f282f2feac0",
+        "url": "https://github.com/GoogleChromeLabs/web-audio-samples/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "7e0217f52dda23c084bb1840f74aa0d15f4b7d20",
+        "url": "https://github.com/GoogleChromeLabs/web-audio-samples/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "e7c0e7276a526b5394a836716ce25aa8cd26ebdb",
+        "url": "https://github.com/GoogleChromeLabs/web-audio-samples/commit/e7c0e7276a526b5394a836716ce25aa8cd26ebdb",
+        "date": "2026-09-19T02:28:43Z"
+      }
+    },
+    {
+      "id": "spotify/pedalboard",
+      "upstream": "spotify/pedalboard",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "spotify/pedalboard",
+        "html_url": "https://github.com/spotify/pedalboard",
+        "description": "\ud83c\udf9b \ud83d\udd0a A Python library for audio.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-09T21:26:33Z",
+        "language": "C++",
+        "topics": [
+          "audio",
+          "audio-processing",
+          "audio-production",
+          "audio-research",
+          "audio-unit",
+          "augmentation",
+          "juce",
+          "machine-learning",
+          "pybind11",
+          "python",
+          "vst3",
+          "vst3-host"
+        ]
+      },
+      "readme": {
+        "sha": "60dc17366206163b2904f0aa0448891be3d49f29",
+        "url": "https://github.com/spotify/pedalboard/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "url": "https://github.com/spotify/pedalboard/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "GPL-3.0"
+      },
+      "latest_commit": {
+        "sha": "ef2aa99cfd1f3e8fa7b253756036fdbcf229eec6",
+        "url": "https://github.com/spotify/pedalboard/commit/ef2aa99cfd1f3e8fa7b253756036fdbcf229eec6",
+        "date": "2026-11-09T21:19:51Z"
+      }
+    },
+    {
+      "id": "aloistr/swisseph",
+      "upstream": "aloistr/swisseph",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "aloistr/swisseph",
+        "html_url": "https://github.com/aloistr/swisseph",
+        "description": "Swiss Ephemeris source code, official release by Astrodienst. For reporting issues or problems, please use the public mailing list https://groups.io/g/swisseph",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T15:32:10Z",
+        "language": "C",
+        "topics": []
+      },
+      "readme": {
+        "sha": "0bb2fe04334ce48fb24a536932d57eae3474c77e",
+        "url": "https://github.com/aloistr/swisseph/blob/master/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": {
+        "sha": "b6f68752cdb15969a8d5e769b0c2ebe4de7c63b9",
+        "url": "https://github.com/aloistr/swisseph/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "27c94dee8b3b937d36c3f5eda8d09bcf135fe845",
+        "url": "https://github.com/aloistr/swisseph/commit/27c94dee8b3b937d36c3f5eda8d09bcf135fe845",
+        "date": "2026-11-25T15:30:02Z"
+      }
+    },
+    {
+      "id": "flatangle/flatlib",
+      "upstream": "flatangle/flatlib",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "flatangle/flatlib",
+        "html_url": "https://github.com/flatangle/flatlib",
+        "description": " Python library for Traditional Astrology",
+        "default_branch": "master",
+        "archived": true,
+        "pushed_at": "2026-10-09T08:29:18Z",
+        "language": "Python",
+        "topics": []
+      },
+      "readme": {
+        "sha": "0ef46dcc72b9b3502024c8f7ad19dac8bd07e814",
+        "url": "https://github.com/flatangle/flatlib/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "8e4b9a17005f0d3e3cd73bcc01db5b97d5e35f59",
+        "url": "https://github.com/flatangle/flatlib/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "d983057def1271f4f20a7e20b73611182460734c",
+        "url": "https://github.com/flatangle/flatlib/commit/d983057def1271f4f20a7e20b73611182460734c",
+        "date": "2026-10-09T08:29:17Z"
+      }
+    },
+    {
+      "id": "g-battaglia/kerykeion",
+      "upstream": "g-battaglia/kerykeion",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "g-battaglia/kerykeion",
+        "html_url": "https://github.com/g-battaglia/kerykeion",
+        "description": "Data-Driven Astrology  \ud83d\udcab  Kerykeion is a Python library for astrology. It generates SVG charts and extracts detailed structured data for birth charts, synastry, transits, composite charts, and more.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-18T16:24:03Z",
+        "language": "Python",
+        "topics": [
+          "astrologer",
+          "astrology",
+          "astrology-calculator",
+          "astronomical-algorithms",
+          "birthchart",
+          "charts",
+          "composite-chart",
+          "data-driven",
+          "data-science",
+          "ephemeris",
+          "planets",
+          "python",
+          "svg",
+          "synastry",
+          "tranist-chart",
+          "transits",
+          "zodiac-algorithm",
+          "zodiac-sign",
+          "zodiacsign-calculator"
+        ]
+      },
+      "readme": {
+        "sha": "206f361c55d39f80a76ab394364df490ddc5193a",
+        "url": "https://github.com/g-battaglia/kerykeion/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "19bae35887757f088b6c6bbad90a7dbc8791f641",
+        "url": "https://github.com/g-battaglia/kerykeion/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "AGPL-3.0"
+      },
+      "latest_commit": {
+        "sha": "b8e10c63c58e446d0c00ca43d80086859129d0db",
+        "url": "https://github.com/g-battaglia/kerykeion/commit/b8e10c63c58e446d0c00ca43d80086859129d0db",
+        "date": "2026-11-12T12:23:43Z"
+      }
+    },
+    {
+      "id": "skyfielders/python-skyfield",
+      "upstream": "skyfielders/python-skyfield",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "skyfielders/python-skyfield",
+        "html_url": "https://github.com/skyfielders/python-skyfield",
+        "description": "Elegant astronomy for Python",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-09-29T01:14:06Z",
+        "language": "Python",
+        "topics": []
+      },
+      "readme": {
+        "sha": "f37145d471ec8918d42552a9d5f516b6ad25bae9",
+        "url": "https://github.com/skyfielders/python-skyfield/blob/master/README.rst",
+        "path": "README.rst"
+      },
+      "root_license": {
+        "sha": "84da7a9d984f79d564664c0d1ff9cea9746d58f8",
+        "url": "https://github.com/skyfielders/python-skyfield/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "31a6ed7584cd09b6e48e07546a4b5921e1cd5bb4",
+        "url": "https://github.com/skyfielders/python-skyfield/commit/31a6ed7584cd09b6e48e07546a4b5921e1cd5bb4",
+        "date": "2026-09-29T01:14:06Z"
+      }
+    },
+    {
+      "id": "astropy/astropy",
+      "upstream": "astropy/astropy",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "astropy/astropy",
+        "html_url": "https://github.com/astropy/astropy",
+        "description": "Astronomy and astrophysics core library",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T14:53:09Z",
+        "language": "Python",
+        "topics": [
+          "astronomy",
+          "astrophysics",
+          "astropy",
+          "python",
+          "science"
+        ]
+      },
+      "readme": {
+        "sha": "48f27ec0d4640dbd96ab0a5334361cc3879971b6",
+        "url": "https://github.com/astropy/astropy/blob/main/README.rst",
+        "path": "README.rst"
+      },
+      "root_license": {
+        "sha": "5945355a71905c7f88387398591d1df67162e7a3",
+        "url": "https://github.com/astropy/astropy/blob/main/LICENSE.rst",
+        "path": "LICENSE.rst",
+        "spdx": "BSD-3-Clause"
+      },
+      "latest_commit": {
+        "sha": "82df8b2486bdc2aa4b189674031fdfe9785d6e82",
+        "url": "https://github.com/astropy/astropy/commit/82df8b2486bdc2aa4b189674031fdfe9785d6e82",
+        "date": "2026-11-25T14:53:08Z"
+      }
+    },
+    {
+      "id": "commenthol/astronomia",
+      "upstream": "commenthol/astronomia",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "commenthol/astronomia",
+        "html_url": "https://github.com/commenthol/astronomia",
+        "description": "An astronomical library",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-08T16:54:23Z",
+        "language": "JavaScript",
+        "topics": [
+          "astronomy",
+          "meeus"
+        ]
+      },
+      "readme": {
+        "sha": "352223e83c76d5f44940bf3b48ddd27e8210fd28",
+        "url": "https://github.com/commenthol/astronomia/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "2466722a72cd6f7e643f964f7c3c940a15ddd501",
+        "url": "https://github.com/commenthol/astronomia/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "0c811f5825b72eec9bad784e70baf97ff19db864",
+        "url": "https://github.com/commenthol/astronomia/commit/0c811f5825b72eec9bad784e70baf97ff19db864",
+        "date": "2026-11-08T16:54:12Z"
+      }
+    },
+    {
+      "id": "stellarium/stellarium",
+      "upstream": "Stellarium/stellarium",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "Stellarium/stellarium",
+        "html_url": "https://github.com/Stellarium/stellarium",
+        "description": "Stellarium is a free GPL software which renders realistic skies in real time with OpenGL. It is available for Linux/Unix, Windows, macOS and Haiku. With Stellarium, you really see what you can see with your eyes, binoculars or a small telescope.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:33:24Z",
+        "language": "C++",
+        "topics": [
+          "astronomy",
+          "c",
+          "c-plus-plus",
+          "planetarium",
+          "qt5",
+          "qt6",
+          "science",
+          "sky",
+          "stars",
+          "stellarium",
+          "universe"
+        ]
+      },
+      "readme": {
+        "sha": "c5bb63521dff287c2ca5f8506785a9b7409f5912",
+        "url": "https://github.com/Stellarium/stellarium/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "b35f35c99338ef974fc40dd4c11320d54be65289",
+        "url": "https://github.com/Stellarium/stellarium/blob/master/COPYING",
+        "path": "COPYING",
+        "spdx": "GPL-2.0"
+      },
+      "latest_commit": {
+        "sha": "e4c35747888db8d86f3c2de9a68073bfb2fd91a6",
+        "url": "https://github.com/Stellarium/stellarium/commit/e4c35747888db8d86f3c2de9a68073bfb2fd91a6",
+        "date": "2026-11-25T19:33:05Z"
+      }
+    },
+    {
+      "id": "shadcn-ui/ui",
+      "upstream": "shadcn-ui/ui",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "shadcn-ui/ui",
+        "html_url": "https://github.com/shadcn-ui/ui",
+        "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:07:40Z",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "base-ui",
+          "components",
+          "gen-ui",
+          "generative-ai",
+          "generative-ui",
+          "laravel",
+          "nextjs",
+          "radix-ui",
+          "react",
+          "react-aria",
+          "react-aria-components",
+          "shadcn",
+          "tailwindcss",
+          "tanstack",
+          "ui",
+          "vite"
+        ]
+      },
+      "readme": {
+        "sha": "35657b37e0ef00aa7b477896d51a8fd0d5af8f49",
+        "url": "https://github.com/shadcn-ui/ui/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "fad4d887a681dd49233e5ed01ee2c7a1513089a0",
+        "url": "https://github.com/shadcn-ui/ui/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "url": "https://github.com/shadcn-ui/ui/commit/0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+        "date": "2026-11-25T18:54:23Z"
+      }
+    },
+    {
+      "id": "radix-ui/primitives",
+      "upstream": "radix-ui/primitives",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "radix-ui/primitives",
+        "html_url": "https://github.com/radix-ui/primitives",
+        "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-10-14T21:52:47Z",
+        "language": "TypeScript",
+        "topics": [
+          "accessibility",
+          "colors",
+          "component-library",
+          "design-systems",
+          "radix-ui",
+          "react",
+          "ui",
+          "ui-components",
+          "ui-kit"
+        ]
+      },
+      "readme": {
+        "sha": "1c9ac6cbfea839808d9bd0390389b09ffafb82d2",
+        "url": "https://github.com/radix-ui/primitives/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "a18858fb7b014098cba85703e66609be66a26ef5",
+        "url": "https://github.com/radix-ui/primitives/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+        "url": "https://github.com/radix-ui/primitives/commit/eb3a2b7091293e27df8f9ba906632d8daa3d81a3",
+        "date": "2026-10-14T19:06:36Z"
+      }
+    },
+    {
+      "id": "tailwindlabs/headlessui",
+      "upstream": "tailwindlabs/headlessui",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "tailwindlabs/headlessui",
+        "html_url": "https://github.com/tailwindlabs/headlessui",
+        "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-04-13T16:12:31Z",
+        "language": "TypeScript",
+        "topics": [
+          "a11y",
+          "accessibility",
+          "components",
+          "headless-ui",
+          "headlessui",
+          "react",
+          "tailwindcss",
+          "vue"
+        ]
+      },
+      "readme": {
+        "sha": "4d8575d7370dd619d6ad6008a67eb9f07baa9290",
+        "url": "https://github.com/tailwindlabs/headlessui/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "634e7f20855319d08ba17e062386c3394708142c",
+        "url": "https://github.com/tailwindlabs/headlessui/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+        "url": "https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba",
+        "date": "2026-04-13T16:12:23Z"
+      }
+    },
+    {
+      "id": "floating-ui/floating-ui",
+      "upstream": "floating-ui/floating-ui",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "floating-ui/floating-ui",
+        "html_url": "https://github.com/floating-ui/floating-ui",
+        "description": "A JavaScript library to position floating elements and create interactions for them.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-12T08:46:37Z",
+        "language": "TypeScript",
+        "topics": [
+          "dropdown",
+          "hacktoberfest",
+          "popover",
+          "popovers",
+          "position",
+          "positioning",
+          "positioning-engine",
+          "tooltip",
+          "tooltip-position"
+        ]
+      },
+      "readme": {
+        "sha": "a8ba3eaf8fb34a2293d5ded58d8d2d968c1ac6b8",
+        "url": "https://github.com/floating-ui/floating-ui/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "5665118418c729036a5252c88ba99d3d33cf22d6",
+        "url": "https://github.com/floating-ui/floating-ui/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+        "url": "https://github.com/floating-ui/floating-ui/commit/c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+        "date": "2026-11-12T08:46:35Z"
+      }
+    },
+    {
+      "id": "ariakit/ariakit",
+      "upstream": "ariakit/ariakit",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "ariakit/ariakit",
+        "html_url": "https://github.com/ariakit/ariakit",
+        "description": "Toolkit with accessible components, styles, and examples for your next web app",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:08:52Z",
+        "language": "TypeScript",
+        "topics": [
+          "a11y",
+          "accessibility",
+          "accessible",
+          "aria",
+          "ariakit",
+          "components",
+          "css",
+          "react",
+          "reactjs",
+          "tailwindcss",
+          "wai-aria"
+        ]
+      },
+      "readme": {
+        "sha": "27df6a82ae1f0d3ff28ca544e4a0336435f71520",
+        "url": "https://github.com/ariakit/ariakit/blob/main/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "4c2ac41b81b0baaee4c9f495207641982f7ed891",
+        "url": "https://github.com/ariakit/ariakit/commit/4c2ac41b81b0baaee4c9f495207641982f7ed891",
+        "date": "2026-11-25T19:07:52Z"
+      }
+    },
+    {
+      "id": "dequelabs/axe-core",
+      "upstream": "dequelabs/axe-core",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "dequelabs/axe-core",
+        "html_url": "https://github.com/dequelabs/axe-core",
+        "description": "Accessibility engine for automated Web UI testing",
+        "default_branch": "develop",
+        "archived": false,
+        "pushed_at": "2026-11-25T12:34:16Z",
+        "language": "HTML",
+        "topics": [
+          "a11y",
+          "accessibility",
+          "axe"
+        ]
+      },
+      "readme": {
+        "sha": "7c78430cf23b4ee355891150dadab4ff4b7e4279",
+        "url": "https://github.com/dequelabs/axe-core/blob/develop/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "be2cc4dfb609fb6c38f6365ec345bded3350dd63",
+        "url": "https://github.com/dequelabs/axe-core/blob/develop/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MPL-2.0"
+      },
+      "latest_commit": {
+        "sha": "32d9bd503128d4b52d818ca89140c1debe5d70d5",
+        "url": "https://github.com/dequelabs/axe-core/commit/32d9bd503128d4b52d818ca89140c1debe5d70d5",
+        "date": "2026-11-23T18:13:33Z"
+      }
+    },
+    {
+      "id": "adobe/react-spectrum",
+      "upstream": "adobe/react-spectrum",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "adobe/react-spectrum",
+        "html_url": "https://github.com/adobe/react-spectrum",
+        "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:27:24Z",
+        "language": "TypeScript",
+        "topics": [
+          "accessibility",
+          "design-systems",
+          "react",
+          "react-components",
+          "ui-components",
+          "wai-aria"
+        ]
+      },
+      "readme": {
+        "sha": "3e165434ad64dd3444f69ad8690151eb2ba0f151",
+        "url": "https://github.com/adobe/react-spectrum/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "e3af6041dce3ff35457db0cfded595ec7421300e",
+        "url": "https://github.com/adobe/react-spectrum/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "aadf9e27c03df966bc8caa4ae1d8f06d894b2aa2",
+        "url": "https://github.com/adobe/react-spectrum/commit/aadf9e27c03df966bc8caa4ae1d8f06d894b2aa2",
+        "date": "2026-11-25T19:19:39Z"
+      }
+    },
+    {
+      "id": "lucide-icons/lucide",
+      "upstream": "lucide-icons/lucide",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "lucide-icons/lucide",
+        "html_url": "https://github.com/lucide-icons/lucide",
+        "description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects. ",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:08:38Z",
+        "language": "TypeScript",
+        "topics": [
+          "feather-icons",
+          "figma",
+          "icons",
+          "react",
+          "svg",
+          "svg-icons",
+          "svgs",
+          "ui-components",
+          "ui-design",
+          "vue"
+        ]
+      },
+      "readme": {
+        "sha": "b0da062d6b53cc56dc13bcfdcffbb6ccad39986b",
+        "url": "https://github.com/lucide-icons/lucide/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "718bb3f0e44153809972abed31839375804bf652",
+        "url": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "9fcde889d8ed0c6f739cff76e086c27e072e83ec",
+        "url": "https://github.com/lucide-icons/lucide/commit/9fcde889d8ed0c6f739cff76e086c27e072e83ec",
+        "date": "2026-11-25T20:08:34Z"
+      }
+    },
+    {
+      "id": "saadeghi/daisyui",
+      "upstream": "saadeghi/daisyui",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "saadeghi/daisyui",
+        "html_url": "https://github.com/saadeghi/daisyui",
+        "description": "\ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \u2003The most popular, free and open-source Tailwind CSS component library",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-20T22:07:35Z",
+        "language": "JavaScript",
+        "topics": [
+          "component",
+          "component-library",
+          "components",
+          "css",
+          "css-components",
+          "css-framework",
+          "daisyui",
+          "design-system",
+          "design-systems",
+          "front-end",
+          "postcss",
+          "svelte",
+          "tailwind",
+          "tailwind-css",
+          "tailwindcss",
+          "ui-design",
+          "ui-framework",
+          "ui-kit",
+          "ui-library",
+          "ui-pattern"
+        ]
+      },
+      "readme": {
+        "sha": "cad466e72e9b47ab39d75f34ac0c130a4d44fdc4",
+        "url": "https://github.com/saadeghi/daisyui/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "232b9a3f6fe8ccf533576c7e39b2ab31ce699c67",
+        "url": "https://github.com/saadeghi/daisyui/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "43bc54e9ea25a0f26d85392c169dae6b9839d6e5",
+        "url": "https://github.com/saadeghi/daisyui/commit/43bc54e9ea25a0f26d85392c169dae6b9839d6e5",
+        "date": "2026-11-20T22:06:34Z"
+      }
+    },
+    {
+      "id": "sveltejs/svelte",
+      "upstream": "sveltejs/svelte",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "sveltejs/svelte",
+        "html_url": "https://github.com/sveltejs/svelte",
+        "description": "web development for the rest of us",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T18:43:44Z",
+        "language": "JavaScript",
+        "topics": [
+          "compiler",
+          "template",
+          "ui"
+        ]
+      },
+      "readme": {
+        "sha": "7ea71647521ae850fd0933665f94760806ac5b29",
+        "url": "https://github.com/sveltejs/svelte/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "e700d39c85a352939f6dc4a15d1cd2fa3430463d",
+        "url": "https://github.com/sveltejs/svelte/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "9cb9328de02cc66b823b874fa6144470dd58b745",
+        "url": "https://github.com/sveltejs/svelte/commit/9cb9328de02cc66b823b874fa6144470dd58b745",
+        "date": "2026-11-25T17:14:23Z"
+      }
+    },
+    {
+      "id": "facebook/react",
+      "upstream": "facebook/react",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "react/react",
+        "html_url": "https://github.com/react/react",
+        "description": "The library for web and native user interfaces.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T18:00:16Z",
+        "language": "JavaScript",
+        "topics": [
+          "declarative",
+          "frontend",
+          "javascript",
+          "library",
+          "react",
+          "ui"
+        ]
+      },
+      "readme": {
+        "sha": "6dd74794143a0ebfb6c6f094d3f2632d87ad628a",
+        "url": "https://github.com/react/react/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "b93be90515ccd0b9daedaa589e42bf5929693f1f",
+        "url": "https://github.com/react/react/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "edae846a9a17442c00429f2b15375afbfa0376c9",
+        "url": "https://github.com/react/react/commit/edae846a9a17442c00429f2b15375afbfa0376c9",
+        "date": "2026-11-25T17:49:58Z"
+      }
+    },
+    {
+      "id": "vuejs/core",
+      "upstream": "vuejs/core",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "vuejs/core",
+        "html_url": "https://github.com/vuejs/core",
+        "description": "\ud83d\udd96 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T16:21:10Z",
+        "language": "TypeScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "7fa7ccea105f40c3823e3c89de0a07f8fb15ef73",
+        "url": "https://github.com/vuejs/core/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "8fd17290c81906dc34d5a12c41609fcb9f810e62",
+        "url": "https://github.com/vuejs/core/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "50aaa3c75d4caed0a73b85e870ed907a76f9ec44",
+        "url": "https://github.com/vuejs/core/commit/50aaa3c75d4caed0a73b85e870ed907a76f9ec44",
+        "date": "2026-11-25T06:55:40Z"
+      }
+    },
+    {
+      "id": "ionic-team/capacitor",
+      "upstream": "ionic-team/capacitor",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "ionic-team/capacitor",
+        "html_url": "https://github.com/ionic-team/capacitor",
+        "description": "Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web \u26a1\ufe0f",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:13:48Z",
+        "language": "TypeScript",
+        "topics": [
+          "android",
+          "capacitor",
+          "cordova",
+          "cross-platform",
+          "css",
+          "html",
+          "ionic",
+          "ios",
+          "java",
+          "javascript",
+          "pwa",
+          "swift"
+        ]
+      },
+      "readme": {
+        "sha": "402988ea4388cfcca962f5d18a50dd48003820f9",
+        "url": "https://github.com/ionic-team/capacitor/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "c3e903bdded1959466a54a74dd3e9361481f8144",
+        "url": "https://github.com/ionic-team/capacitor/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "a926634471df6f44c015ac6e6d2ac16365346ce5",
+        "url": "https://github.com/ionic-team/capacitor/commit/a926634471df6f44c015ac6e6d2ac16365346ce5",
+        "date": "2026-11-25T20:13:44Z"
+      }
+    },
+    {
+      "id": "vite-pwa/vite-plugin-pwa",
+      "upstream": "vite-pwa/vite-plugin-pwa",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "vite-pwa/vite-plugin-pwa",
+        "html_url": "https://github.com/vite-pwa/vite-plugin-pwa",
+        "description": "Zero-config PWA for Vite",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-10-09T20:56:22Z",
+        "language": "TypeScript",
+        "topics": [
+          "preact",
+          "pwa",
+          "react",
+          "solidjs",
+          "svelte",
+          "vite",
+          "vite-plugin",
+          "vue",
+          "workbox"
+        ]
+      },
+      "readme": {
+        "sha": "396a3b8c0ecf79a3366fd18a8eef39d26f0cc90b",
+        "url": "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "97b7cc87199ed2947e15ad3268d211dc3f245bd1",
+        "url": "https://github.com/vite-pwa/vite-plugin-pwa/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "355cf3dd283ca50da3ac4759501e9c3312a3da91",
+        "url": "https://github.com/vite-pwa/vite-plugin-pwa/commit/355cf3dd283ca50da3ac4759501e9c3312a3da91",
+        "date": "2026-10-09T20:56:18Z"
+      }
+    },
+    {
+      "id": "googlechrome/workbox",
+      "upstream": "GoogleChrome/workbox",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "GoogleChrome/workbox",
+        "html_url": "https://github.com/GoogleChrome/workbox",
+        "description": "\ud83d\udce6 Workbox: JavaScript libraries for Progressive Web Apps",
+        "default_branch": "v7",
+        "archived": false,
+        "pushed_at": "2026-11-15T11:04:23Z",
+        "language": "JavaScript",
+        "topics": [
+          "offline-first",
+          "progressive-web-app",
+          "service-worker",
+          "service-workers",
+          "sw-precache",
+          "sw-toolbox"
+        ]
+      },
+      "readme": {
+        "sha": "367126fc43bb7e3910f60d8f019c91f4d37bfc5b",
+        "url": "https://github.com/GoogleChrome/workbox/blob/v7/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "845b545fd0f5031a944cda8cf9018eb066500040",
+        "url": "https://github.com/GoogleChrome/workbox/blob/v7/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "4ea3138a120fd2c87389b54130e25f47e0fd7089",
+        "url": "https://github.com/GoogleChrome/workbox/commit/4ea3138a120fd2c87389b54130e25f47e0fd7089",
+        "date": "2026-09-02T14:12:28Z"
+      }
+    },
+    {
+      "id": "expo/expo",
+      "upstream": "expo/expo",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "expo/expo",
+        "html_url": "https://github.com/expo/expo",
+        "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:06:55Z",
+        "language": "TypeScript",
+        "topics": [
+          "android",
+          "app-framework",
+          "expo",
+          "framework",
+          "frontend",
+          "ios",
+          "javascript",
+          "mobile",
+          "native",
+          "native-apps",
+          "react",
+          "react-native",
+          "typescript",
+          "universal",
+          "web",
+          "web-framework"
+        ]
+      },
+      "readme": {
+        "sha": "fe33b0961a1cf87bc3c2ad15bae375d251153db6",
+        "url": "https://github.com/expo/expo/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "30b20e3b5f0f470947ba9480d90587ba07c137b4",
+        "url": "https://github.com/expo/expo/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "9745a8385824eaa47b04d655b38a69d1182beea0",
+        "url": "https://github.com/expo/expo/commit/9745a8385824eaa47b04d655b38a69d1182beea0",
+        "date": "2026-11-25T19:40:24Z"
+      }
+    },
+    {
+      "id": "tauri-apps/tauri",
+      "upstream": "tauri-apps/tauri",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "tauri-apps/tauri",
+        "html_url": "https://github.com/tauri-apps/tauri",
+        "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+        "default_branch": "dev",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:08:42Z",
+        "language": "Rust",
+        "topics": [
+          "app-framework",
+          "cross-platform",
+          "desktop",
+          "gui",
+          "high-performance",
+          "mobile",
+          "rust",
+          "web-frontend",
+          "webview"
+        ]
+      },
+      "readme": {
+        "sha": "4ce52087bc7e171e6eb8742dd280518b68841cb3",
+        "url": "https://github.com/tauri-apps/tauri/blob/dev/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+        "url": "https://github.com/tauri-apps/tauri/blob/dev/LICENSE-APACHE-2.0",
+        "path": "LICENSE-APACHE-2.0",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "89caf00bd46c19564b7cb62688a8f3120e9e24e8",
+        "url": "https://github.com/tauri-apps/tauri/commit/89caf00bd46c19564b7cb62688a8f3120e9e24e8",
+        "date": "2026-11-25T20:00:37Z"
+      }
+    },
+    {
+      "id": "vercel/next.js",
+      "upstream": "vercel/next.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "vercel/next.js",
+        "html_url": "https://github.com/vercel/next.js",
+        "description": "The React Framework",
+        "default_branch": "canary",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:07:54Z",
+        "language": "JavaScript",
+        "topics": [
+          "blog",
+          "browser",
+          "compiler",
+          "components",
+          "hybrid",
+          "nextjs",
+          "node",
+          "react",
+          "server-rendering",
+          "ssg",
+          "static",
+          "static-site-generator",
+          "universal",
+          "vercel"
+        ]
+      },
+      "readme": {
+        "sha": "5784281f81edbceb46d272ce48186e4eec9914f2",
+        "url": "https://github.com/vercel/next.js/blob/canary/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": {
+        "sha": "5948ee9bd0de5064423688a2967ab3111c2658ed",
+        "url": "https://github.com/vercel/next.js/blob/canary/license.md",
+        "path": "license.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "69ddf917b180269d783b173b44901da5dd9f2faa",
+        "url": "https://github.com/vercel/next.js/commit/69ddf917b180269d783b173b44901da5dd9f2faa",
+        "date": "2026-11-25T19:08:26Z"
+      }
+    },
+    {
+      "id": "colinhacks/zod",
+      "upstream": "colinhacks/zod",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "colinhacks/zod",
+        "html_url": "https://github.com/colinhacks/zod",
+        "description": "TypeScript-first schema validation with static type inference",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-22T20:47:43Z",
+        "language": "TypeScript",
+        "topics": [
+          "runtime-validation",
+          "schema-validation",
+          "static-types",
+          "type-inference",
+          "typescript"
+        ]
+      },
+      "readme": {
+        "sha": "edf1482316a8a0dbc2502043661e759ebce207a5",
+        "url": "https://github.com/colinhacks/zod/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "c06579627b432d09779094cd0166b7f37fe51db8",
+        "url": "https://github.com/colinhacks/zod/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "d40c329910436e528d3c26cb1b9179e05abebf05",
+        "url": "https://github.com/colinhacks/zod/commit/d40c329910436e528d3c26cb1b9179e05abebf05",
+        "date": "2026-11-22T20:47:41Z"
+      }
+    },
+    {
+      "id": "ajv-validator/ajv",
+      "upstream": "ajv-validator/ajv",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "ajv-validator/ajv",
+        "html_url": "https://github.com/ajv-validator/ajv",
+        "description": "The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-09-06T19:59:32Z",
+        "language": "TypeScript",
+        "topics": [
+          "ajv",
+          "json-schema",
+          "validator"
+        ]
+      },
+      "readme": {
+        "sha": "d0c4c08a5bd5ac198a84298da09d3e76a7684322",
+        "url": "https://github.com/ajv-validator/ajv/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "139162ad2c389a18d3d66e159a2821b2e40087fc",
+        "url": "https://github.com/ajv-validator/ajv/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+        "url": "https://github.com/ajv-validator/ajv/commit/f177fe323420ccb23e1a79445fd470cbf80aee7c",
+        "date": "2026-04-24T13:46:21Z"
+      }
+    },
+    {
+      "id": "dexie/dexie.js",
+      "upstream": "dexie/Dexie.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "dexie/Dexie.js",
+        "html_url": "https://github.com/dexie/Dexie.js",
+        "description": "A Minimalistic Wrapper for IndexedDB",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-16T13:47:19Z",
+        "language": "TypeScript",
+        "topics": [
+          "database",
+          "indexeddb",
+          "javascript",
+          "offline",
+          "offline-storage",
+          "storage"
+        ]
+      },
+      "readme": {
+        "sha": "35a2fed726d484c8c5f2c9e5fe6f9818d5bc2fe4",
+        "url": "https://github.com/dexie/Dexie.js/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "e06d2081865a766a8668acc12878f98b27fc9ea0",
+        "url": "https://github.com/dexie/Dexie.js/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "95666bf5370a222a21d7f53130d87b42e9b7bac7",
+        "url": "https://github.com/dexie/Dexie.js/commit/95666bf5370a222a21d7f53130d87b42e9b7bac7",
+        "date": "2026-11-09T08:29:31Z"
+      }
+    },
+    {
+      "id": "tanstack/query",
+      "upstream": "tanstack/query",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "TanStack/query",
+        "html_url": "https://github.com/TanStack/query",
+        "description": "\ud83e\udd16 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T10:32:27Z",
+        "language": "TypeScript",
+        "topics": [
+          "async",
+          "cache",
+          "data",
+          "fetch",
+          "graphql",
+          "hooks",
+          "query",
+          "react",
+          "rest",
+          "solid",
+          "stale",
+          "stale-while-revalidate",
+          "svelte",
+          "typescript",
+          "update",
+          "vue"
+        ]
+      },
+      "readme": {
+        "sha": "6b7bcbb71c5d7a68a6a50176725b757daaa6d544",
+        "url": "https://github.com/TanStack/query/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "1869e21fc3c80b3010c3e60c5ab6dda077ce1f22",
+        "url": "https://github.com/TanStack/query/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "18b1aded329058c074cda6b1c1a08aba73fdc914",
+        "url": "https://github.com/TanStack/query/commit/18b1aded329058c074cda6b1c1a08aba73fdc914",
+        "date": "2026-11-25T10:24:12Z"
+      }
+    },
+    {
+      "id": "hacker0x01/react-datepicker",
+      "upstream": "Hacker0x01/react-datepicker",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "Hacker0x01/react-datepicker",
+        "html_url": "https://github.com/Hacker0x01/react-datepicker",
+        "description": "A simple and reusable datepicker component for React",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-04-02T08:36:28Z",
+        "language": "TypeScript",
+        "topics": [
+          "date-fns",
+          "datepicker-component",
+          "hacktoberfest",
+          "javascript",
+          "moment",
+          "picker",
+          "react"
+        ]
+      },
+      "readme": {
+        "sha": "def0ed7011f3faea6ed35f1eb9288efebd6d8b27",
+        "url": "https://github.com/Hacker0x01/react-datepicker/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "96cc3a7de5411cb64158e0119347b7b39d0992a9",
+        "url": "https://github.com/Hacker0x01/react-datepicker/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "548a1f3464c30741f2581c78f27fe1f20f9aeac6",
+        "url": "https://github.com/Hacker0x01/react-datepicker/commit/548a1f3464c30741f2581c78f27fe1f20f9aeac6",
+        "date": "2026-01-05T10:57:53Z"
+      }
+    },
+    {
+      "id": "date-fns/date-fns",
+      "upstream": "date-fns/date-fns",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "date-fns/date-fns",
+        "html_url": "https://github.com/date-fns/date-fns",
+        "description": "\u23f3 Modern JavaScript date utility library \u231b\ufe0f",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-10-26T04:11:52Z",
+        "language": "TypeScript",
+        "topics": [
+          "date",
+          "date-fns",
+          "hacktoberfest",
+          "javascript",
+          "modules",
+          "nodejs",
+          "time",
+          "utilities"
+        ]
+      },
+      "readme": {
+        "sha": "87b4d586cf8e80650f7b9a262296062da53f8bb1",
+        "url": "https://github.com/date-fns/date-fns/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "a9739fb3e5384a810e90d7376446f6d84ecc5029",
+        "url": "https://github.com/date-fns/date-fns/commit/a9739fb3e5384a810e90d7376446f6d84ecc5029",
+        "date": "2026-10-23T19:54:55Z"
+      }
+    },
+    {
+      "id": "moment/luxon",
+      "upstream": "moment/luxon",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "moment/luxon",
+        "html_url": "https://github.com/moment/luxon",
+        "description": "\u23f1 A library for working with dates and times in JS",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-08-09T12:44:46Z",
+        "language": "JavaScript",
+        "topics": [
+          "dates",
+          "datetime",
+          "intl",
+          "times",
+          "timezones"
+        ]
+      },
+      "readme": {
+        "sha": "5ac623d8408b2f58335d7372507720ad0bb173e5",
+        "url": "https://github.com/moment/luxon/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "2d560a6433eb68f3b1277d58a819ce56a01f9dd5",
+        "url": "https://github.com/moment/luxon/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "f427515a38f6a671f8de663e6bcc040ed81f114e",
+        "url": "https://github.com/moment/luxon/commit/f427515a38f6a671f8de663e6bcc040ed81f114e",
+        "date": "2026-08-09T12:44:44Z"
+      }
+    },
+    {
+      "id": "open-meteo/open-meteo",
+      "upstream": "open-meteo/open-meteo",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "open-meteo/open-meteo",
+        "html_url": "https://github.com/open-meteo/open-meteo",
+        "description": "Free Weather Forecast API for non-commercial use",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T15:31:27Z",
+        "language": "Swift",
+        "topics": [
+          "weather",
+          "weather-api",
+          "weather-forecast"
+        ]
+      },
+      "readme": {
+        "sha": "3535dda467460ca47c24ea120ed93df39c5b057b",
+        "url": "https://github.com/open-meteo/open-meteo/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "29ebfa545f5580919a4e884d7014d7a3eb2df762",
+        "url": "https://github.com/open-meteo/open-meteo/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "AGPL-3.0"
+      },
+      "latest_commit": {
+        "sha": "130e2b967ab8fc32176e305a94964faf721ded96",
+        "url": "https://github.com/open-meteo/open-meteo/commit/130e2b967ab8fc32176e305a94964faf721ded96",
+        "date": "2026-11-25T15:30:54Z"
+      }
+    },
+    {
+      "id": "axios/axios",
+      "upstream": "axios/axios",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "axios/axios",
+        "html_url": "https://github.com/axios/axios",
+        "description": "Promise based HTTP client for the browser and node.js",
+        "default_branch": "v1.x",
+        "archived": false,
+        "pushed_at": "2026-11-25T07:09:45Z",
+        "language": "JavaScript",
+        "topics": [
+          "hacktoberfest",
+          "http-client",
+          "javascript",
+          "nodejs",
+          "promise"
+        ]
+      },
+      "readme": {
+        "sha": "7999def374ac6520e294b455267495523ee0c1fc",
+        "url": "https://github.com/axios/axios/blob/v1.x/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "05006a51eb888282323883df740cd90ad72d0700",
+        "url": "https://github.com/axios/axios/blob/v1.x/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "a35e6f4ee55dcdec8c7b6f15218d636754c06c66",
+        "url": "https://github.com/axios/axios/commit/a35e6f4ee55dcdec8c7b6f15218d636754c06c66",
+        "date": "2026-11-24T18:27:51Z"
+      }
+    },
+    {
+      "id": "github/github-mcp-server",
+      "upstream": "github/github-mcp-server",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "github/github-mcp-server",
+        "html_url": "https://github.com/github/github-mcp-server",
+        "description": "GitHub's official MCP Server",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T15:57:44Z",
+        "language": "Go",
+        "topics": [
+          "github",
+          "mcp",
+          "mcp-server"
+        ]
+      },
+      "readme": {
+        "sha": "ab7377f1271c4630868c9b692bb13499d3eae77f",
+        "url": "https://github.com/github/github-mcp-server/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc",
+        "url": "https://github.com/github/github-mcp-server/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "7edc2dd123a8923db389de8772170663cb2d8e17",
+        "url": "https://github.com/github/github-mcp-server/commit/7edc2dd123a8923db389de8772170663cb2d8e17",
+        "date": "2026-11-25T15:04:09Z"
+      }
+    },
+    {
+      "id": "modelcontextprotocol/servers",
+      "upstream": "modelcontextprotocol/servers",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "modelcontextprotocol/servers",
+        "html_url": "https://github.com/modelcontextprotocol/servers",
+        "description": "Model Context Protocol Reference Servers",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T05:08:57Z",
+        "language": "TypeScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "93219eea1b689f9214fd79876946042635ee7ab8",
+        "url": "https://github.com/modelcontextprotocol/servers/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "4a93985763241755401a10678395303de4e720ba",
+        "url": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "c799c8552b0f27b7a33a7b9233773da144dddcf5",
+        "url": "https://github.com/modelcontextprotocol/servers/commit/c799c8552b0f27b7a33a7b9233773da144dddcf5",
+        "date": "2026-11-18T09:06:40Z"
+      }
+    },
+    {
+      "id": "modelcontextprotocol/typescript-sdk",
+      "upstream": "modelcontextprotocol/typescript-sdk",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "modelcontextprotocol/typescript-sdk",
+        "html_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T13:35:44Z",
+        "language": "TypeScript",
+        "topics": [
+          "mcp",
+          "mcp-client",
+          "mcp-server",
+          "typescript"
+        ]
+      },
+      "readme": {
+        "sha": "52d9fdac909fe4db617a656cd961ea942c9883e3",
+        "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "4a93985763241755401a10678395303de4e720ba",
+        "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "5ee54ee30ddc00a914a3d981880f87fdce0e6246",
+        "url": "https://github.com/modelcontextprotocol/typescript-sdk/commit/5ee54ee30ddc00a914a3d981880f87fdce0e6246",
+        "date": "2026-11-18T17:31:43Z"
+      }
+    },
+    {
+      "id": "modelcontextprotocol/python-sdk",
+      "upstream": "modelcontextprotocol/python-sdk",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "modelcontextprotocol/python-sdk",
+        "html_url": "https://github.com/modelcontextprotocol/python-sdk",
+        "description": "The official Python SDK for Model Context Protocol servers and clients",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-17T09:38:48Z",
+        "language": "Python",
+        "topics": [
+          "mcp",
+          "mcp-client",
+          "mcp-server",
+          "python"
+        ]
+      },
+      "readme": {
+        "sha": "50ea0ed227b72de82917d67d678d1d24783ab2e9",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "3d48435454b105021b4f777c11b6b07d8d2ffea3",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "77001c96f9507be0f4d009b83210a384a5e08bda",
+        "url": "https://github.com/modelcontextprotocol/python-sdk/commit/77001c96f9507be0f4d009b83210a384a5e08bda",
+        "date": "2026-11-05T10:45:39Z"
+      }
+    },
+    {
+      "id": "langchain-ai/langgraph",
+      "upstream": "langchain-ai/langgraph",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "langchain-ai/langgraph",
+        "html_url": "https://github.com/langchain-ai/langgraph",
+        "description": "Build resilient agents.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:19:28Z",
+        "language": "Python",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-agents",
+          "chatgpt",
+          "deepagents",
+          "enterprise",
+          "framework",
+          "gemini",
+          "generative-ai",
+          "langchain",
+          "langgraph",
+          "llm",
+          "multiagent",
+          "open-source",
+          "openai",
+          "pydantic",
+          "python",
+          "rag"
+        ]
+      },
+      "readme": {
+        "sha": "97c31e9cb4d8fe56be8d768ce3eb5e22400e897e",
+        "url": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "fc0602feecdd6748623c852ab534e1ca612673c7",
+        "url": "https://github.com/langchain-ai/langgraph/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "ad48a3597d5f172099fed7a045a6b2db487a2224",
+        "url": "https://github.com/langchain-ai/langgraph/commit/ad48a3597d5f172099fed7a045a6b2db487a2224",
+        "date": "2026-11-25T19:43:12Z"
+      }
+    },
+    {
+      "id": "run-llama/llama_index",
+      "upstream": "run-llama/llama_index",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "run-llama/llama_index",
+        "html_url": "https://github.com/run-llama/llama_index",
+        "description": "LlamaIndex is the document processing platform for AI",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:27:05Z",
+        "language": "Python",
+        "topics": [
+          "agents",
+          "application",
+          "data",
+          "fine-tuning",
+          "framework",
+          "llamaindex",
+          "llm",
+          "multi-agents",
+          "rag",
+          "vector-database"
+        ]
+      },
+      "readme": {
+        "sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+        "url": "https://github.com/run-llama/llama_index/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "e6074042d0391061b7d7d45d21e6693ae108daec",
+        "url": "https://github.com/run-llama/llama_index/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "0d4f96876cfe7e325f3c1b72ec5f5f580f173bb5",
+        "url": "https://github.com/run-llama/llama_index/commit/0d4f96876cfe7e325f3c1b72ec5f5f580f173bb5",
+        "date": "2026-11-25T19:27:02Z"
+      }
+    },
+    {
+      "id": "huggingface/transformers.js",
+      "upstream": "huggingface/transformers.js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "huggingface/transformers.js",
+        "html_url": "https://github.com/huggingface/transformers.js",
+        "description": "State-of-the-art Machine Learning for the web. Run \ud83e\udd17 Transformers directly in your browser, with no need for a server!",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T15:12:23Z",
+        "language": "JavaScript",
+        "topics": [
+          "browser",
+          "javascript",
+          "transformers",
+          "webml"
+        ]
+      },
+      "readme": {
+        "sha": "70272008592f49f90ecd77edd9c49086e2931f89",
+        "url": "https://github.com/huggingface/transformers.js/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "url": "https://github.com/huggingface/transformers.js/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "890e398f3fe99e52e855ffc4f2c81fccbe762dd5",
+        "url": "https://github.com/huggingface/transformers.js/commit/890e398f3fe99e52e855ffc4f2c81fccbe762dd5",
+        "date": "2026-11-23T05:12:13Z"
+      }
+    },
+    {
+      "id": "ollama/ollama",
+      "upstream": "ollama/ollama",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "ollama/ollama",
+        "html_url": "https://github.com/ollama/ollama",
+        "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T16:56:03Z",
+        "language": "Go",
+        "topics": [
+          "deepseek",
+          "gemma",
+          "glm",
+          "go",
+          "golang",
+          "gpt-oss",
+          "llama",
+          "llm",
+          "llms",
+          "minimax",
+          "mistral",
+          "muse",
+          "ollama",
+          "qwen"
+        ]
+      },
+      "readme": {
+        "sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782",
+        "url": "https://github.com/ollama/ollama/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "8e3dc978a7ca8c53f56bbedc5b558116140fc02e",
+        "url": "https://github.com/ollama/ollama/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "784dd544291825e8f5f064672dc2bd7f4d9345ed",
+        "url": "https://github.com/ollama/ollama/commit/784dd544291825e8f5f064672dc2bd7f4d9345ed",
+        "date": "2026-11-25T16:56:03Z"
+      }
+    },
+    {
+      "id": "cloudflare/workers-sdk",
+      "upstream": "cloudflare/workers-sdk",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "cloudflare/workers-sdk",
+        "html_url": "https://github.com/cloudflare/workers-sdk",
+        "description": "\u26c5\ufe0f Home to Wrangler, the CLI for Cloudflare Workers\u00ae",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:16:41Z",
+        "language": "TypeScript",
+        "topics": [
+          "cli",
+          "cloudflare",
+          "cloudflare-workers",
+          "javascript",
+          "serverless",
+          "wasm"
+        ]
+      },
+      "readme": {
+        "sha": "feb90d4d6a28e25dcc1ba517e33f6499597078c6",
+        "url": "https://github.com/cloudflare/workers-sdk/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "1b5ec8b78e237b5c3b3d812a7c0a6589d0f7161d",
+        "url": "https://github.com/cloudflare/workers-sdk/blob/main/LICENSE-APACHE",
+        "path": "LICENSE-APACHE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "63058fe24039c16ef0c328e13b53eb470478eca8",
+        "url": "https://github.com/cloudflare/workers-sdk/commit/63058fe24039c16ef0c328e13b53eb470478eca8",
+        "date": "2026-11-25T18:14:37Z"
+      }
+    },
+    {
+      "id": "cloudflare/workerd",
+      "upstream": "cloudflare/workerd",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "cloudflare/workerd",
+        "html_url": "https://github.com/cloudflare/workerd",
+        "description": "The JavaScript / Wasm runtime that powers Cloudflare Workers",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:15:51Z",
+        "language": "C++",
+        "topics": []
+      },
+      "readme": {
+        "sha": "62e30dd5ab502010f3cfbc7b19e7b2600c31ffe3",
+        "url": "https://github.com/cloudflare/workerd/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+        "url": "https://github.com/cloudflare/workerd/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "b26b6c032c4232039cd36b812e0b553240500e3c",
+        "url": "https://github.com/cloudflare/workerd/commit/b26b6c032c4232039cd36b812e0b553240500e3c",
+        "date": "2026-11-25T20:15:05Z"
+      }
+    },
+    {
+      "id": "supabase/supabase",
+      "upstream": "supabase/supabase",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "supabase/supabase",
+        "html_url": "https://github.com/supabase/supabase",
+        "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:16:45Z",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "alternative",
+          "auth",
+          "database",
+          "deno",
+          "embeddings",
+          "example",
+          "firebase",
+          "nextjs",
+          "oauth2",
+          "pgvector",
+          "postgis",
+          "postgres",
+          "postgresql",
+          "postgrest",
+          "realtime",
+          "supabase",
+          "vectors",
+          "websockets"
+        ]
+      },
+      "readme": {
+        "sha": "6d2ba2e026cd0fcc2c517d72330076039b02d091",
+        "url": "https://github.com/supabase/supabase/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "49ea124025275674563eeff03af0f653ca49fdc0",
+        "url": "https://github.com/supabase/supabase/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "79da6ab86f5d2524525bd8795a2a6943c4e2658f",
+        "url": "https://github.com/supabase/supabase/commit/79da6ab86f5d2524525bd8795a2a6943c4e2658f",
+        "date": "2026-11-25T19:53:55Z"
+      }
+    },
+    {
+      "id": "pocketbase/pocketbase",
+      "upstream": "pocketbase/pocketbase",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "pocketbase/pocketbase",
+        "html_url": "https://github.com/pocketbase/pocketbase",
+        "description": "Open Source realtime backend in 1 file",
+        "default_branch": "master",
+        "archived": true,
+        "pushed_at": "2026-10-26T18:07:11Z",
+        "language": "Go",
+        "topics": [
+          "authentication",
+          "backend",
+          "golang",
+          "realtime"
+        ]
+      },
+      "readme": {
+        "sha": "6c276835c05b51adde51bb3286526e79e4755bf4",
+        "url": "https://github.com/pocketbase/pocketbase/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "e3b8465b63df5a3e6dc26a4df8d2d89fa9468448",
+        "url": "https://github.com/pocketbase/pocketbase/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "7f2773ec234b62d0b80ca47c508397cb3d0da3ea",
+        "url": "https://github.com/pocketbase/pocketbase/commit/7f2773ec234b62d0b80ca47c508397cb3d0da3ea",
+        "date": "2026-10-26T18:07:11Z"
+      }
+    },
+    {
+      "id": "honojs/hono",
+      "upstream": "honojs/hono",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "honojs/hono",
+        "html_url": "https://github.com/honojs/hono",
+        "description": "Web framework built on Web Standards",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T00:03:07Z",
+        "language": "TypeScript",
+        "topics": [
+          "aws-lambda",
+          "bun",
+          "cloudflare",
+          "cloudflare-workers",
+          "deno",
+          "npm",
+          "router",
+          "typescript",
+          "web-framework"
+        ]
+      },
+      "readme": {
+        "sha": "e6ca421f735d2edc8cbf5188edd68ca068168314",
+        "url": "https://github.com/honojs/hono/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "bd174facca69a827a3a5410fa09361da5493e024",
+        "url": "https://github.com/honojs/hono/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "9c2f2948498434506f9ebc77a213bf67a2da5603",
+        "url": "https://github.com/honojs/hono/commit/9c2f2948498434506f9ebc77a213bf67a2da5603",
+        "date": "2026-11-25T00:03:04Z"
+      }
+    },
+    {
+      "id": "drizzle-team/drizzle-orm",
+      "upstream": "drizzle-team/drizzle-orm",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "drizzle-team/drizzle-orm",
+        "html_url": "https://github.com/drizzle-team/drizzle-orm",
+        "description": "ORM",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T15:08:20Z",
+        "language": "TypeScript",
+        "topics": [
+          "bunjs",
+          "mysql",
+          "nodejs",
+          "orm",
+          "postgres",
+          "postgresql",
+          "sql",
+          "sqlite",
+          "turso",
+          "typescript"
+        ]
+      },
+      "readme": {
+        "sha": "ea8205d0669fca66eb16eb4cee1e0178388a2ee3",
+        "url": "https://github.com/drizzle-team/drizzle-orm/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/drizzle-team/drizzle-orm/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+        "url": "https://github.com/drizzle-team/drizzle-orm/commit/3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+        "date": "2026-11-13T14:07:33Z"
+      }
+    },
+    {
+      "id": "prisma/prisma",
+      "upstream": "prisma/prisma",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "prisma/orm",
+        "html_url": "https://github.com/prisma/orm",
+        "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:14:10Z",
+        "language": "TypeScript",
+        "topics": [
+          "cockroachdb",
+          "database",
+          "javascript",
+          "loggy-core",
+          "loggy-terminal",
+          "mariadb",
+          "mongodb",
+          "mssql",
+          "mysql",
+          "nodejs",
+          "orm",
+          "postgres",
+          "postgresql",
+          "prisma",
+          "prisma-client",
+          "query-builder",
+          "sql-server",
+          "sqlite",
+          "sqlserver",
+          "typescript"
+        ]
+      },
+      "readme": {
+        "sha": "ce07083af6c1c0cb9be81de268d3b4f785cde8b1",
+        "url": "https://github.com/prisma/orm/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "da7733987d4bba2642cbe0a064dd2bb36db7b5fb",
+        "url": "https://github.com/prisma/orm/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "0b1b23915cc9c94bf2466d63a1e3ea0b0d17dcfd",
+        "url": "https://github.com/prisma/orm/commit/0b1b23915cc9c94bf2466d63a1e3ea0b0d17dcfd",
+        "date": "2026-11-25T12:32:11Z"
+      }
+    },
+    {
+      "id": "stripe/stripe-js",
+      "upstream": "stripe/stripe-js",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "stripe/stripe-js",
+        "html_url": "https://github.com/stripe/stripe-js",
+        "description": "Loading wrapper for Stripe.js",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T17:43:45Z",
+        "language": "TypeScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "a1569cee27fe55f7224827857307b06fb132be09",
+        "url": "https://github.com/stripe/stripe-js/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "a97e81d3844a6fc3c704196c502ad15fccd8e2cd",
+        "url": "https://github.com/stripe/stripe-js/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "cbebe83c1fe1212661c11369b884eb63757b34fc",
+        "url": "https://github.com/stripe/stripe-js/commit/cbebe83c1fe1212661c11369b884eb63757b34fc",
+        "date": "2026-11-25T17:43:40Z"
+      }
+    },
+    {
+      "id": "vitest-dev/vitest",
+      "upstream": "vitest-dev/vitest",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "vitest-dev/vitest",
+        "html_url": "https://github.com/vitest-dev/vitest",
+        "description": "Next generation testing framework powered by Vite.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T13:22:24Z",
+        "language": "TypeScript",
+        "topics": [
+          "test",
+          "testing-tools",
+          "vite"
+        ]
+      },
+      "readme": {
+        "sha": "d6174ab2a2ab28a1999cb3ba76e7f57489a71755",
+        "url": "https://github.com/vitest-dev/vitest/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "0e5771dddf4e96ebc77c349f53fc763b910e63c0",
+        "url": "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "a718e12109d7b98bac10c9f376dfeb6fe1ec309f",
+        "url": "https://github.com/vitest-dev/vitest/commit/a718e12109d7b98bac10c9f376dfeb6fe1ec309f",
+        "date": "2026-11-25T11:39:38Z"
+      }
+    },
+    {
+      "id": "jestjs/jest",
+      "upstream": "jestjs/jest",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "jestjs/jest",
+        "html_url": "https://github.com/jestjs/jest",
+        "description": "Delightful JavaScript Testing.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:19:55Z",
+        "language": "TypeScript",
+        "topics": [
+          "easy",
+          "expectation",
+          "facebook",
+          "immersive",
+          "javascript",
+          "painless",
+          "painless-javascript-testing",
+          "snapshot",
+          "testing"
+        ]
+      },
+      "readme": {
+        "sha": "230754499af70ef39c3a8cded7f70a38d9d8b06b",
+        "url": "https://github.com/jestjs/jest/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "b862434861bdae81fe584a1f644915eb60a2f61a",
+        "url": "https://github.com/jestjs/jest/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "aa88f7cf0bfc7a3a2efbfcab97914886b22d4454",
+        "url": "https://github.com/jestjs/jest/commit/aa88f7cf0bfc7a3a2efbfcab97914886b22d4454",
+        "date": "2026-11-11T00:33:55Z"
+      }
+    },
+    {
+      "id": "cypress-io/cypress",
+      "upstream": "cypress-io/cypress",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "cypress-io/cypress",
+        "html_url": "https://github.com/cypress-io/cypress",
+        "description": "Fast, easy and reliable testing for anything that runs in a browser.",
+        "default_branch": "develop",
+        "archived": false,
+        "pushed_at": "2026-11-25T15:20:39Z",
+        "language": "TypeScript",
+        "topics": [
+          "component-testing",
+          "cypress",
+          "end-to-end-testing",
+          "testing-framework"
+        ]
+      },
+      "readme": {
+        "sha": "3cfb75a88c8b5b280ad348b692cca83905650dec",
+        "url": "https://github.com/cypress-io/cypress/blob/develop/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "c7379e8b1d096feb1af8f54a69cf846015286dfa",
+        "url": "https://github.com/cypress-io/cypress/blob/develop/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "5a30d970af1b90446eb618c85453c29696fd8ad9",
+        "url": "https://github.com/cypress-io/cypress/commit/5a30d970af1b90446eb618c85453c29696fd8ad9",
+        "date": "2026-11-24T19:35:52Z"
+      }
+    },
+    {
+      "id": "testing-library/dom-testing-library",
+      "upstream": "testing-library/dom-testing-library",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "testing-library/dom-testing-library",
+        "html_url": "https://github.com/testing-library/dom-testing-library",
+        "description": "\ud83d\udc19 Simple and complete DOM testing utilities that encourage good testing practices.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-09-15T18:20:12Z",
+        "language": "JavaScript",
+        "topics": [
+          "javascript",
+          "testing"
+        ]
+      },
+      "readme": {
+        "sha": "2011260acf6436e88aecb2197debae83aac4d3b9",
+        "url": "https://github.com/testing-library/dom-testing-library/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "4c43675bc4da5d353732ebb199ebaaf5eeeef014",
+        "url": "https://github.com/testing-library/dom-testing-library/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "6049cc0bc7cf2201625c476c95fa6299d0e2fa8b",
+        "url": "https://github.com/testing-library/dom-testing-library/commit/6049cc0bc7cf2201625c476c95fa6299d0e2fa8b",
+        "date": "2026-09-13T18:04:38Z"
+      }
+    },
+    {
+      "id": "googlechrome/lighthouse",
+      "upstream": "GoogleChrome/lighthouse",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "GoogleChrome/lighthouse",
+        "html_url": "https://github.com/GoogleChrome/lighthouse",
+        "description": "Automated auditing, performance metrics, and best practices for the web.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T13:52:47Z",
+        "language": "JavaScript",
+        "topics": [
+          "audit",
+          "best-practices",
+          "chrome-devtools",
+          "developer-tools",
+          "performance-analysis",
+          "performance-metrics",
+          "pwa",
+          "web"
+        ]
+      },
+      "readme": {
+        "sha": "2eaa7464da6e44239a59ee45687df99355d3557d",
+        "url": "https://github.com/GoogleChrome/lighthouse/blob/main/readme.md",
+        "path": "readme.md"
+      },
+      "root_license": {
+        "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "url": "https://github.com/GoogleChrome/lighthouse/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "ed5eb559f5bb2422df28ec5f80766909acc3a460",
+        "url": "https://github.com/GoogleChrome/lighthouse/commit/ed5eb559f5bb2422df28ec5f80766909acc3a460",
+        "date": "2026-11-25T13:52:43Z"
+      }
+    },
+    {
+      "id": "sitespeedio/sitespeed.io",
+      "upstream": "sitespeedio/sitespeed.io",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "sitespeedio/sitespeed.io",
+        "html_url": "https://github.com/sitespeedio/sitespeed.io",
+        "description": "sitespeed.io is an open-source tool for comprehensive web performance analysis, enabling you to test, monitor, and optimize your website\u2019s speed using real browsers in various environments.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T06:23:23Z",
+        "language": "JavaScript",
+        "topics": [
+          "metrics",
+          "monitoring",
+          "perfmatters",
+          "performance-analysis",
+          "performance-dashboard",
+          "performance-metrics",
+          "sitespeed",
+          "web",
+          "webperf"
+        ]
+      },
+      "readme": {
+        "sha": "5c4c38ece4fe93406abbbf19295b6b2dd1ef75c0",
+        "url": "https://github.com/sitespeedio/sitespeed.io/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "04d3527e47a015567686bf377cb7ef4ac0cffe96",
+        "url": "https://github.com/sitespeedio/sitespeed.io/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "af05722b2787e73f15aec97defaeb08061f1de28",
+        "url": "https://github.com/sitespeedio/sitespeed.io/commit/af05722b2787e73f15aec97defaeb08061f1de28",
+        "date": "2026-11-24T21:28:10Z"
+      }
+    },
+    {
+      "id": "google/osv-scanner",
+      "upstream": "google/osv-scanner",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "google/osv-scanner",
+        "html_url": "https://github.com/google/osv-scanner",
+        "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T18:56:29Z",
+        "language": "Go",
+        "topics": [
+          "scanner",
+          "security-audit",
+          "security-tools",
+          "vulnerability-scanner"
+        ]
+      },
+      "readme": {
+        "sha": "f3e9346be71885ee20e438c62e237dbdd1d21433",
+        "url": "https://github.com/google/osv-scanner/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "url": "https://github.com/google/osv-scanner/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "66586f4a200a7b08f0e202ac1894bc7670424ede",
+        "url": "https://github.com/google/osv-scanner/commit/66586f4a200a7b08f0e202ac1894bc7670424ede",
+        "date": "2026-11-23T23:44:33Z"
+      }
+    },
+    {
+      "id": "aquasecurity/trivy",
+      "upstream": "aquasecurity/trivy",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "aquasecurity/trivy",
+        "html_url": "https://github.com/aquasecurity/trivy",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-24T17:38:18Z",
+        "language": "Go",
+        "topics": [
+          "containers",
+          "devsecops",
+          "docker",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "iac",
+          "infrastructure-as-code",
+          "kubernetes",
+          "misconfiguration",
+          "security",
+          "security-tools",
+          "vulnerability",
+          "vulnerability-detection",
+          "vulnerability-scanners"
+        ]
+      },
+      "readme": {
+        "sha": "9ba2df0ea662b376ec36db33ed6a0120ae197b13",
+        "url": "https://github.com/aquasecurity/trivy/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/aquasecurity/trivy/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "c14584a6c49d9cf4cf62d54281437bf2d97864d6",
+        "url": "https://github.com/aquasecurity/trivy/commit/c14584a6c49d9cf4cf62d54281437bf2d97864d6",
+        "date": "2026-11-24T17:16:18Z"
+      }
+    },
+    {
+      "id": "gitleaks/gitleaks",
+      "upstream": "gitleaks/gitleaks",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "gitleaks/gitleaks",
+        "html_url": "https://github.com/gitleaks/gitleaks",
+        "description": "Find secrets with Gitleaks \ud83d\udd11",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T04:13:57Z",
+        "language": "Go",
+        "topics": [
+          "ai-powered",
+          "ci-cd",
+          "cicd",
+          "cli",
+          "data-loss-prevention",
+          "devsecops",
+          "dlp",
+          "git",
+          "gitleaks",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "llm",
+          "llm-inference",
+          "llm-training",
+          "nhi",
+          "open-source",
+          "secret",
+          "security",
+          "security-tools"
+        ]
+      },
+      "readme": {
+        "sha": "6bdd5d960fd9f81a5221819509c4e9f5cb7d251e",
+        "url": "https://github.com/gitleaks/gitleaks/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "3c270b36c539ca8fbc4cc1017d3cbb7be1e44bbc",
+        "url": "https://github.com/gitleaks/gitleaks/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+        "url": "https://github.com/gitleaks/gitleaks/commit/5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c",
+        "date": "2026-10-23T20:44:59Z"
+      }
+    },
+    {
+      "id": "ossf/scorecard",
+      "upstream": "ossf/scorecard",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "ossf/scorecard",
+        "html_url": "https://github.com/ossf/scorecard",
+        "description": "OpenSSF Scorecard - Security health metrics for Open Source",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-23T13:43:10Z",
+        "language": "Go",
+        "topics": [
+          "openssf-scorecard",
+          "scorecard"
+        ]
+      },
+      "readme": {
+        "sha": "5ea1831ceefe677d1d239419c00f5fb469190af2",
+        "url": "https://github.com/ossf/scorecard/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "18f7f43fde86f7ef648559da1e3b2ba46c167f90",
+        "url": "https://github.com/ossf/scorecard/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "789a810815a4398abf14b10898b111d3ced5d94d",
+        "url": "https://github.com/ossf/scorecard/commit/789a810815a4398abf14b10898b111d3ced5d94d",
+        "date": "2026-11-23T13:43:07Z"
+      }
+    },
+    {
+      "id": "owasp/cheatsheetseries",
+      "upstream": "OWASP/CheatSheetSeries",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "OWASP/CheatSheetSeries",
+        "html_url": "https://github.com/OWASP/CheatSheetSeries",
+        "description": "The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2026-11-25T08:09:42Z",
+        "language": "JavaScript",
+        "topics": [
+          "application-security",
+          "appsec",
+          "best-practices",
+          "cheatsheets",
+          "code",
+          "owasp",
+          "security"
+        ]
+      },
+      "readme": {
+        "sha": "8c7cb6698d1ad20af9176c0a36caefa6907c21a0",
+        "url": "https://github.com/OWASP/CheatSheetSeries/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "31f26300fe110a9d9df6d1f0e8a53dc41383b7a4",
+        "url": "https://github.com/OWASP/CheatSheetSeries/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "CC-BY-SA-4.0"
+      },
+      "latest_commit": {
+        "sha": "05861f28ed88269db390afeb67486abc0adfc076",
+        "url": "https://github.com/OWASP/CheatSheetSeries/commit/05861f28ed88269db390afeb67486abc0adfc076",
+        "date": "2026-11-25T08:08:15Z"
+      }
+    },
+    {
+      "id": "dependabot/dependabot-core",
+      "upstream": "dependabot/dependabot-core",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "dependabot/dependabot-core",
+        "html_url": "https://github.com/dependabot/dependabot-core",
+        "description": "\ud83e\udd16 Dependabot's core logic for creating update PRs.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:16:48Z",
+        "language": "Ruby",
+        "topics": [
+          "dependencies",
+          "docker",
+          "dotnet",
+          "elixir",
+          "elm",
+          "go",
+          "java",
+          "javascript",
+          "php",
+          "pnpm",
+          "python",
+          "ruby",
+          "rubygems",
+          "rust",
+          "terraform"
+        ]
+      },
+      "readme": {
+        "sha": "d18141f45b46040dc93b7be0cf92831fdf4b81b7",
+        "url": "https://github.com/dependabot/dependabot-core/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "28a50fa22639e32febe14e4ffc7a732b0ba8c90a",
+        "url": "https://github.com/dependabot/dependabot-core/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "208a6001fecd2cc7b35e2f573dd48baa1ca4f246",
+        "url": "https://github.com/dependabot/dependabot-core/commit/208a6001fecd2cc7b35e2f573dd48baa1ca4f246",
+        "date": "2026-11-25T20:16:47Z"
+      }
+    },
+    {
+      "id": "sigstore/cosign",
+      "upstream": "sigstore/cosign",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "sigstore/cosign",
+        "html_url": "https://github.com/sigstore/cosign",
+        "description": "Code signing and transparency for containers and binaries",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T19:46:30Z",
+        "language": "Go",
+        "topics": []
+      },
+      "readme": {
+        "sha": "3d0d43693014bfd2e03420223aed88ecfb708f75",
+        "url": "https://github.com/sigstore/cosign/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "url": "https://github.com/sigstore/cosign/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "latest_commit": {
+        "sha": "fd42a8ca2855fe1fa50034133ecb10bdb88efdfd",
+        "url": "https://github.com/sigstore/cosign/commit/fd42a8ca2855fe1fa50034133ecb10bdb88efdfd",
+        "date": "2026-11-25T19:46:27Z"
+      }
+    },
+    {
+      "id": "tabler/tabler-icons",
+      "upstream": "tabler/tabler-icons",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "tabler/tabler-icons",
+        "html_url": "https://github.com/tabler/tabler-icons",
+        "description": "A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T20:18:47Z",
+        "language": "JavaScript",
+        "topics": [
+          "bootstrap-icons",
+          "components",
+          "css",
+          "icon",
+          "icon-pack",
+          "icons",
+          "icons-pack",
+          "iconset",
+          "quality-svg-icons",
+          "react",
+          "svelte",
+          "svg",
+          "svg-icons",
+          "tabler-icons"
+        ]
+      },
+      "readme": {
+        "sha": "9cef4b8c9d38e2eb1ae5a35a1d94df5b923ae3dc",
+        "url": "https://github.com/tabler/tabler-icons/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "3e82379dab3fe93d9ee22251949604ed63ddea39",
+        "url": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
+        "url": "https://github.com/tabler/tabler-icons/commit/a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
+        "date": "2026-11-25T11:30:40Z"
+      }
+    },
+    {
+      "id": "phosphor-icons/core",
+      "upstream": "phosphor-icons/core",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "phosphor-icons/core",
+        "html_url": "https://github.com/phosphor-icons/core",
+        "description": null,
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-01-06T21:28:48Z",
+        "language": "TypeScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "0666c3dd2fd7948c847ad77199b13505882d8968",
+        "url": "https://github.com/phosphor-icons/core/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "78c9810819776e135d314adc0ff26eda7bec8b38",
+        "url": "https://github.com/phosphor-icons/core/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+        "url": "https://github.com/phosphor-icons/core/commit/2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+        "date": "2026-01-06T21:28:48Z"
+      }
+    },
+    {
+      "id": "google/fonts",
+      "upstream": "google/fonts",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {
+        "root_license": "HTTP 404"
+      },
+      "repository": {
+        "full_name": "google/fonts",
+        "html_url": "https://github.com/google/fonts",
+        "description": "Font files available from Google Fonts, and a public issue tracker for all things Google Fonts",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-25T13:52:21Z",
+        "language": "HTML",
+        "topics": []
+      },
+      "readme": {
+        "sha": "3b81447d6213af82f5dd0844f6094384fb6ba3a9",
+        "url": "https://github.com/google/fonts/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": null,
+      "latest_commit": {
+        "sha": "6ebe737e44fd64ee736bbc6feed6136a6dbfd222",
+        "url": "https://github.com/google/fonts/commit/6ebe737e44fd64ee736bbc6feed6136a6dbfd222",
+        "date": "2026-11-25T12:50:15Z"
+      }
+    },
+    {
+      "id": "rsms/inter",
+      "upstream": "rsms/inter",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "rsms/inter",
+        "html_url": "https://github.com/rsms/inter",
+        "description": "The Inter font family",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2024-11-19T03:16:13Z",
+        "language": "Python",
+        "topics": [
+          "design",
+          "font",
+          "typeface"
+        ]
+      },
+      "readme": {
+        "sha": "f73ae044f5cef37b82a49b5ec789b17733a649da",
+        "url": "https://github.com/rsms/inter/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "9b2ca37b3ffc77391d8b2ebef4a974ef32bf46ea",
+        "url": "https://github.com/rsms/inter/blob/master/LICENSE.txt",
+        "path": "LICENSE.txt",
+        "spdx": "OFL-1.1"
+      },
+      "latest_commit": {
+        "sha": "353b61b9f4430d5f420d56605a6e7993e0941470",
+        "url": "https://github.com/rsms/inter/commit/353b61b9f4430d5f420d56605a6e7993e0941470",
+        "date": "2024-11-19T03:16:10Z"
+      }
+    },
+    {
+      "id": "simple-icons/simple-icons",
+      "upstream": "simple-icons/simple-icons",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "simple-icons/simple-icons",
+        "html_url": "https://github.com/simple-icons/simple-icons",
+        "description": "SVG icons for popular brands",
+        "default_branch": "develop",
+        "archived": false,
+        "pushed_at": "2026-11-24T21:44:29Z",
+        "language": "JavaScript",
+        "topics": [
+          "brand",
+          "brand-assets",
+          "brand-colors",
+          "branding",
+          "branding-assets",
+          "brands",
+          "company-brands",
+          "design",
+          "design-assets",
+          "icon-pack",
+          "icon-packs",
+          "icons",
+          "iconset",
+          "logo",
+          "logos",
+          "svg",
+          "svg-files",
+          "svg-icons",
+          "svg-images"
+        ]
+      },
+      "readme": {
+        "sha": "8f20062d58b0a93e8f895ee2b598d1b6dd4b1f99",
+        "url": "https://github.com/simple-icons/simple-icons/blob/develop/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "70d4a7b6740c5d9b594ff2fc27d3ea7e89413185",
+        "url": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "CC0-1.0"
+      },
+      "latest_commit": {
+        "sha": "801eaab5b70f4933137069397ebbd2ce5f9ad56e",
+        "url": "https://github.com/simple-icons/simple-icons/commit/801eaab5b70f4933137069397ebbd2ce5f9ad56e",
+        "date": "2026-11-24T21:44:28Z"
+      }
+    },
+    {
+      "id": "twbs/icons",
+      "upstream": "twbs/icons",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "twbs/icons",
+        "html_url": "https://github.com/twbs/icons",
+        "description": "Official open source SVG icon library for Bootstrap.",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-11-23T22:19:33Z",
+        "language": "Astro",
+        "topics": [
+          "bootstrap",
+          "font",
+          "icons",
+          "sprite",
+          "svg",
+          "woff",
+          "woff2"
+        ]
+      },
+      "readme": {
+        "sha": "e68ac534e06c42cead73d1363ae62958a59d9ace",
+        "url": "https://github.com/twbs/icons/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "f95243911022df8e34bb8c73c87ef491ee1696cf",
+        "url": "https://github.com/twbs/icons/blob/main/LICENSE",
+        "path": "LICENSE",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "8ead55224786ab489ad7e5db78b3ab23b2045934",
+        "url": "https://github.com/twbs/icons/commit/8ead55224786ab489ad7e5db78b3ab23b2045934",
+        "date": "2026-11-23T22:16:19Z"
+      }
+    },
+    {
+      "id": "templarian/materialdesign",
+      "upstream": "Templarian/MaterialDesign",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "Templarian/MaterialDesign",
+        "html_url": "https://github.com/Templarian/MaterialDesign",
+        "description": "\u27127000+ Material Design Icons from the Community",
+        "default_branch": "master",
+        "archived": false,
+        "pushed_at": "2025-01-20T01:57:40Z",
+        "language": null,
+        "topics": [
+          "android",
+          "bootstrap",
+          "donations",
+          "google-material",
+          "icons",
+          "material-design",
+          "svg",
+          "webfonts"
+        ]
+      },
+      "readme": {
+        "sha": "92c18295d10202997cc00f6ac7670b90b2932201",
+        "url": "https://github.com/Templarian/MaterialDesign/blob/master/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "382f8a138afaaefe9ca2cfa80d33317f7814d997",
+        "url": "https://github.com/Templarian/MaterialDesign/blob/master/LICENSE",
+        "path": "LICENSE",
+        "spdx": "NOASSERTION"
+      },
+      "latest_commit": {
+        "sha": "2424e748e0cc63ab7b9c095a099b9fe239b737c0",
+        "url": "https://github.com/Templarian/MaterialDesign/commit/2424e748e0cc63ab7b9c095a099b9fe239b737c0",
+        "date": "2025-01-20T01:57:39Z"
+      }
+    },
+    {
+      "id": "kenneynl/starter-kit-3d-platformer",
+      "upstream": "kenneyNL/Starter-Kit-3D-Platformer",
+      "state": "evidence-only",
+      "allowed_use": "discovery-only",
+      "errors": {},
+      "repository": {
+        "full_name": "KenneyNL/Starter-Kit-3D-Platformer",
+        "html_url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer",
+        "description": "Godot",
+        "default_branch": "main",
+        "archived": false,
+        "pushed_at": "2026-03-12T08:52:39Z",
+        "language": "GDScript",
+        "topics": []
+      },
+      "readme": {
+        "sha": "780437a467d638c72bb84b3e367b9afd0f90baee",
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/main/README.md",
+        "path": "README.md"
+      },
+      "root_license": {
+        "sha": "b98ddc44eb9f18a4ae2cc9a990d8fb79058a8b60",
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "spdx": "MIT"
+      },
+      "latest_commit": {
+        "sha": "3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+        "url": "https://github.com/KenneyNL/Starter-Kit-3D-Platformer/commit/3fa8a04b1c01ab23db43123d4ce814a34c3fc7f0",
+        "date": "2026-03-12T08:52:37Z"
+      }
+    }
+  ]
+}
