@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "assessment_id": "replace-me",
+  "assessment_date": "YYYY-MM-DD",
+  "scope": "illustrative",
+  "task": "",
+  "project": {
+    "name": "",
+    "revision": null,
+    "sources": [],
+    "constraints": [],
+    "verified": false
+  },
+  "requested_use": "reference",
+  "dimensions": [
+    "capability",
+    "documentation",
+    "maintenance",
+    "integration_burden",
+    "device_performance",
+    "cost",
+    "operational_risk"
+  ],
+  "candidates": [
+    {
+      "resource_id": "owner/repo",
+      "role": "reference",
+      "record_path": "catalogs/resources/owner__repo.json",
+      "gates": {
+        "identity": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        },
+        "rights": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        },
+        "security": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        },
+        "relevance": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        },
+        "project_fit": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        },
+        "freshness": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        },
+        "authority": {
+          "status": "unknown",
+          "reason": "",
+          "evidence": []
+        }
+      },
+      "ratings": {
+        "capability": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        },
+        "documentation": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        },
+        "maintenance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        },
+        "integration_burden": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        },
+        "device_performance": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        },
+        "cost": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        },
+        "operational_risk": {
+          "score": null,
+          "applicability": "applicable",
+          "reason": "",
+          "evidence": []
+        }
+      },
+      "expected_decision": "deferred"
+    }
+  ],
+  "recommendation": {
+    "preferred": "",
+    "alternatives": [],
+    "rejections": [],
+    "next_checks": [],
+    "validation": [],
+    "rollback": "",
+    "confidence": "low",
+    "authorization": "No implementation authorized."
+  }
+}
