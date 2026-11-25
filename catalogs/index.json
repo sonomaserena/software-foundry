@@ -392,6 +392,48 @@
       "department": "ui-accessibility",
       "description": "Low-level customizable web UI primitives with accessibility-oriented interaction behavior.",
       "allowed_use": "reference-only"
+    },
+    {
+      "id": "modelcontextprotocol/python-sdk",
+      "path": "catalogs/resources/modelcontextprotocol__python-sdk.json",
+      "department": "ai-agent-tooling",
+      "description": "Python SDK for MCP servers and clients exposing tools, resources and prompts over standard transports.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "langchain-ai/langgraph",
+      "path": "catalogs/resources/langchain-ai__langgraph.json",
+      "department": "ai-agent-tooling",
+      "description": "Stateful agent orchestration framework with durable execution, human oversight and memory.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "run-llama/llama_index",
+      "path": "catalogs/resources/run-llama__llama_index.json",
+      "department": "ai-agent-tooling",
+      "description": "Python framework for agentic applications and retrieval over indexed data.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "huggingface/transformers.js",
+      "path": "catalogs/resources/huggingface__transformers.js.json",
+      "department": "ai-agent-tooling",
+      "description": "JavaScript browser machine-learning inference using ONNX Runtime, including text, image, audio and embedding tasks.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "ollama/ollama",
+      "path": "catalogs/resources/ollama__ollama.json",
+      "department": "ai-agent-tooling",
+      "description": "Runtime and API for local model inference with optional cloud integrations.",
+      "allowed_use": "reference-only"
+    },
+    {
+      "id": "expo/expo",
+      "path": "catalogs/resources/expo__expo.json",
+      "department": "mobile-web",
+      "description": "React and JavaScript platform for native Android/iOS and web apps.",
+      "allowed_use": "reference-only"
     }
   ],
   "candidate_queue": "discovery/candidates/seed-inventory.json",
