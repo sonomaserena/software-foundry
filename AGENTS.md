@@ -18,6 +18,9 @@ Purpose: reusable software discovery and evidence-backed recommendations for ind
 4. Compare relevant alternatives, including existing code/no dependency. Apply the evaluation gates and rubric; use [project assessment](templates/project-assessment.json) and [recommendation brief](templates/recommendation.md).
 5. Return a scoped recommendation, evidence, cost, limitations, rights/security disposition, required approval, test criteria and rollback. For authorized implementation, follow the client's workflow; record actual tests and distinguish physical-device results from emulation.
 
+## Verification and release efficiency
+For CI, test, regression, timeout or release optimization, apply the [Verification & Release Efficiency Protocol](docs/verification-release-efficiency.md). Inspect existing parallelism and build/test evidence, separate targeted feedback from required release gates, and preserve every existing assertion and deployment condition. A client workflow change still requires owner-authorized scope.
+
 ## Continuous learning
 Follow the [maintenance policy](docs/maintenance-policy.md). After authorized work, capture evidence-backed outcomes using the [solution record template](templates/solution-record.md); keep failures and hypotheses separate from verified solutions. Stage new resources only under the admission standard; no automatic promotions or scheduled discovery. Run the freshness checker on demand or use the published report, and always recheck upstream before use.
 

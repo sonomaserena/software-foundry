@@ -58,6 +58,13 @@ Astral Bloom can consult Foundry via its new AGENTS.md, provided the agent can a
 
 Run `python3 scripts/check_freshness.py` on demand. Seven maintenance tests passed; no scheduled discovery or automatic promotion is enabled. The foundational roadmap is operational for Astral Bloom; Mallow Skies remains deferred. Recheck upstream before use and capture actual outcomes after authorized work.
 
+## Verification & release efficiency
+
+- [Verification & Release Efficiency Protocol](docs/verification-release-efficiency.md) — change-impact analysis, targeted preflight, bounded parallelism, artifact reuse, evidence-based timeouts, failure classification and release integrity.
+- [Observed serial-case timeout pattern](implementation-patterns/verification-serial-case-timeout.md) — evidence and candidate mitigation; client performance improvement not yet verified.
+
+The protocol extends agent operations without altering the approved foundational roadmap, catalog permissions or any client workflow. Apply it within owner-authorized project scope; preserve complete release gates.
+
 ## Bulk evidence collection
 
 - [Collector](scripts/collect_upstream_evidence.py)
