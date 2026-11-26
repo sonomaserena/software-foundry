@@ -74,3 +74,11 @@ The protocol extends agent operations without altering the approved foundational
 The collector requests GitHub metadata for pending candidates. Its output, when a run succeeds, is `discovery/evidence/upstream-metadata.json`. Metadata is discovery-only; it is not a human or agent evaluation, a security audit, or a license clearance. Missing fields are reported as errors. The workflow does not admit or install any upstream resource.
 
 The repository-first system requires no additional dedicated paid infrastructure. GitHub Actions usage is subject to the account's included minutes and billing settings. The foundational implementation is operational; future client integrations and evidence-driven maintenance follow the existing protocol.
+
+## Autonomous development (opt-in)
+
+- [Autonomous Development Protocol](docs/autonomous-development-protocol.md)
+- [Client ledger template](templates/autonomous-development-ledger.json)
+- [Release supervisor invocation](templates/autonomous-release-supervisor.md)
+
+Three bounded autonomy levels use the existing client repository and release pipeline. An explicit owner grant is required for activation; scheduled write access and unattended multi-milestone execution remain to be demonstrated through actual authorized work.

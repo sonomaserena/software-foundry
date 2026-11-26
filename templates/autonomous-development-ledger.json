@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "client_repository": "OWNER/REPO",
+  "branch": "main",
+  "state": "idle",
+  "grant": {
+    "status": "inactive",
+    "owner_evidence": null,
+    "session_id": null,
+    "level": 0,
+    "blueprint_path": null,
+    "blueprint_revision": null,
+    "milestones": [],
+    "allowed_paths": [],
+    "cutoff": null,
+    "max_full_release_attempts": 0,
+    "max_infrastructure_retries": 0,
+    "paid_spend_allowed": false,
+    "included_capacity_allowance": null,
+    "manual_acceptance": "stop"
+  },
+  "progress": {
+    "milestone_id": null,
+    "candidate_token": null,
+    "candidate_parent": null,
+    "candidate_sha": null,
+    "full_release_attempts": 0,
+    "infrastructure_retries": 0,
+    "missing_run_checks": 0,
+    "last_verified_release": null,
+    "next_action": "Await explicit owner activation",
+    "blocker": null
+  },
+  "history": []
+}

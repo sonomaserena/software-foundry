@@ -32,3 +32,6 @@ Optimization: measure bottleneck and compare targeted improvements.
 Discovery: search for missing capabilities and stage leads without admission.
 
 See [operating protocol](docs/operating-protocol.md) for mode-specific outputs and failure handling. Phase 05 client pointers and profiles are separate; this file does not grant access to another repository.
+
+## Autonomous development (opt-in)
+Use the [Autonomous Development Protocol](docs/autonomous-development-protocol.md) and [supervisor invocation](templates/autonomous-release-supervisor.md) only with an explicit client-specific owner grant. Read the durable client ledger, preserve full release gates, and stop at authority, budget or acceptance boundaries. Default remains collaborative.
