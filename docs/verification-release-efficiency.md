@@ -1,6 +1,20 @@
-# Verification & Release Efficiency Protocol — v1
+# Verification & Release Efficiency Protocol — v2 (resource-first)
 
 Applies to Foundry-guided CI optimization, test planning, regression investigation and release verification for existing and new client projects. This is agent guidance subordinate to the approved client architecture, owner scope and existing release gates. It does not automatically modify a client workflow, authorize deployment, or permit reducing required coverage.
+
+## 0. Permanent owner priority: resource-first verification
+
+Owner decision, 2026-11-26: conserve included runner minutes and avoid extra charges even if a release takes longer. Apply this default across Foundry-guided projects unless the owner explicitly authorizes a different project-specific priority.
+
+Priority order:
+1. Financial efficiency and hard spending boundaries: minimize total billed/weighted usage and protect included quota.
+2. Verification integrity is a mandatory constraint: no reduced assertions, device cases, required gates, provenance or live checks to save resources.
+3. Eliminate avoidable builds, runner setup, dependency installation, duplicate executions and unnecessary full-release triggers.
+4. Reduce elapsed time only when it does not materially increase usage; exceptions require explicit owner approval.
+
+Before initiating any metered work, establish the allowance, latest usage, billing period, other active runs, pending charges/reporting lag, likely incremental usage and safety reserve where evidence is available. Prefer a confirmed zero-spend stop budget; budget notifications alone do not prevent charges. Do not change billing, purchase capacity, or assume an unreadable balance is free. At an approaching limit or unknown capacity with credible risk, stage work without triggering CI and stop until capacity or authorization is established. The owner may choose slower releases. Never promise a savings figure from elapsed time alone.
+
+Batch compatible changes into coherent release candidates. Use non-metered local/static checks first where available. Keep workflow candidates on non-triggering branches or as reviewable patches when a full run is not authorized; inspect all actual triggers before pushing. No dedicated benchmarking run merely to validate a cost optimization during quota pressure. Measure the next authorized normal release and distinguish measured runner seconds, billed/weighted minutes, queue time, storage and actual charges. Avoid double counting or treating alerts as a current live balance.
 
 ## 1. Establish the actual baseline
 
@@ -12,11 +26,11 @@ Record the exact SHA/run/attempt, queue time, setup time, build time, test durat
 
 Map changed paths to behavior, shared state, interfaces, assets, build configuration, dependencies, test fixtures and deployment. Include transitive impact, shared UI hit targets, persistence, data migrations, security and device/browser behavior as relevant. List impacted suites and required full-release suites separately. Treat unknown impact as broad impact.
 
-Run cheap syntax/static/unit checks first and targeted regressions as early as practical, preferably alongside independent full checks when runner availability permits. For expensive checks, consider a targeted developer/preflight run before the release workflow; avoid repeating the same preflight if it increases critical-path time without useful feedback. A targeted pass is evidence only for its scope; it is never production authorization. Keep every previously required release assertion and check; any proposed change to gate semantics requires separate explicit owner approval and equivalent or stronger evidence.
+Run cheap syntax/static/unit checks first, preferably in an available local/non-metered environment. Use metered targeted runs only when their diagnostic value justifies their additional resource consumption and budget permits. Do not routinely run targeted suites in a separate paid or metered workflow before repeating them in a full release. For a normal release, fail early on cheap checks and avoid redundant execution. A targeted pass is evidence only for its scope; it is never production authorization. Keep every previously required release assertion and check; any proposed change to gate semantics requires separate explicit owner approval and equivalent or stronger evidence.
 
 ## 3. Parallelism and isolation
 
-Inspect existing job graphs first. Prefer splitting genuinely independent sequential cases (e.g. viewport matrix, chart and navigation suites) into bounded parallel jobs rather than duplicating already-parallel work. Preserve all cases, assertions, native interactions, browser/device configurations, screenshots, negative paths and cross-case state assertions. Keep ordered/stateful sequences intact. Each shard must get clean fixtures, isolated browser/storage, server ports or runners and unique artifacts. Use an explicit expected-case manifest or equivalent gate aggregation: missing, skipped, cancelled or failed required cases block release. Do not use continue-on-error or fail-open conditions for required checks. When diagnosis warrants, allow independent siblings to finish (e.g. matrix fail-fast disabled) while retaining failure status. Confirm concurrency limits and budget; more jobs can reduce wall-clock time while increasing billed minutes and repeated setup. Prefer minimal measured changes, no new dependency or paid capacity by default.
+Inspect existing job graphs first. Prefer grouping compatible suites onto shared runners when doing so eliminates repeated setup, while keeping independent cases in fresh processes/contexts and preserving clear evidence. Split cases into separate jobs only for demonstrated isolation, platform limits, timeout needs or a measured resource benefit. Bounded parallelism is optional, never a speed-first default. Preserve all cases, assertions, native interactions, browser/device configurations, screenshots, negative paths and cross-case state assertions. Keep ordered/stateful sequences intact. Each shard must get clean fixtures, isolated browser/storage, server ports or runners and unique artifacts. Use an explicit expected-case manifest or equivalent gate aggregation: missing, skipped, cancelled or failed required cases block release. Do not use continue-on-error or fail-open conditions for required checks. When diagnosis warrants, allow independent siblings to finish (e.g. matrix fail-fast disabled) while retaining failure status. Confirm concurrency limits and budget; more jobs can reduce wall-clock time while increasing billed minutes and repeated setup. Serializing identical jobs by lowering max-parallel alone usually does not remove their compute or setup costs. Consolidate duplicated setup, measure aggregate usage and allow longer elapsed time within evidence-based job limits. Prefer minimal measured changes, no new dependency or paid capacity by default.
 
 ## 4. Build once when feasible, reuse safely
 
@@ -40,7 +54,7 @@ Respect owner repair/retry limits and current branch head. Do not modify unrelat
 
 Preserve the existing release dependency graph and gates in effect, including tests, security/approval checks, build, schema/migrations, deploy, rollback and live verification as applicable. Confirm every required job and case actually ran and succeeded for the exact release inputs; a green top-level run with skipped deploy or absent evidence is not proof of release. Verify the exact published revision/artifact digest, live health and relevant production smoke checks. Distinguish mocked services, emulated devices, and physical-device evidence. Report skipped, inaccessible or manual checks honestly. Never expose secrets or private client/player data in shared records.
 
-Before adopting a CI optimization, agree on acceptance: unchanged functional coverage and safety gates, successful complete release verification, exact artifact identity where applicable, measured critical-path improvement versus comparable baseline without unapproved cost growth, and reversible workflow changes. Report elapsed and runner-minute tradeoffs, incomplete measurements and rollback revision. If evidence is inconclusive, call the change experimental and retain the safer existing configuration or revert within authorized scope.
+Before adopting a CI optimization, agree on acceptance: unchanged functional coverage and safety gates, successful complete release verification, exact artifact identity where applicable, measured aggregate resource improvement (or equivalent usage with another justified benefit) versus comparable baseline, with no unapproved cost growth; elapsed-time improvement is optional, and reversible workflow changes. Report elapsed and runner-minute tradeoffs, incomplete measurements and rollback revision. If evidence is inconclusive, call the change experimental and retain the safer existing configuration or revert within authorized scope.
 
 ## 7. Required handoff
 
@@ -57,7 +71,7 @@ Keep plans separate from verified outcomes. No new infrastructure, service, depe
 | Situation | Required decision |
 |---|---|
 | HUD changes affect shared map, door and chart controls | Run impacted checks early; keep full release regression gates. |
-| Four suite jobs already run independently, one suite loops through four isolated viewports | Investigate splitting the viewport loop into a bounded matrix; preserve every viewport and assertion, compare wall time and runner minutes. |
+| Four suite jobs already run independently, one suite loops through four isolated viewports | Keep the existing case loop or consolidate setup by default; split only if isolation, timeout evidence or measured usage justifies it. Preserve every viewport and assertion; compare aggregate runner use before elapsed time. |
 | Three cases pass and fourth is cancelled at a job timeout | Block release; capture last completed case, distinguish cancellation from assertion failure; justify provisional timeout or isolate cases. |
 | A bundle is built by tests and again before deployment | Investigate immutable build reuse with exact SHA/digest and privilege separation; retain source-mode coverage. |
 | A previous commit's test passed, but code/workflow changed | Require fresh complete release checks; no old pass substitution. |

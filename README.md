@@ -60,7 +60,7 @@ Run `python3 scripts/check_freshness.py` on demand. Seven maintenance tests pass
 
 ## Verification & release efficiency
 
-- [Verification & Release Efficiency Protocol](docs/verification-release-efficiency.md) — change-impact analysis, targeted preflight, bounded parallelism, artifact reuse, evidence-based timeouts, failure classification and release integrity.
+- [Verification & Release Efficiency Protocol](docs/verification-release-efficiency.md) — resource-first verification, quota-aware release staging, shared runner setup, artifact reuse, evidence-based timeouts, failure classification and release integrity.
 - [Observed serial-case timeout pattern](implementation-patterns/verification-serial-case-timeout.md) — evidence and candidate mitigation; client performance improvement not yet verified.
 
 The protocol extends agent operations without altering the approved foundational roadmap, catalog permissions or any client workflow. Apply it within owner-authorized project scope; preserve complete release gates.
